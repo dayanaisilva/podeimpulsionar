@@ -1,7 +1,7 @@
 // Base de dados do guia. Cada pergunta tem fonte oficial, data de verificação e tipo de fonte (doc = documentação da plataforma; pratica = experiência nas contas operadas).
 window.GUIA = {
   "META": {
-    "version": "1.2.0",
+    "version": "1.2.1",
     "updated": "2026-12-02",
     "site": "https://podeimpulsionar.pingadomidia.com.br"
   },
@@ -56,6 +56,10 @@ window.GUIA = {
     {
       "date": "2026-12-02",
       "text": "v1.2: redesign no formato de manual editorial, texto reescrito e seção de boas práticas."
+    },
+    {
+      "date": "2026-12-02",
+      "text": "v1.2.1: seção Tem dúvida? Pergunte, pra mandar uma pergunta que ainda não está no guia (com aviso por e-mail opcional)."
     }
   ],
   "DATA": [

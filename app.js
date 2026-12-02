@@ -172,6 +172,15 @@
     btn.disabled=false; btn.textContent='Enviar';
   });
 
+  /* pergunte */
+  $('#askForm').addEventListener('submit', async e=>{
+    e.preventDefault(); const f=e.target; const data=new URLSearchParams(new FormData(f)).toString();
+    const btn=f.querySelector('button[type=submit]'); btn.disabled=true; btn.textContent='Enviando…';
+    try{ const r=await fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:data}); if(!r.ok) throw new Error(r.status); f.classList.add('sent'); toast('pergunta enviada'); }
+    catch(err){ toast('não deu pra enviar agora, tenta de novo'); }
+    btn.disabled=false; btn.textContent='Enviar pergunta';
+  });
+
   /* boas práticas, changelog, share */
   $('#bp').innerHTML=G.BOAS.map(g=>`<div class="g"><h3>${esc(g.grupo)}</h3><dl>${g.itens.map(i=>`<dt>${esc(i.t)}</dt><dd>${esc(i.d)}</dd>`).join('')}</dl></div>`).join('');
   $('#log').innerHTML=[...G.CHANGELOG].reverse().map(c=>`<li><time>${fmtDate(c.date)}</time><span>${esc(c.text)}</span></li>`).join('');

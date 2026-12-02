@@ -87,6 +87,7 @@
         <li><button type="button" data-plat="LinkedIn" aria-pressed="false"><span><span class="dot" style="--c:var(--linkedin)"></span>LinkedIn</span><span class="n" id="nLinkedIn"></span></button></li>
         <li><button type="button" data-plat="TikTok" aria-pressed="false"><span><span class="dot" style="--c:var(--tiktok)"></span>TikTok</span><span class="n" id="nTikTok"></span></button></li>
         <li><a href="#boas">Boas práticas</a></li>
+        <li><a href="#pergunte">Tem dúvida? Pergunte</a></li>
         <li><a href="#confianca">Por que dá pra confiar</a></li>
         <li><a href="#historico">O que mudou</a></li>
       </ul>
@@ -136,7 +137,7 @@
         <span class="mono" style="align-self:center">= impulsiona · não impulsiona ou é proibido · tem condição</span>
       </div>
       <div id="list"></div>
-      <div class="empty" id="empty">Nada com esses filtros.<button type="button" id="emptyReset">limpar</button></div>
+      <div class="empty" id="empty">Nada com esses filtros.<button type="button" id="emptyReset">limpar</button> ou <a href="#pergunte">pergunte pra gente</a></div>
     </section>
 
     <section class="sec" id="boas">
@@ -146,8 +147,36 @@
       <p class="bp-note">Tem uma prática que funciona na sua equipe e não está aqui? Manda pelo botão de correção no rodapé.</p>
     </section>
 
+    <section class="sec" id="pergunte">
+      <div class="sec-h"><span class="mono">§5</span><h2>Tem dúvida? Pergunte</h2></div>
+      <p class="prose" style="margin-bottom:18px">Não achou o seu caso aqui? Manda a pergunta. A gente confere na documentação oficial da plataforma e, se fizer sentido, ela entra no guia com a fonte ao lado. Se deixar seu e-mail, avisamos quando a resposta estiver no ar.</p>
+      <form class="ask" id="askForm" name="pergunta" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+        <input type="hidden" name="form-name" value="pergunta">
+        <p class="sr"><label>Não preencha: <input name="bot-field"></label></p>
+        <div class="f2">
+          <div>
+            <label for="aPlat">Plataforma</label>
+            <select id="aPlat" name="plataforma">
+              <option>Meta</option><option>Google / YouTube</option><option>LinkedIn</option><option>TikTok</option><option>Não sei / outra</option>
+            </select>
+          </div>
+          <div>
+            <label for="aEmail">Seu e-mail (opcional)</label>
+            <input id="aEmail" name="email" type="email" placeholder="pra avisar quando responder" autocomplete="email">
+          </div>
+        </div>
+        <label for="aMsg">Sua pergunta</label>
+        <textarea id="aMsg" name="pergunta" required minlength="10" placeholder="Ex.: post de evento no LinkedIn pode receber mídia?"></textarea>
+        <div class="row">
+          <span class="hint">Sem e-mail a pergunta vai do mesmo jeito; a resposta aparece aqui no guia.</span>
+          <button class="send" type="submit">Enviar pergunta</button>
+        </div>
+        <div class="ok" id="askOk">Recebemos. Vamos checar na fonte oficial e, se entrar no guia, aparece na seção de perguntas (e no e-mail, se você deixou).</div>
+      </form>
+    </section>
+
     <section class="sec" id="confianca">
-      <div class="sec-h"><span class="mono">§5</span><h2>Por que dá pra confiar</h2></div>
+      <div class="sec-h"><span class="mono">§6</span><h2>Por que dá pra confiar</h2></div>
       <div class="trust"><dl>
         <dt>Fonte em cada resposta</dt><dd>Nenhuma resposta é opinião. Toda pergunta linka a documentação da Meta, do Google, do LinkedIn ou do TikTok.</dd>
         <dt>Doc e prática, separados</dt><dd>Quando a resposta vem da experiência nas contas que a gente opera, e não da documentação, está escrito “experiência nas contas”.</dd>
@@ -157,7 +186,7 @@
     </section>
 
     <section class="sec" id="historico">
-      <div class="sec-h"><span class="mono">§6</span><h2>O que mudou</h2></div>
+      <div class="sec-h"><span class="mono">§7</span><h2>O que mudou</h2></div>
       <p class="version" id="version"></p>
       <ul class="log" id="log"></ul>
     </section>
