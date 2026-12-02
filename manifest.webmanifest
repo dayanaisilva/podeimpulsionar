@@ -1,0 +1,14 @@
+{
+  "name": "Pode impulsionar? — Guia de Mídia Paga",
+  "short_name": "Pode impulsionar?",
+  "description": "O que pode e o que não pode receber mídia em Meta, Google/YouTube, LinkedIn e TikTok, com fonte oficial.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#faf6f0",
+  "theme_color": "#2a1a10",
+  "lang": "pt-BR",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

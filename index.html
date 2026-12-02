@@ -4,186 +4,54 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Pode impulsionar? — Guia de Mídia Paga</title>
-<style>
-  :root{
-    --bg:#faf6f0; --surface:#ffffff; --surface-2:#f3ece2; --line:#ece2d4;
-    --text:#2a1a10; --muted:#6f5a46; --faint:#a89580;
-    --accent:#b27a1d; --accent-2:#8a5524; --accent-soft:rgba(178,122,29,.10);
-    --ok:#2f8a57; --ok-bg:rgba(47,138,87,.12);
-    --no:#c0432c; --no-bg:rgba(192,67,44,.10);
-    --dep:#bb860f; --dep-bg:rgba(187,134,15,.14);
-    --radius:16px;
-  }
-  *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth}
-  body{
-    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Helvetica,Arial,sans-serif;
-    background:var(--bg);color:var(--text);line-height:1.55;
-    -webkit-font-smoothing:antialiased;padding-bottom:80px;
-  }
-  button{font:inherit;color:inherit}
-  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+<meta name="description" content="Esse post, do jeito que está no perfil, pode receber mídia? Guia rápido de impulsionamento em Meta, Google/YouTube, LinkedIn e TikTok, com fonte oficial em cada resposta.">
+<meta name="theme-color" content="#2a1a10">
+<link rel="canonical" href="https://podeimpulsionar.pingadomidia.com.br/">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
 
-  header{
-    padding:48px 0 28px;border-bottom:1px solid var(--line);
-    background:radial-gradient(1200px 400px at 20% -10%,rgba(178,122,29,.13),transparent 60%),
-               radial-gradient(1000px 360px at 90% -20%,rgba(138,85,36,.10),transparent 55%);
-  }
-  .kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:700;margin-bottom:12px}
-  h1{font-size:clamp(28px,5vw,42px);line-height:1.1;letter-spacing:-.02em;font-weight:700;margin-bottom:12px}
-  h1 span{background:linear-gradient(90deg,var(--accent-2),#c6952f);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
-  .sub{color:var(--muted);font-size:16.5px;max-width:660px;margin-bottom:22px}
+<!-- Open Graph / Twitter -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pingado Mídia">
+<meta property="og:title" content="Pode impulsionar? Descubra em segundos.">
+<meta property="og:description" content="O que pode e o que não pode receber mídia em Meta, Google/YouTube, LinkedIn e TikTok. Resposta direta, o porquê e o link oficial.">
+<meta property="og:url" content="https://podeimpulsionar.pingadomidia.com.br/">
+<meta property="og:image" content="https://podeimpulsionar.pingadomidia.com.br/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Pode impulsionar? Descubra em segundos.">
+<meta name="twitter:description" content="O que pode e o que não pode receber mídia em Meta, Google/YouTube, LinkedIn e TikTok, com fonte oficial.">
+<meta name="twitter:image" content="https://podeimpulsionar.pingadomidia.com.br/og.png">
 
-  .mode{display:inline-flex;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:4px;gap:4px;box-shadow:0 1px 2px rgba(42,26,16,.05)}
-  .mode button{
-    background:none;border:none;cursor:pointer;border-radius:10px;padding:10px 16px;
-    display:flex;flex-direction:column;align-items:flex-start;gap:2px;text-align:left;transition:all .18s;min-width:200px
-  }
-  .mode button strong{font-size:14px;font-weight:700}
-  .mode button small{font-size:12px;color:var(--muted)}
-  .mode button[aria-pressed="true"]{background:var(--text);color:#fff}
-  .mode button[aria-pressed="true"] small{color:rgba(255,255,255,.75)}
-  .mode button:not([aria-pressed="true"]):hover{background:var(--surface-2)}
-
-  .controls{position:sticky;top:0;z-index:20;background:rgba(250,246,240,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:14px 0 12px}
-  .search{display:flex;align-items:center;gap:10px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:11px 14px;transition:border-color .2s}
-  .search:focus-within{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
-  .search svg{flex:0 0 auto;color:var(--faint)}
-  .search input{flex:1;background:none;border:none;outline:none;color:var(--text);font-size:16px;min-width:0}
-  .search input::placeholder{color:var(--faint)}
-  .search kbd{font-family:inherit;font-size:11px;color:var(--faint);border:1px solid var(--line);border-radius:6px;padding:2px 7px;background:var(--surface-2)}
-  .search .clear{display:none;background:none;border:none;cursor:pointer;color:var(--faint);padding:2px;line-height:0}
-  .search .clear:hover{color:var(--text)}
-
-  .quick{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;align-items:center}
-  .quick span{font-size:12px;color:var(--faint);margin-right:2px}
-  .quick button{background:none;border:1px dashed var(--line);border-radius:999px;padding:4px 11px;font-size:12.5px;color:var(--muted);cursor:pointer;transition:all .15s}
-  .quick button:hover{border-style:solid;border-color:var(--accent);color:var(--accent)}
-
-  .filterrow{display:flex;align-items:center;gap:8px;margin-top:10px;flex-wrap:wrap}
-  .filterrow .lbl{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--faint);font-weight:700;min-width:78px}
-  .chips{display:flex;flex-wrap:wrap;gap:6px}
-  .chip{
-    cursor:pointer;border:1px solid var(--line);background:var(--surface);color:var(--muted);
-    padding:6px 13px;border-radius:999px;font-size:13.5px;font-weight:500;transition:all .15s;user-select:none;
-    display:inline-flex;align-items:center;gap:7px;
-  }
-  .chip:hover{border-color:var(--faint);color:var(--text)}
-  .chip[aria-pressed="true"]{background:var(--accent);color:#fff;border-color:var(--accent);font-weight:600}
-  .chip .dot{width:8px;height:8px;border-radius:50%}
-  .chip.v-ok[aria-pressed="true"]{background:var(--ok);border-color:var(--ok)}
-  .chip.v-no[aria-pressed="true"]{background:var(--no);border-color:var(--no)}
-  .chip.v-dep[aria-pressed="true"]{background:var(--dep);border-color:var(--dep)}
-  .resetbtn{margin-left:auto;background:none;border:none;color:var(--accent);font-size:13px;font-weight:600;cursor:pointer;padding:6px 8px;border-radius:8px;display:none}
-  .resetbtn:hover{background:var(--accent-soft)}
-  .resetbtn.show{display:inline-block}
-
-  /* barra compacta ao rolar */
-  .controls{transition:padding .2s ease}
-  .controls.compact{padding:8px 0 8px;box-shadow:0 4px 16px rgba(42,26,16,.06)}
-  .controls.compact .search{padding:8px 12px}
-  .controls.compact .quick,
-  .controls.compact .filterrow{display:none}
-  .controls.compact.open .filterrow{display:flex}
-  .compactbar{display:none;align-items:center;gap:8px;margin-top:8px;flex-wrap:wrap}
-  .controls.compact .compactbar{display:flex}
-  .cb-btn{background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:13px;font-weight:600;color:var(--text);cursor:pointer;display:inline-flex;align-items:center;gap:6px;transition:all .15s}
-  .cb-btn:hover{border-color:var(--accent)}
-  .cb-btn .n{background:var(--accent);color:#fff;border-radius:999px;font-size:11px;padding:1px 7px;line-height:1.5}
-  .cb-btn svg{transition:transform .2s}
-  .controls.open .cb-btn svg{transform:rotate(180deg)}
-  .cb-sum{font-size:12.5px;color:var(--muted);display:flex;gap:6px;flex-wrap:wrap;align-items:center}
-  .cb-sum span{border:1px solid var(--line);border-radius:999px;padding:3px 9px;background:var(--surface)}
-  .cb-sum .none{border:none;background:none;padding:0;color:var(--faint)}
-  .cb-clear{margin-left:auto;background:none;border:none;color:var(--accent);font-weight:600;font-size:13px;cursor:pointer;padding:4px 8px;border-radius:8px}
-  .cb-clear:hover{background:var(--accent-soft)}
-
-  .callout{margin:22px 0 0;background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent-2);border-radius:12px;padding:16px 20px}
-  .callout h3{font-size:14.5px;font-weight:700;margin-bottom:8px;letter-spacing:-.01em}
-  .callout p{font-size:13.5px;color:var(--muted);margin-bottom:6px}
-  .callout p:last-child{margin-bottom:0}
-  .callout b{color:var(--text)}
-
-  .check{margin:14px 0 6px;background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:12px;padding:16px 20px}
-  .check h3{font-size:14.5px;font-weight:700;margin-bottom:8px;letter-spacing:-.01em;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
-  .check h3 .pillmode{font-size:11px;font-weight:700;color:var(--accent);background:var(--accent-soft);padding:2px 8px;border-radius:999px;letter-spacing:.04em}
-  .check ul{list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:4px 18px}
-  .check li{font-size:13.5px;color:var(--muted);padding-left:18px;position:relative}
-  .check li::before{content:"";position:absolute;left:0;top:9px;width:8px;height:8px;border-radius:50%;background:var(--accent)}
-  .check p.note{font-size:13px;color:var(--faint);margin-top:8px}
-
-  .legend{display:flex;flex-wrap:wrap;gap:16px;margin:18px 0 6px;font-size:12.5px;color:var(--muted)}
-  .legend b{display:inline-flex;align-items:center;gap:6px;font-weight:500}
-  .pill{font-size:11px;font-weight:700;padding:3px 9px;border-radius:999px;letter-spacing:.02em;white-space:nowrap}
-  .pill.ok{color:var(--ok);background:var(--ok-bg)}
-  .pill.no{color:var(--no);background:var(--no-bg)}
-  .pill.dep{color:var(--dep);background:var(--dep-bg)}
-
-  .count{color:var(--faint);font-size:13px;margin:16px 0 12px;display:flex;align-items:center;gap:10px}
-
-  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:16px}
-  .card{
-    background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
-    padding:20px 20px 18px;display:flex;flex-direction:column;gap:12px;
-    box-shadow:0 1px 2px rgba(42,26,16,.05);transition:border-color .2s,transform .2s,box-shadow .2s;
-  }
-  .card:hover{border-color:#e0d2bf;transform:translateY(-2px);box-shadow:0 8px 24px rgba(42,26,16,.10)}
-  .card-top{display:flex;align-items:center;justify-content:space-between;gap:12px}
-  .platform{font-size:12px;font-weight:600;letter-spacing:.03em;color:var(--muted);display:inline-flex;align-items:center;gap:7px}
-  .platform .dot{width:9px;height:9px;border-radius:50%}
-  .q{font-size:16.5px;font-weight:650;letter-spacing:-.01em;line-height:1.35}
-  .a{color:var(--muted);font-size:14.5px}
-  .a b{color:var(--text);font-weight:600}
-  .tagrow{display:flex;flex-wrap:wrap;gap:5px}
-  .tag{font-size:11px;color:var(--faint);border:1px solid var(--line);border-radius:6px;padding:2px 8px;background:var(--surface-2)}
-
-  .todo{border-radius:10px;padding:11px 13px;font-size:13.5px;line-height:1.5;border:1px solid var(--line);background:var(--surface-2)}
-  .todo .who{display:block;font-size:11px;letter-spacing:.06em;text-transform:uppercase;font-weight:700;color:var(--accent);margin-bottom:4px}
-  .todo.midia{border-left:3px solid var(--accent-2)}
-  .todo.social{border-left:3px solid var(--accent)}
-  .todo.midia .who{color:var(--accent-2)}
-
-  .src{margin-top:auto;padding-top:6px;display:flex;flex-direction:column;gap:7px;align-items:flex-start}
-  .src-links{display:flex;flex-wrap:wrap;gap:6px}
-  .src a{color:var(--accent);font-size:12.5px;text-decoration:none;display:inline-flex;align-items:center;gap:6px;font-weight:500;border:1px solid var(--line);padding:5px 11px;border-radius:9px;transition:all .18s}
-  .src a:hover{border-color:var(--accent);background:var(--accent-soft)}
-  .src .official{color:var(--faint);font-size:11.5px}
-
-  .empty{text-align:center;color:var(--faint);padding:56px 20px;font-size:15px;display:none}
-  .empty button{margin-top:10px;background:none;border:1px solid var(--line);border-radius:999px;padding:7px 14px;cursor:pointer;color:var(--accent);font-weight:600}
-
-  footer{margin-top:48px;padding-top:28px;border-top:1px solid var(--line);color:var(--faint);font-size:13px}
-  footer p{margin-bottom:10px;max-width:760px}
-  footer .credit{color:var(--muted);margin-top:18px}
-
-  .totop{position:fixed;right:18px;bottom:18px;width:42px;height:42px;border-radius:50%;background:var(--text);color:#fff;border:none;cursor:pointer;display:none;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(42,26,16,.25);z-index:30}
-  .totop.show{display:flex}
-
-  @media(max-width:640px){
-    header{padding:36px 0 22px}
-    .grid{grid-template-columns:1fr}
-    .mode{width:100%}
-    .mode button{flex:1;min-width:0;padding:9px 12px}
-    .filterrow .lbl{min-width:100%}
-    .resetbtn{margin-left:0}
-  }
-</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-<header>
+<header class="hero">
   <div class="wrap">
-    <div class="kicker">Pingado Mídia · Mídia paga</div>
+    <div class="topbar">
+      <div class="kicker">Pingado Mídia · Mídia paga</div>
+      <div class="tools">
+        <button class="iconbtn" id="shareSite" type="button" aria-label="Compartilhar o guia" title="Compartilhar o guia"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><path d="m16 6-4-4-4 4"/><path d="M12 2v13"/></svg></button>
+        <button class="iconbtn" id="themeBtn" type="button" aria-label="Mudar tema" title="Claro / escuro"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9z"/></svg></button>
+      </div>
+    </div>
     <h1>Pode impulsionar? <span>Descubra em segundos.</span></h1>
     <p class="sub">A pergunta aqui é sempre a mesma: esse post, do jeito que está no perfil, pode receber mídia? Escolhe quem você é, filtra a plataforma e pergunta. Cada resposta vem com o porquê, o que fazer e o link oficial.</p>
     <div class="mode" role="group" aria-label="Escolha sua visão">
       <button type="button" data-mode="social" aria-pressed="true">
-        <strong>Sou de conteúdo / social</strong>
-        <small>Quero saber o que publicar pra poder impulsionar</small>
+        <span class="ava" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></span>
+        <span><strong>Sou de conteúdo / social</strong><small>O que publicar pra poder impulsionar</small></span>
       </button>
       <button type="button" data-mode="midia" aria-pressed="false">
-        <strong>Sou de mídia</strong>
-        <small>Quero o detalhe técnico pra impulsionar no Gerenciador</small>
+        <span class="ava" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg></span>
+        <span><strong>Sou de mídia</strong><small>O detalhe técnico pra impulsionar no Gerenciador</small></span>
       </button>
     </div>
   </div>
@@ -194,63 +62,60 @@
     <div class="search">
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
       <input id="search" type="text" placeholder="Pergunta do seu jeito: carrossel com vídeo, música em alta, antes e depois…" autocomplete="off" aria-label="Buscar dúvida">
-      <button class="clear" id="clearSearch" aria-label="Limpar busca"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+      <button class="clear" id="clearSearch" type="button" aria-label="Limpar busca"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
       <kbd>/</kbd>
     </div>
     <div class="compactbar" id="compactbar">
-      <button type="button" class="cb-btn" id="cbToggle" aria-expanded="false">
-        Filtros <span class="n" id="cbCount" style="display:none">0</span>
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
-      </button>
+      <button type="button" class="cb-btn" id="cbToggle" aria-expanded="false">Filtros <span class="n" id="cbCount" style="display:none">0</span> <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></button>
       <div class="cb-sum" id="cbSum"></div>
       <button type="button" class="cb-clear" id="cbClear" style="display:none">Limpar</button>
     </div>
     <div class="quick" id="quick">
       <span>Dúvidas comuns:</span>
-      <button data-q="carrossel">carrossel</button>
-      <button data-q="música">música em alta</button>
-      <button data-q="stories">Stories</button>
-      <button data-q="antes e depois">antes e depois</button>
-      <button data-q="crédito">crédito</button>
-      <button data-q="marca d'água">marca d'água</button>
-      <button data-q="você">frases com "você"</button>
-      <button data-q="spark">Spark Ads</button>
+      <button type="button" data-q="carrossel">carrossel</button>
+      <button type="button" data-q="música">música em alta</button>
+      <button type="button" data-q="stories">Stories</button>
+      <button type="button" data-q="antes e depois">antes e depois</button>
+      <button type="button" data-q="crédito">crédito</button>
+      <button type="button" data-q="marca d'água">marca d'água</button>
+      <button type="button" data-q="você">frases com "você"</button>
+      <button type="button" data-q="tiktok foto">foto no TikTok</button>
     </div>
     <div class="filterrow">
       <span class="lbl">Plataforma</span>
       <div class="chips" id="fPlat">
-        <button class="chip" data-f="all" aria-pressed="true">Todas</button>
-        <button class="chip" data-f="Meta" aria-pressed="false"><span class="dot" style="background:#0866ff"></span>Meta (Instagram / Facebook)</button>
-        <button class="chip" data-f="Google" aria-pressed="false"><span class="dot" style="background:#ea4335"></span>Google / YouTube</button>
-        <button class="chip" data-f="LinkedIn" aria-pressed="false"><span class="dot" style="background:#0a66c2"></span>LinkedIn</button>
-        <button class="chip" data-f="TikTok" aria-pressed="false"><span class="dot" style="background:#111"></span>TikTok</button>
+        <button class="chip" type="button" data-f="all" aria-pressed="true">Todas</button>
+        <button class="chip" type="button" data-f="Meta" aria-pressed="false"><span class="dot" style="background:#0866ff"></span>Meta (Instagram / Facebook)</button>
+        <button class="chip" type="button" data-f="Google" aria-pressed="false"><span class="dot" style="background:#ea4335"></span>Google / YouTube</button>
+        <button class="chip" type="button" data-f="LinkedIn" aria-pressed="false"><span class="dot" style="background:#0a66c2"></span>LinkedIn</button>
+        <button class="chip" type="button" data-f="TikTok" aria-pressed="false"><span class="dot" style="background:var(--tiktok)"></span>TikTok</button>
       </div>
     </div>
     <div class="filterrow">
       <span class="lbl">Tema</span>
       <div class="chips" id="fTag">
-        <button class="chip" data-f="all" aria-pressed="true">Todos</button>
-        <button class="chip" data-f="Formato" aria-pressed="false">Formato</button>
-        <button class="chip" data-f="Música e áudio" aria-pressed="false">Música e áudio</button>
-        <button class="chip" data-f="Conteúdo e claims" aria-pressed="false">Conteúdo e claims</button>
-        <button class="chip" data-f="Setor regulado" aria-pressed="false">Setor regulado</button>
-        <button class="chip" data-f="Acesso e conta" aria-pressed="false">Acesso e conta</button>
+        <button class="chip" type="button" data-f="all" aria-pressed="true">Todos</button>
+        <button class="chip" type="button" data-f="Formato" aria-pressed="false">Formato</button>
+        <button class="chip" type="button" data-f="Música e áudio" aria-pressed="false">Música e áudio</button>
+        <button class="chip" type="button" data-f="Conteúdo e claims" aria-pressed="false">Conteúdo e claims</button>
+        <button class="chip" type="button" data-f="Setor regulado" aria-pressed="false">Setor regulado</button>
+        <button class="chip" type="button" data-f="Acesso e conta" aria-pressed="false">Acesso e conta</button>
       </div>
     </div>
     <div class="filterrow">
       <span class="lbl">Veredito</span>
       <div class="chips" id="fVer">
-        <button class="chip" data-f="all" aria-pressed="true">Todos</button>
-        <button class="chip v-ok" data-f="ok" aria-pressed="false">Pode</button>
-        <button class="chip v-no" data-f="no" aria-pressed="false">Não pode</button>
-        <button class="chip v-dep" data-f="dep" aria-pressed="false">Depende</button>
+        <button class="chip" type="button" data-f="all" aria-pressed="true">Todos</button>
+        <button class="chip v-ok" type="button" data-f="ok" aria-pressed="false">Pode</button>
+        <button class="chip v-no" type="button" data-f="no" aria-pressed="false">Não pode</button>
+        <button class="chip v-dep" type="button" data-f="dep" aria-pressed="false">Depende</button>
       </div>
       <button class="resetbtn" id="reset" type="button">Limpar filtros</button>
     </div>
   </div>
 </div>
 
-<div class="wrap">
+<main class="wrap">
   <div class="callout">
     <h3>Primeiro, o que a gente chama de impulsionamento</h3>
     <p><b>Impulsionar</b> é colocar mídia num post que <b>já está publicado no perfil</b>. A mídia faz isso no Gerenciador de Anúncios, em “usar publicação existente”. O post continua o mesmo, com as curtidas e os comentários dele, só ganha verba.</p>
@@ -264,477 +129,68 @@
     <b><span class="pill no">NÃO PODE</span> não impulsiona ou é proibido</b>
     <b><span class="pill dep">DEPENDE</span> tem condição ou exige liberação</b>
   </div>
-  <div class="count" id="count"></div>
+  <div class="count" id="count" aria-live="polite"></div>
   <div class="grid" id="grid"></div>
   <div class="empty" id="empty">
     <div>Não achei nada com esses filtros. Tenta outra palavra ou limpa tudo.</div>
     <button type="button" id="emptyReset">Limpar filtros</button>
   </div>
 
+  <section class="section" id="confianca">
+    <h2>Por que dá pra confiar</h2>
+    <p class="lead">Cada card tem a fonte oficial da plataforma linkada e a data em que foi conferido. Quando a resposta vem da prática nas contas (e não da doc), o card diz isso com todas as letras.</p>
+    <div class="trust">
+      <div><b>Fonte em cada resposta</b>Nada aqui é opinião: todo card linka a documentação da Meta, do Google, do LinkedIn ou do TikTok.</div>
+      <div><b>Doc vs. prática</b>Um selo mostra se a regra vem da documentação ou da experiência nas contas que a gente opera.</div>
+      <div><b>Histórico aberto</b>Toda correção entra na lista abaixo, com data. O que mudou e por quê fica registrado.</div>
+      <div><b>Achou erro? Avisa</b>Cada card tem um botão pra reportar. A correção entra no histórico.</div>
+    </div>
+  </section>
+
+  <section class="section" id="historico">
+    <h2>O que mudou</h2>
+    <p class="lead" id="version"></p>
+    <ul class="log" id="log"></ul>
+  </section>
+
   <footer>
     <p><b style="color:var(--muted)">Vale lembrar:</b> essas regras mudam direto. Usa isso aqui como primeira parada e, antes de rodar algo mais delicado (crédito, saúde, política), confere no link oficial do card. Se bater diferença, quem vale é a plataforma.</p>
-    <p>Última revisão das fontes: dezembro de 2026.</p>
-    <p class="credit">Feito pra facilitar a vida de quem mexe com social e performance no dia a dia.</p>
+    <div class="foot-actions">
+      <a class="btn primary" id="shareWa" href="#" target="_blank" rel="noopener">Mandar o guia no WhatsApp</a>
+      <button class="btn" id="reportGeneral" type="button">Sugerir correção</button>
+    </div>
+    <p class="credit">Feito pra facilitar a vida de quem mexe com social e performance no dia a dia. Um projeto da Pingado Mídia.</p>
   </footer>
+</main>
+
+<!-- Modal: reportar erro (Netlify Forms) -->
+<div class="modal" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="rTitle">
+  <div class="box">
+    <h3 id="rTitle">Achou algo errado ou desatualizado?</h3>
+    <p>Me conta o que viu. Se tiver link da doc, melhor ainda. A correção entra no histórico do guia.</p>
+    <form id="rForm" name="correcao" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+      <input type="hidden" name="form-name" value="correcao">
+      <p class="sr"><label>Não preencha: <input name="bot-field"></label></p>
+      <input type="hidden" name="card" id="rCard">
+      <label>Sobre</label>
+      <div id="rCardLabel" style="font-size:13.5px;color:var(--text);background:var(--surface-2);border:1px solid var(--line);border-radius:10px;padding:8px 12px"></div>
+      <label for="rMsg">O que está errado ou mudou</label>
+      <textarea id="rMsg" name="mensagem" required placeholder="Ex.: a Meta passou a aceitar X; vi aqui: link"></textarea>
+      <label for="rContato">Seu nome ou e-mail (opcional)</label>
+      <input id="rContato" name="contato" type="text" placeholder="Pra eu te avisar quando corrigir">
+      <div class="row">
+        <button class="btn" type="button" id="reportClose">Cancelar</button>
+        <button class="btn primary" type="submit">Enviar</button>
+      </div>
+    </form>
+    <div class="ok" id="rOk">Recebido. Obrigada! Vou conferir e, se procede, entra no histórico.</div>
+  </div>
 </div>
 
-<button class="totop" id="totop" aria-label="Voltar ao topo"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m18 15-6-6-6 6"/></svg></button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="totop" id="totop" type="button" aria-label="Voltar ao topo"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m18 15-6-6-6 6"/></svg></button>
 
-<script>
-const CHECK = {
-  social:{
-    title:"Antes de publicar um post que vai receber mídia, confere",
-    items:[
-      "Som: original ou liberado pra uso comercial (música em alta não)",
-      "Carrossel: só imagens e no máximo 10 páginas. Misto ou com mais de 10 não impulsiona",
-      "Sem filtro de terceiro, GIF ou figurinha interativa",
-      "Sem marca d'água de outra rede (logo do TikTok, por exemplo)",
-      "No TikTok, só vídeo recebe mídia; foto e carrossel de imagem ficam no orgânico",
-      "Legenda sem “você” apontando característica da pessoa, sem antes e depois, sem promessa de número",
-      "Vai impulsionar? Avisa a mídia antes de publicar, pra checar se o post passa"
-    ],
-    note:"Post que não passa não vira dark post: ele precisa ser republicado do jeito certo."
-  },
-  midia:{
-    title:"Antes de impulsionar, confere",
-    items:[
-      "Só “usar publicação existente”. Se vier inelegível, devolve pro conteúdo com o motivo (sem dark post)",
-      "Carrossel misto ou com mais de 10 páginas, música protegida, filtro ou figurinha interativa: inelegível, nem tenta",
-      "Categoria Especial marcada quando for crédito, financeiro, emprego, moradia ou política",
-      "Acesso: papel certo na Página e na conta de anúncios",
-      "Spark Ads (TikTok): só vídeo; conta vinculada ou código de autorização, com prazo",
-      "A legenda do post é o texto do anúncio: sem atributo pessoal, promessa irreal ou pedido de dado bancário"
-    ],
-    note:"Cada card tem o link oficial. Em dúvida, a plataforma manda."
-  }
-};
-
-const USE_POSTS = "https://developers.facebook.com/docs/instagram/ads-api/guides/use-posts-as-ads/";
-const META_STD = "https://transparency.meta.com/pt-br/policies/ad-standards";
-const META_EXISTING = "https://developers.facebook.com/documentation/ads-commerce/marketing-api/ad-creative/threads-ads/creation/use-posts-as-ads";
-
-const DATA = [
-  // ---------------- META ----------------
-  {
-    p:"Meta", color:"#0866ff", v:"no", tags:["Formato"], aud:["social","midia"],
-    q:"Dá pra impulsionar um carrossel que mistura foto e vídeo?",
-    a:"Não. Pra impulsionar post existente, a Meta aceita carrossel só de imagens. Carrossel com foto e vídeo juntos não entra como publicação existente, e o Gerenciador devolve o post como inelegível. Isso só rodaria como anúncio criado na campanha (dark post), que não é o nosso fluxo. Se o conteúdo precisa de vídeo, publica o vídeo separado (ou um Reels) e impulsiona ele.",
-    social:"Vai impulsionar? Carrossel só de imagens. Se tem vídeo, publica separado ou faz um Reels.",
-    midia:"Em “usar publicação existente”, carrossel misto não aparece como elegível. Sem dark post: devolve pro conteúdo com esse motivo.",
-    src:USE_POSTS, srcLabel:"Meta — Usar posts como anúncio",
-    more:[{u:META_EXISTING,l:"Meta — Tipos de mídia de post existente"}]
-  },
-  {
-    p:"Meta", color:"#0866ff", v:"no", tags:["Formato"], aud:["social","midia"],
-    q:"Carrossel com mais de 10 páginas dá pra impulsionar?",
-    a:"Não. O Instagram deixa publicar carrossel com até 20 páginas no orgânico, mas o formato de anúncio em carrossel da Meta vai de 2 a 10 cartões. Post com 11 páginas ou mais passa do limite e não entra como publicação existente. Se o post vai receber mídia, fecha em no máximo 10 páginas, todas em imagem.",
-    social:"Carrossel pra impulsionar: no máximo 10 páginas. O resto do conteúdo vai pra outro post.",
-    midia:"Carrossel orgânico acima de 10 cartões não é elegível; o formato de anúncio aceita de 2 a 10. Devolve pro conteúdo com esse motivo.",
-    src:"https://www.facebook.com/business/help/1114358518575630", srcLabel:"Meta Business — Especificações de carrossel",
-    more:[{u:"https://www.facebook.com/business/ads-guide/update/carousel/instagram-feed/link-clicks",l:"Meta — Specs de carrossel no feed do Instagram"}]
-  },
-  {
-    p:"Meta", color:"#0866ff", v:"ok", tags:["Formato"], aud:["social","midia"],
-    q:"Post de imagem única ou carrossel só de fotos, dá pra impulsionar?",
-    a:"Dá. Foto única e carrossel de imagens são os formatos de feed que mais passam tranquilo, desde que o post esteja sem música protegida e sem elemento interativo. O carrossel entra inteiro, cada cartão do jeito que está no perfil.",
-    social:"Carrossel pra impulsionar: todas as peças em imagem, com texto legível no celular.",
-    midia:"Seleciona o post em “usar publicação existente”; o carrossel vem com todos os cartões do orgânico.",
-    src:USE_POSTS, srcLabel:"Meta — Usar posts como anúncio",
-    more:[{u:META_STD,l:"Meta — Padrões de Publicidade"}]
-  },
-  {
-    p:"Meta", color:"#0866ff", v:"no", tags:["Música e áudio"], aud:["social","midia"],
-    q:"O post tem música em alta ou com direito autoral. Consigo impulsionar?",
-    a:"Não. As faixas em alta da biblioteca do Instagram são liberadas só pra uso pessoal, então o post com elas não entra como publicação existente. A Meta escaneia o áudio e marca como inelegível. Pra impulsionar, o post precisa estar com áudio próprio, faixa livre de direitos ou música licenciada pra publicidade. Se já publicou com música em alta, não tem jeito: precisa de um post novo com som liberado.",
-    social:"Se o post vai receber mídia, publica com áudio próprio ou faixa liberada. Música em alta só no post que fica orgânico.",
-    midia:"Vem como inelegível no “usar publicação existente”. Sem dark post: pede republicação com som liberado.",
-    src:USE_POSTS, srcLabel:"Meta — Usar posts como anúncio",
-    more:[{u:META_STD,l:"Meta — Padrões de Publicidade"}]
-  },
-  {
-    p:"Meta", color:"#0866ff", v:"ok", tags:["Formato"], aud:["social","midia"],
-    q:"Consigo impulsionar um Reels?",
-    a:"Consegue, desde que ele esteja limpo de coisa de terceiro: música com copyright, GIF, figurinha interativa ou filtro de câmera. E se tiver elemento clicável, também não passa. Reels gravado sem isso impulsiona tranquilo.",
-    social:"Reels pra impulsionar: sem filtro de terceiro, sem GIF, sem figurinha interativa, som liberado.",
-    midia:"Reels com elemento tocável ou música protegida vem inelegível. Pede o Reels republicado limpo.",
-    src:USE_POSTS, srcLabel:"Meta — Usar posts como anúncio",
-    more:[{u:"https://www.facebook.com/business/help/240208966080581",l:"Meta Business — Sobre posts turbinados"}]
-  },
-  {
-    p:"Meta", color:"#0866ff", v:"ok", tags:["Formato"], aud:["social","midia"],
-    q:"E Stories, dá pra colocar verba?",
-    a:"Dá, enquanto o Story tá no ar e é de um cartão só. Só valem efeitos e figurinhas da própria Instagram, filtro de terceiro derruba. Story de vários cartões não é suportado. Depois que expira, acabou.",
-    social:"Story pra impulsionar: um cartão só, efeitos nativos, e avisa a mídia antes das 24h.",
-    midia:"Só Stories ativos entram em “usar publicação existente”, e só de um cartão. Expirou, não dá mais.",
-    src:"https://help.instagram.com/2281642782069520/", srcLabel:"Instagram — Impulsionar um story",
-    more:[{u:USE_POSTS,l:"Meta — Usar posts como anúncio"}]
-  },
-  {
-    p:"Meta", color:"#0866ff", v:"dep", tags:["Acesso e conta"], aud:["social","midia"],
-    q:"O Gerenciador não deixa usar esse post. E agora?",
-    a:"Quase sempre é uma de duas coisas. Ou é o conteúdo do post (música protegida, filtro, elemento interativo, carrossel misto, post compartilhado, álbum, IGTV, ou post publicado antes de a conta virar profissional), e aí o post não impulsiona: precisa de um novo, publicado do jeito certo. Ou é acesso: conta não profissional, Instagram sem Página vinculada, sem conta de anúncios, ou teu usuário sem o papel certo. E se a conta ou o ativo tiver restrição da Meta, trava até resolver.",
-    social:"Se a mídia devolver o post com o motivo, é regra da plataforma, não implicância. Republica do jeito certo.",
-    midia:"Checa o motivo na seleção do post. Conteúdo: devolve pro social com o motivo. Acesso: confere papel na Página e na conta de anúncios.",
-    src:USE_POSTS, srcLabel:"Meta — Usar posts como anúncio",
-    more:[{u:"https://www.facebook.com/business/help/1049406878442523",l:"Meta Business — Problemas ao impulsionar"}]
-  },
-  {
-    p:"Meta", color:"#0866ff", v:"no", tags:["Formato"], aud:["social","midia"],
-    q:"O post tem filtro ou figurinha interativa. Atrapalha?",
-    a:"Atrapalha. Filtro e qualquer coisa interativa ou clicável deixam o post de fora do impulsionamento. Não tem como tirar depois: o post precisa ser publicado sem esses recursos.",
-    social:"Filtro e figurinha interativa só no post que vai ficar orgânico.",
-    midia:"Inelegível em “usar publicação existente”; pede republicação sem o recurso.",
-    src:USE_POSTS, srcLabel:"Meta — Usar posts como anúncio",
-    more:[{u:"https://help.instagram.com/2281642782069520/",l:"Instagram — Impulsionar um story"}]
-  },
-  {
-    p:"Meta", color:"#0866ff", v:"dep", tags:["Setor regulado"], aud:["social","midia"],
-    q:"Post de crédito ou produto financeiro, posso impulsionar normal?",
-    a:"Pode, só tem regra. Esse tipo de conteúdo entra nas Categorias Especiais da Meta (crédito e serviços financeiros), e isso corta parte da segmentação: nada de filtrar por idade restrita, gênero ou CEP, por exemplo. A mídia marca a categoria na campanha e fala só com maiores de 18.",
-    social:"Conteúdo de crédito ou financeiro tem regra extra de segmentação. Combina com a mídia antes de prometer alcance pra esse tema.",
-    midia:"Marca a Categoria Especial (crédito / produtos e serviços financeiros) no nível da campanha. Remove segmentação por idade restrita, gênero e CEP; público 18+.",
-    src:"https://developers.facebook.com/docs/marketing-api/audiences/special-ad-category", srcLabel:"Meta — Categorias Especiais",
-    more:[{u:"https://transparency.meta.com/pt-br/policies/ad-standards/restricted-goods-services/financial-services/",l:"Meta — Serviços financeiros"}]
-  },
-  {
-    p:"Meta", color:"#0866ff", v:"no", tags:["Setor regulado"], aud:["social","midia"],
-    q:"O post pode pedir dado bancário ou do cartão da pessoa?",
-    a:"Não, em hipótese nenhuma. Anúncio de produto financeiro não pode pedir dado pessoal nem financeiro, tipo conta, cartão ou número de roteamento. Pra Meta isso é violação de privacidade, e vale pra legenda do post também, porque ela vira o texto do anúncio.",
-    social:"Nada de “manda seu CPF/conta” na arte ou na legenda. Direciona pra canal oficial.",
-    midia:"Reprovação por violação de privacidade. Revisa legenda e destino: nenhum pedido de dado bancário ou cartão.",
-    src:"https://transparency.meta.com/pt-br/policies/ad-standards/restricted-goods-services/financial-services/", srcLabel:"Meta — Serviços financeiros",
-    more:[{u:"https://developers.facebook.com/docs/marketing-api/audiences/special-ad-category",l:"Meta — Categorias Especiais"}]
-  },
-  {
-    p:"Meta", color:"#0866ff", v:"dep", tags:["Setor regulado"], aud:["social","midia"],
-    q:"Conteúdo de tema social ou político dá pra impulsionar?",
-    a:"Dá, mas tem burocracia primeiro. Precisa de autorização e do selo “pago por”. No Brasil isso passa por CPF, comprovante de endereço e verificação em duas etapas. Enquanto esse processo não tá fechado, o anúncio não roda.",
-    social:"Tema social ou político tem processo de autorização antes. Não promete prazo de veiculação sem checar com a mídia.",
-    midia:"Conclui a autorização de anúncios sobre temas sociais, eleições ou política na conta (CPF, endereço, 2FA) e usa o selo “pago por”.",
-    src:"https://transparency.meta.com/pt-br/policies/ad-standards/SIEP-advertising/SIEP/", srcLabel:"Meta — Temas sociais, eleições ou política",
-    more:[{u:META_STD,l:"Meta — Padrões de Publicidade"}]
-  },
-  {
-    p:"Meta", color:"#0866ff", v:"ok", tags:["Conteúdo e claims"], aud:["social","midia"],
-    q:"Aquela regra dos 20% de texto na imagem ainda existe?",
-    a:"Não reprova mais. A regra antiga que barrava imagem com mais de 20% de texto caiu lá em 2020, virou só recomendação. Então texto na arte não derruba o impulsionamento. Fica só a dica de não exagerar: arte muito carregada de texto costuma entregar menos e some fácil em tela pequena.",
-    social:"Pode ter texto na arte. Só mantém legível no celular e deixa o essencial na legenda.",
-    midia:"Sem bloqueio por texto. Ainda assim, arte carregada tende a custar mais.",
-    src:META_STD, srcLabel:"Meta — Padrões de Publicidade",
-    more:[]
-  },
-  {
-    p:"Meta", color:"#0866ff", v:"no", tags:["Conteúdo e claims"], aud:["social","midia"],
-    q:"Posso escrever “você está acima do peso?” ou “sabemos que você tem X”?",
-    a:"Não. A Meta não deixa o anúncio afirmar nem insinuar característica pessoal de quem vê: idade, saúde, religião, situação financeira, orientação, essas coisas. Na prática, frase com “você” apontando pra um atributo cai (tipo “tem mais de 50?” ou “cansada de não emagrecer?”). E como a legenda do post vira o texto do anúncio, isso vale pra legenda também. O certo é falar do produto, não da pessoa: “nossa linha reduz linhas de expressão” no lugar de “acabe com SUAS rugas”.",
-    social:"Evita “você” apontando característica da pessoa, na arte e na legenda. Fala do produto e do benefício.",
-    midia:"Reprovação clássica por atributos pessoais. A legenda é o texto do anúncio: se tiver, o post precisa de legenda ajustada antes de impulsionar.",
-    src:"https://transparency.meta.com/pt-br/policies/ad-standards/objectionable-content/privacy-violations-personal-attributes/", srcLabel:"Meta — Atributos pessoais",
-    more:[]
-  },
-  {
-    p:"Meta", color:"#0866ff", v:"no", tags:["Conteúdo e claims","Setor regulado"], aud:["social","midia"],
-    q:"Posso usar foto de antes e depois (emagrecimento, estética)?",
-    a:"Melhor não. A Meta barra imagem de antes e depois e qualquer coisa que gere autopercepção negativa (corpo na balança, dedo beliscando gordura) pra vender dieta, emagrecimento ou estética. Transformação de antes e depois em procedimento estético também entra na lista de restrição. Mostra o produto ou o serviço em uso, sem prometer transformação no corpo.",
-    social:"Sem antes e depois, sem balança, sem beliscar gordura. Mostra o serviço acontecendo e o resultado sem comparação.",
-    midia:"Políticas de Saúde e bem-estar e Saúde e aparência pessoal. Público 18+ pra emagrecimento e estética; evita imagem de comparação.",
-    src:"https://transparency.meta.com/pt-br/policies/ad-standards/restricted-goods-services/health-wellness", srcLabel:"Meta — Saúde e bem-estar",
-    more:[{u:"https://transparency.meta.com/pt-br/policies/ad-standards/objectionable-content/personal-health-and-appearance",l:"Meta — Saúde e aparência pessoal"}]
-  },
-  {
-    p:"Meta", color:"#0866ff", v:"no", tags:["Conteúdo e claims"], aud:["social","midia"],
-    q:"Posso prometer resultado tipo “perca 5kg em um mês”?",
-    a:"Não. A Meta proíbe promessa de resultado irreal em saúde, emagrecimento e oportunidade de ganho, tipo “perca 5% do peso em um mês” ou “ganhe R$1.000 por mês”. Clickbait e exagero entram junto. Vale pra arte e pra legenda. Fala do que o produto faz de verdade, sem garantir número ou prazo mágico.",
-    social:"Não promete número nem prazo. Troca “perca 5kg em 30 dias” por “acompanhamento pra emagrecer com saúde”.",
-    midia:"Política de Resultados irreais. Promessa na legenda reprova o impulsionamento; disclaimer não salva promessa impossível.",
-    src:"https://transparency.meta.com/pt-br/policies/ad-standards/deceptive-content/unrealistic-outcomes", srcLabel:"Meta — Resultados irreais",
-    more:[]
-  },
-  {
-    p:"Meta", color:"#0866ff", v:"no", tags:["Formato"], aud:["social","midia"],
-    q:"Posso publicar um vídeo do TikTok com a marca d'água e impulsionar no Reels?",
-    a:"Evita. A Meta pede pra não usar marca d'água de outra rede (o logo do TikTok, por exemplo) nem conteúdo que parece reciclado de outro app. Isso derruba o alcance e, no impulsionamento, o sistema sinaliza como conteúdo repetido. Exporta sem marca d'água antes de publicar.",
-    social:"Exporta sem marca d'água (ou grava direto no app de destino) antes de publicar. Conteúdo reciclado perde alcance.",
-    midia:"Vídeo com logo de outra rede tende a entregar pior e pode ser sinalizado como reciclado. Pede republicação limpa.",
-    src:"https://creators.facebook.com/blog/combating-unoriginal-content", srcLabel:"Meta — Conteúdo não original",
-    more:[]
-  },
-
-  // ---------------- GOOGLE ----------------
-  {
-    p:"Google", color:"#ea4335", v:"no", tags:["Conteúdo e claims"], aud:["social","midia"],
-    q:"O que o Google simplesmente não deixa anunciar?",
-    a:"Tem coisa que é não e acabou: produto falsificado, coisa perigosa, conteúdo feito pra enganar os outros e material ofensivo. Além disso tem as práticas proibidas, tipo tentar enganar o próprio sistema de anúncios.",
-    social:"Se o conteúdo cheira a falsificado, perigoso ou enganoso, nem produz: não vai rodar.",
-    midia:"Conteúdo proibido pode suspender a conta em reincidência. Checa a política antes de subir.",
-    src:"https://support.google.com/adspolicy/answer/6008942?hl=pt-BR", srcLabel:"Google Ads — Visão geral das políticas",
-    more:[{u:"https://support.google.com/adspolicy/answer/6018015?hl=pt-BR",l:"Google Ads — Direitos autorais"}]
-  },
-  {
-    p:"Google", color:"#ea4335", v:"dep", tags:["Música e áudio"], aud:["social","midia"],
-    q:"No YouTube, posso promover um vídeo do canal que usa música que não é minha?",
-    a:"Só se você tiver o direito. Pra anunciar com conteúdo protegido, música incluída, você precisa ser dono ou ter autorização legal pra usar aquilo no anúncio, e o Google ainda pede certificação pra rodar com conteúdo de terceiro. Sem isso, reprova. Na real: vídeo do canal que vai virar anúncio precisa de trilha própria, de biblioteca licenciada ou com licença pra uso publicitário.",
-    social:"Vídeo do canal que vai receber mídia: trilha própria ou licenciada. Música “em alta” não.",
-    midia:"Google exige direito ou licença e certificação pra conteúdo de terceiro. Guarda a comprovação de licença.",
-    src:"https://support.google.com/adspolicy/answer/2679940?hl=pt-BR", srcLabel:"Google Ads — Requisitos de anúncios em vídeo",
-    more:[{u:"https://support.google.com/adspolicy/answer/6018015?hl=pt-BR",l:"Google Ads — Direitos autorais"}]
-  },
-  {
-    p:"Google", color:"#ea4335", v:"dep", tags:["Setor regulado"], aud:["social","midia"],
-    q:"Serviço financeiro ou crédito no Google, pode?",
-    a:"Pode, mas é conteúdo restrito. Na prática você segue as leis locais e, em vários países, precisa mostrar divulgação obrigatória ou ter certificação como anunciante. Dentro disso, tá liberado.",
-    social:"Conteúdo financeiro no Google tem exigência de divulgação. Deixa espaço na arte pra isso.",
-    midia:"Serviços financeiros é conteúdo restrito; em vários países exige certificação do anunciante e disclaimers no destino.",
-    src:"https://support.google.com/adspolicy/answer/6008942?hl=pt-BR", srcLabel:"Google Ads — Visão geral das políticas",
-    more:[]
-  },
-  {
-    p:"Google", color:"#ea4335", v:"dep", tags:["Setor regulado"], aud:["social","midia"],
-    q:"E álcool, aposta, remédio, conteúdo adulto?",
-    a:"Tudo isso é restrito. Não é proibido, mas só roda em condição específica, com limite de segmentação, certificação ou liberado só em certas regiões. Solto, nunca.",
-    social:"Temas sensíveis (álcool, aposta, saúde, adulto) têm limitação de público. Combina antes.",
-    midia:"Conteúdo restrito: segmentação limitada, certificação e disponibilidade por país. Checa antes de prometer veiculação.",
-    src:"https://support.google.com/adspolicy/answer/6008942?hl=pt-BR", srcLabel:"Google Ads — Visão geral das políticas",
-    more:[]
-  },
-  {
-    p:"Google", color:"#ea4335", v:"dep", tags:["Conteúdo e claims"], aud:["social","midia"],
-    q:"Posso usar a marca de outra empresa no anúncio?",
-    a:"Depende. Marca registrada é assunto restrito no Google, tem regra pra quando o termo pode aparecer no texto ou na palavra-chave. Usar sem autorização é quase garantia de reprovação.",
-    social:"Não usa nome ou logo de outra marca na arte sem autorização.",
-    midia:"Política de marcas registradas: pode reprovar texto e palavra-chave. Com autorização do dono, solicita a liberação.",
-    src:"https://support.google.com/adspolicy/answer/6008942?hl=pt-BR", srcLabel:"Google Ads — Visão geral das políticas",
-    more:[]
-  },
-
-  // ---------------- LINKEDIN ----------------
-  {
-    p:"LinkedIn", color:"#0a66c2", v:"dep", tags:["Formato"], aud:["social","midia"],
-    q:"Quais posts da Página dá pra impulsionar no LinkedIn?",
-    a:"Usando um post que já existe na Página, dá pra patrocinar imagem única, vídeo, evento e artigo ou newsletter. Carrossel e documento (PDF) não entram como post existente: eles só rodam como conteúdo criado direto no Gerenciador de Campanhas (dark post), que não é o nosso fluxo. Então, se o post vai receber mídia, ele precisa ser de um desses quatro formatos.",
-    social:"Post do LinkedIn que vai receber mídia: imagem única, vídeo, evento ou artigo/newsletter. Carrossel e PDF não impulsionam.",
-    midia:"Sponsored Content com “procurar conteúdo existente”. Carrossel e documento são Direct Sponsored Content, fora do impulsionamento.",
-    src:"https://www.linkedin.com/help/lms/answer/39575", srcLabel:"LinkedIn — Sponsored Content",
-    more:[{u:"https://www.linkedin.com/help/lms/answer/126392",l:"LinkedIn — Posts que dá pra impulsionar"}]
-  },
-  {
-    p:"LinkedIn", color:"#0a66c2", v:"dep", tags:["Acesso e conta"], aud:["midia"],
-    q:"Preciso de algum acesso pra impulsionar no LinkedIn?",
-    a:"Precisa. Pra patrocinar um post da Página pelo Gerenciador, seu usuário tem que ter papel de super admin, content admin ou Sponsored Content poster na Página, além de acesso à conta de anúncios. Sem isso, não sobe.",
-    social:"",
-    midia:"Pra patrocinar post da Página: super admin, content admin ou Sponsored Content poster na Página, mais acesso à conta de anúncios.",
-    src:"https://www.linkedin.com/help/linkedin/answer/39575", srcLabel:"LinkedIn — Sponsored Content",
-    more:[{u:"https://business.linkedin.com/advertise/ads/ads-guide",l:"LinkedIn — Guia de formatos"}]
-  },
-
-  // ---------------- TIKTOK ----------------
-  {
-    p:"TikTok", color:"#111111", v:"dep", tags:["Formato","Música e áudio"], aud:["social","midia"],
-    q:"Posso impulsionar um vídeo que já está no perfil do TikTok?",
-    a:"Pode, e no TikTok isso se chama Spark Ads: a mídia usa o post do perfil como anúncio pelo Ads Manager, com a conta vinculada ou com um código de autorização do post. A regra que mais pega é o som: tem que ser som original ou da Commercial Music Library. Música geral ou em alta não vale em anúncio.",
-    social:"Se o vídeo pode receber mídia, grava com som original ou da Commercial Music Library.",
-    midia:"Spark Ads via conta vinculada (sem código) ou post autorizado (código). Verifica o som antes de pedir autorização.",
-    src:"https://ads.tiktok.com/help/article/commercial-music-library", srcLabel:"TikTok — Commercial Music Library",
-    more:[{u:"https://ads.tiktok.com/help/article/spark-ads-creation-guide",l:"TikTok — Guia de criação de Spark Ads"}]
-  },
-  {
-    p:"TikTok", color:"#111111", v:"no", tags:["Formato"], aud:["social","midia"],
-    q:"Post de foto no TikTok (modo foto / carrossel) dá pra impulsionar?",
-    a:"Na prática, não conta com isso. A documentação do TikTok até descreve um Carousel Ad de imagens, mas ele só vale pra objetivos de Tráfego, Conversões, Promoção de app, Leads, Catálogo e Alcance, não pra Engajamento nem Visualizações, que são os objetivos de impulsionamento. E nas contas que a gente opera aqui, post de foto nunca apareceu como elegível no Gerenciador: só vídeo. Então, pra receber mídia no TikTok, publica vídeo.",
-    social:"Post do TikTok que vai receber mídia: vídeo. Foto e carrossel de imagem ficam só no orgânico.",
-    midia:"No Spark Ads só vídeo aparece como elegível nas nossas contas. O Carousel Ad de imagem da doc é formato de campanha (Tráfego, Conversão, App, Leads, Catálogo, Alcance), não post orgânico impulsionado.",
-    src:"https://ads.tiktok.com/resources/help/article/carousel-ads?lang=en", srcLabel:"TikTok — Sobre Carousel Ads",
-    more:[{u:"https://ads.tiktok.com/help/article/spark-ads-creation-guide",l:"TikTok — Guia de criação de Spark Ads"}]
-  },
-  {
-    p:"TikTok", color:"#111111", v:"dep", tags:["Acesso e conta"], aud:["social","midia"],
-    q:"Como autorizo um post pra ser impulsionado (Spark Ads)?",
-    a:"Dois caminhos. Se a conta do TikTok já tá vinculada ao Ads Manager (a sua ou a do cliente), os posts dela ficam disponíveis como Spark Ads sem precisar de código. Se o post é de um creator ou de uma conta não vinculada, vai por código: o dono do post abre o vídeo no app, toca nos três pontos, entra em Configurações de anúncio, liga a autorização e gera o código. Com o código na mão, no Gerenciador você vai em Ferramentas, Biblioteca de criativos, Spark Ads, clica em Autorizar post do TikTok e cola. A autorização tem prazo (chega a 365 dias) e dá pra validar vários códigos de uma vez.",
-    social:"Se a mídia pedir o código: no app, abre o vídeo, três pontos, Configurações de anúncio, liga a autorização e gera o código.",
-    midia:"Ferramentas, Biblioteca de criativos, Spark Ads, Autorizar post do TikTok, cola o código. Autorização até 365 dias; até 20 códigos por vez.",
-    src:"https://ads.tiktok.com/help/article/spark-ads-creation-guide", srcLabel:"TikTok — Guia de criação de Spark Ads",
-    more:[{u:"https://ads.tiktok.com/help/article/spark-ads-faq",l:"TikTok — Spark Ads FAQ"}]
-  },
-  {
-    p:"TikTok", color:"#111111", v:"no", tags:["Música e áudio"], aud:["social","midia"],
-    q:"Posso usar aquela música viral num post de marca?",
-    a:"Melhor não. Conta Business e anúncio só podem usar a Commercial Music Library. As músicas em alta da biblioteca geral são pra uso pessoal, e o TikTok escaneia o áudio no upload: em conteúdo comercial elas podem ser silenciadas ou até derrubar o vídeo.",
-    social:"Música da biblioteca geral só no pessoal. Conta Business e post que vai receber mídia: Commercial Music Library.",
-    midia:"Som fora da CML reprova ou silencia. Confere a trilha antes de autorizar o Spark.",
-    src:"https://ads.tiktok.com/help/article/commercial-music-library", srcLabel:"TikTok — Commercial Music Library",
-    more:[{u:"https://ads.tiktok.com/help",l:"TikTok Business — Central de Ajuda"}]
-  }
-];
-
-/* ---------- state ---------- */
-const state = {mode:"social", plat:"all", tag:"all", ver:"all", q:""};
-const $ = s => document.querySelector(s);
-const grid = $('#grid'), search = $('#search'), countEl = $('#count'), emptyEl = $('#empty'), checkEl = $('#check');
-const pillText = {ok:'PODE', no:'NÃO PODE', dep:'DEPENDE'};
-const arrow = '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>';
-
-function norm(s){return (s||"").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"");}
-
-function renderCheck(){
-  const c = CHECK[state.mode];
-  checkEl.innerHTML = `
-    <h3><span class="pillmode">${state.mode==='social'?'Conteúdo / social':'Mídia'}</span>${c.title}</h3>
-    <ul>${c.items.map(i=>`<li>${i}</li>`).join('')}</ul>
-    <p class="note">${c.note}</p>`;
-}
-
-function render(){
-  const term = norm(state.q.trim());
-  const items = DATA.filter(d=>{
-    if(!d.aud.includes(state.mode)) return false;
-    if(state.plat!=='all' && d.p!==state.plat) return false;
-    if(state.tag!=='all' && !d.tags.includes(state.tag)) return false;
-    if(state.ver!=='all' && d.v!==state.ver) return false;
-    if(term){
-      const hay = norm([d.q,d.a,d.social,d.midia,d.p,d.tags.join(' ')].join(' '));
-      if(!hay.includes(term)) return false;
-    }
-    return true;
-  });
-
-  grid.innerHTML = items.map(d=>{
-    const links = [{u:d.src,l:d.srcLabel}].concat(d.more||[]);
-    const linksHtml = links.map(x=>`<a href="${x.u}" target="_blank" rel="noopener">${x.l} ${arrow}</a>`).join('');
-    const label = links.length>1 ? 'Fontes oficiais das plataformas' : 'Fonte oficial da plataforma';
-    let todo = '';
-    if(state.mode==='social' && d.social){
-      todo = `<div class="todo social"><span class="who">Pra quem faz conteúdo</span>${d.social}</div>`;
-    } else if(state.mode==='midia'){
-      todo = `<div class="todo midia"><span class="who">Pra quem impulsiona</span>${d.midia}</div>`;
-      if(d.social) todo += `<div class="todo social"><span class="who">O que combinar com o conteúdo</span>${d.social}</div>`;
-    }
-    return `
-    <article class="card">
-      <div class="card-top">
-        <span class="platform"><span class="dot" style="background:${d.color}"></span>${d.p}</span>
-        <span class="pill ${d.v}">${pillText[d.v]}</span>
-      </div>
-      <div class="q">${d.q}</div>
-      <div class="a">${d.a}</div>
-      ${todo}
-      <div class="tagrow">${d.tags.map(t=>`<span class="tag">${t}</span>`).join('')}</div>
-      <div class="src">
-        <div class="src-links">${linksHtml}</div>
-        <span class="official">${label}</span>
-      </div>
-    </article>`;
-  }).join('');
-
-  const total = DATA.filter(d=>d.aud.includes(state.mode)).length;
-  countEl.textContent = `${items.length} de ${total} ${total===1?'dúvida':'dúvidas'}`;
-  emptyEl.style.display = items.length ? 'none' : 'block';
-
-  const dirty = state.plat!=='all' || state.tag!=='all' || state.ver!=='all' || state.q.trim()!=='';
-  $('#reset').classList.toggle('show', dirty);
-  $('#clearSearch').style.display = state.q ? 'block' : 'none';
-
-  // resumo da barra compacta
-  const parts = [];
-  if(state.plat!=='all') parts.push(state.plat);
-  if(state.tag!=='all') parts.push(state.tag);
-  if(state.ver!=='all') parts.push({ok:'Pode',no:'Não pode',dep:'Depende'}[state.ver]);
-  $('#cbSum').innerHTML = parts.length ? parts.map(p=>`<span>${p}</span>`).join('') : '<span class="none">Sem filtros ativos</span>';
-  const cbCount = $('#cbCount');
-  cbCount.style.display = parts.length ? 'inline-block' : 'none';
-  cbCount.textContent = parts.length;
-  $('#cbClear').style.display = dirty ? 'inline-block' : 'none';
-  writeHash();
-}
-
-/* ---------- barra compacta ao rolar ---------- */
-const controls = $('.controls');
-let filtersOpen = false;
-function updateCompact(){
-  const compact = window.scrollY > 200;
-  controls.classList.toggle('compact', compact);
-  if(!compact && filtersOpen){ filtersOpen=false; controls.classList.remove('open'); $('#cbToggle').setAttribute('aria-expanded','false'); }
-}
-$('#cbToggle').addEventListener('click', ()=>{
-  filtersOpen = !filtersOpen;
-  controls.classList.toggle('open', filtersOpen);
-  $('#cbToggle').setAttribute('aria-expanded', String(filtersOpen));
-});
-$('#cbClear').addEventListener('click', ()=>resetAll());
-
-function bindChips(id, key){
-  const el = $(id);
-  el.addEventListener('click', e=>{
-    const chip = e.target.closest('.chip'); if(!chip) return;
-    el.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed','false'));
-    chip.setAttribute('aria-pressed','true');
-    state[key] = chip.dataset.f;
-    render();
-  });
-}
-bindChips('#fPlat','plat'); bindChips('#fTag','tag'); bindChips('#fVer','ver');
-
-function setChip(id, val){
-  $(id).querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed', c.dataset.f===val ? 'true':'false'));
-}
-
-document.querySelectorAll('.mode button').forEach(b=>{
-  b.addEventListener('click', ()=>{
-    document.querySelectorAll('.mode button').forEach(x=>x.setAttribute('aria-pressed','false'));
-    b.setAttribute('aria-pressed','true');
-    state.mode = b.dataset.mode;
-    renderCheck(); render();
-  });
-});
-
-search.addEventListener('input', ()=>{ state.q = search.value; render(); });
-$('#clearSearch').addEventListener('click', ()=>{ search.value=''; state.q=''; render(); search.focus(); });
-$('#quick').addEventListener('click', e=>{
-  const b = e.target.closest('button[data-q]'); if(!b) return;
-  search.value = b.dataset.q; state.q = b.dataset.q; render();
-  window.scrollTo({top: $('#count').offsetTop - 220, behavior:'smooth'});
-});
-document.addEventListener('keydown', e=>{
-  if(e.key==='/' && document.activeElement!==search){ e.preventDefault(); search.focus(); }
-  if(e.key==='Escape' && document.activeElement===search){ search.value=''; state.q=''; render(); }
-});
-
-function resetAll(){
-  state.plat='all'; state.tag='all'; state.ver='all'; state.q='';
-  setChip('#fPlat','all'); setChip('#fTag','all'); setChip('#fVer','all');
-  search.value=''; render();
-}
-$('#reset').addEventListener('click', resetAll);
-$('#emptyReset').addEventListener('click', resetAll);
-
-function writeHash(){
-  const p = new URLSearchParams();
-  if(state.mode!=='social') p.set('visao', state.mode);
-  if(state.plat!=='all') p.set('plat', state.plat);
-  if(state.tag!=='all') p.set('tema', state.tag);
-  if(state.ver!=='all') p.set('v', state.ver);
-  if(state.q.trim()) p.set('q', state.q.trim());
-  const h = p.toString();
-  history.replaceState(null, '', h ? '#'+h : location.pathname + location.search);
-}
-function readHash(){
-  if(!location.hash) return;
-  const p = new URLSearchParams(location.hash.slice(1));
-  if(p.get('visao')==='midia'){ state.mode='midia';
-    document.querySelectorAll('.mode button').forEach(x=>x.setAttribute('aria-pressed', x.dataset.mode==='midia'?'true':'false')); }
-  if(p.get('plat')){ state.plat=p.get('plat'); setChip('#fPlat', state.plat); }
-  if(p.get('tema')){ state.tag=p.get('tema'); setChip('#fTag', state.tag); }
-  if(p.get('v')){ state.ver=p.get('v'); setChip('#fVer', state.ver); }
-  if(p.get('q')){ state.q=p.get('q'); search.value=state.q; }
-}
-
-const totop = $('#totop');
-window.addEventListener('scroll', ()=>{
-  totop.classList.toggle('show', window.scrollY > 600);
-  updateCompact();
-}, {passive:true});
-totop.addEventListener('click', ()=>window.scrollTo({top:0, behavior:'smooth'}));
-
-readHash(); renderCheck(); render(); updateCompact();
-</script>
+<script src="data.js"></script>
+<script src="app.js"></script>
 </body>
 </html>
