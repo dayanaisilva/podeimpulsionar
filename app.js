@@ -6,7 +6,8 @@
   const SITE = G.META.site;
   const PLAT = {Meta:{c:"var(--meta)",l:"Meta"}, Google:{c:"var(--google)",l:"Google / YouTube"}, LinkedIn:{c:"var(--linkedin)",l:"LinkedIn"}, TikTok:{c:"var(--tiktok)",l:"TikTok"}};
   const ORDER = ["Meta","Google","LinkedIn","TikTok"];
-  const STAMP = {ok:"Pode", no:"Não pode", dep:"Depende"};
+  const UI = Object.assign({stamp:{ok:"Pode", no:"Não pode", dep:"Depende"}, viewSocial:'Visão: conteúdo / social', viewMidia:'Visão: mídia', best:'${UI.best}', social:'Social', midia:'Mídia', verified:'verificado', fonteDoc:'doc oficial', fontePratica:'experiência nas contas', fonte:'fonte:', copyLink:'copiar link', wa:'mandar no WhatsApp', copyAns:'copiar resposta', report:'achou erro?', one:'pergunta', many:'perguntas', of:'de', search:'busca:', officialSrc:'Fonte oficial:', linkCopied:'link copiado', ansCopied:'resposta copiada', general:'Geral', generalLabel:'Sugestão geral (correção ou boa prática)', sending:'Enviando…', sendFail:'não deu pra enviar agora, tenta de novo', send:'Enviar', sendQ:'Enviar pergunta', qSent:'pergunta enviada', version:'versão', updated:'atualizado em', shareTitle:'Pode impulsionar?', shareText:'Pode impulsionar? O que pode e não pode receber mídia em Meta, Google/YouTube, LinkedIn e TikTok, com fonte oficial:', siteCopied:'link do guia copiado', idxOpen:'Índice e filtros', idxClose:'Fechar índice', dateFmt:'dmy'}, G.UI||{});
+  const STAMP = UI.stamp;
 
   const state = {mode:"social", plat:"all", tag:"all", ver:"all", q:"", focus:null};
   const list=$('#list'), search=$('#search'), searchM=$('#searchM'), countEl=$('#count'), emptyEl=$('#empty');
@@ -14,7 +15,7 @@
   const norm = s => (s||"").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"");
   const esc = s => String(s).replace(/[&<>"']/g, c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
   const strip = s => String(s).replace(/<[^>]+>/g,"");
-  const fmtDate = iso => { const [y,m,d]=iso.split('-'); return `${d}/${m}/${y}`; };
+  const fmtDate = iso => { const [y,m,d]=iso.split('-'); return UI.dateFmt==='mdy'?`${m}/${d}/${y}`:`${d}/${m}/${y}`; };
   const cardUrl = id => `${SITE}/#card=${id}`;
   const numOf = {}; G.DATA.forEach((d,i)=>numOf[d.id]=String(i+1).padStart(2,'0'));
 
@@ -31,7 +32,7 @@
   function renderCheck(){
     const c=G.CHECK[state.mode];
     $('#checkTitle').textContent=c.title;
-    $('#checkWho').textContent= state.mode==='social' ? 'Visão: conteúdo / social' : 'Visão: mídia';
+    $('#checkWho').textContent= state.mode==='social' ? UI.viewSocial : UI.viewMidia;
     $('#checkList').innerHTML=c.items.map(i=>`<li>${esc(i)}</li>`).join('');
     $('#checkNote').textContent=c.note;
   }
@@ -55,25 +56,25 @@
     const links=[{u:d.src,l:d.srcLabel}].concat(d.more||[]);
     const srcHtml=links.map(x=>`<a href="${esc(x.u)}" target="_blank" rel="noopener">${esc(x.l)}</a>`).join(' · ');
     let prat='';
-    if(state.mode==='social' && d.social) prat=`<dl class="prat"><dt>Social</dt><dd>${esc(d.social)}</dd></dl>`;
-    else if(state.mode==='midia'){ prat=`<dl class="prat"><dt>Mídia</dt><dd>${esc(d.midia)}</dd>${d.social?`<dt>Social</dt><dd>${esc(d.social)}</dd>`:''}</dl>`; }
+    if(state.mode==='social' && d.social) prat=`<dl class="prat"><dt>${UI.social}</dt><dd>${esc(d.social)}</dd></dl>`;
+    else if(state.mode==='midia'){ prat=`<dl class="prat"><dt>${UI.midia}</dt><dd>${esc(d.midia)}</dd>${d.social?`<dt>${UI.social}</dt><dd>${esc(d.social)}</dd>`:''}</dl>`; }
     const specs=d.specs?`<div class="specs"><div class="t">${esc(d.specs.title)}</div><ul>${d.specs.items.map(s=>`<li>${esc(s)}</li>`).join('')}</ul></div>`:'';
-    const fonte=d.fonte==='pratica'?`<span class="fonte-pratica">experiência nas contas</span>`:`<span class="fonte-doc">doc oficial</span>`;
+    const fonte=d.fonte==='pratica'?`<span class="fonte-pratica">${UI.fontePratica}</span>`:`<span class="fonte-doc">${UI.fonteDoc}</span>`;
     return `
     <article class="entry" id="c-${d.id}" style="--i:${Math.min(i,24)}" data-id="${d.id}">
       <div class="num">${numOf[d.id]}</div>
       <div>
-        ${best?`<div class="best">★ Melhor resposta pra sua busca</div>`:''}
+        ${best?`<div class="best">${UI.best}</div>`:''}
         <div class="plat"><span class="dot" style="background:${PLAT[d.p].c}"></span>${PLAT[d.p].l}</div>
         <div class="head"><h3 class="q">${esc(d.q)}</h3><span class="stamp ${d.v}">${STAMP[d.v]}</span></div>
         <p class="a">${d.a}</p>
         ${prat}${specs}
-        <div class="meta"><span>verificado ${fmtDate(d.verified)}</span><span>·</span>${fonte}<span>·</span><span class="src">fonte: ${srcHtml}</span></div>
+        <div class="meta"><span>${UI.verified} ${fmtDate(d.verified)}</span><span>·</span>${fonte}<span>·</span><span class="src">${UI.fonte} ${srcHtml}</span></div>
         <div class="acts">
-          <button type="button" data-act="link" data-id="${d.id}">copiar link</button>
-          <button type="button" data-act="wa" data-id="${d.id}">mandar no WhatsApp</button>
-          <button type="button" data-act="copy" data-id="${d.id}">copiar resposta</button>
-          <button type="button" data-act="report" data-id="${d.id}">achou erro?</button>
+          <button type="button" data-act="link" data-id="${d.id}">${UI.copyLink}</button>
+          <button type="button" data-act="wa" data-id="${d.id}">${UI.wa}</button>
+          <button type="button" data-act="copy" data-id="${d.id}">${UI.copyAns}</button>
+          <button type="button" data-act="report" data-id="${d.id}">${UI.report}</button>
         </div>
       </div>
     </article>`;
@@ -91,7 +92,7 @@
       let i=0;
       for(const p of ORDER){
         const grp=items.filter(x=>x.d.p===p); if(!grp.length) continue;
-        html+=`<div class="plat-h"><span class="dot" style="background:${PLAT[p].c}"></span><h3>${PLAT[p].l}</h3><span class="mono">${grp.length} ${grp.length===1?'pergunta':'perguntas'}</span></div>`;
+        html+=`<div class="plat-h"><span class="dot" style="background:${PLAT[p].c}"></span><h3>${PLAT[p].l}</h3><span class="mono">${grp.length} ${grp.length===1?UI.one:UI.many}</span></div>`;
         html+=grp.map(x=>entryHtml(x.d,i++,false)).join('');
       }
     } else {
@@ -100,7 +101,7 @@
     list.innerHTML=html;
 
     const total=G.DATA.filter(d=>d.aud.includes(state.mode)).length;
-    countEl.innerHTML=`<span><b>${items.length}</b> de ${total}</span>${term?`<span>busca: “${esc(state.q.trim())}”</span>`:''}`;
+    countEl.innerHTML=`<span><b>${items.length}</b> ${UI.of} ${total}</span>${term?`<span>${UI.search} “${esc(state.q.trim())}”</span>`:''}`;
     emptyEl.style.display=items.length?'none':'block';
     const dirty=state.plat!=='all'||state.tag!=='all'||state.ver!=='all'||state.q.trim()!=='';
     $('#reset').classList.toggle('show',dirty);
@@ -112,9 +113,9 @@
   list.addEventListener('click', async e=>{
     const btn=e.target.closest('[data-act]'); if(!btn) return;
     const d=G.DATA.find(x=>x.id===btn.dataset.id); if(!d) return;
-    const plain=`${numOf[d.id]} · ${d.q}\n${STAMP[d.v].toUpperCase()}. ${strip(d.a)}\nFonte oficial: ${d.src}\n${cardUrl(d.id)}`;
-    if(btn.dataset.act==='link'){ await copy(cardUrl(d.id)); toast('link copiado'); }
-    if(btn.dataset.act==='copy'){ await copy(plain); toast('resposta copiada'); }
+    const plain=`${numOf[d.id]} · ${d.q}\n${STAMP[d.v].toUpperCase()}. ${strip(d.a)}\n${UI.officialSrc} ${d.src}\n${cardUrl(d.id)}`;
+    if(btn.dataset.act==='link'){ await copy(cardUrl(d.id)); toast(UI.linkCopied); }
+    if(btn.dataset.act==='copy'){ await copy(plain); toast(UI.ansCopied); }
     if(btn.dataset.act==='wa'){ window.open('https://wa.me/?text='+encodeURIComponent(plain),'_blank','noopener'); }
     if(btn.dataset.act==='report'){ openReport(d); }
   });
@@ -133,7 +134,7 @@
   document.addEventListener('keydown',e=>{ if(e.key==='/' && !e.target.closest('input,textarea')){ e.preventDefault(); (innerWidth<=900?searchM:search).focus(); } if(e.key==='Escape'){ if(e.target===search||e.target===searchM){ setQ(''); } closeReport(); } });
   function resetAll(){ state.plat='all'; state.tag='all'; state.ver='all'; pressGroup($('#toc'),'all','data-plat'); pressGroup($('#fTag'),'all','data-f'); pressGroup($('#fVer'),'all','data-f'); setQ(''); }
   $('#reset').addEventListener('click',resetAll); $('#emptyReset').addEventListener('click',resetAll);
-  $('#mtoggle').addEventListener('click',()=>{ const a=$('#index'); const open=!a.classList.contains('open'); a.classList.toggle('open',open); $('#mtoggle').setAttribute('aria-expanded',String(open)); $('#mtoggle').textContent=open?'Fechar índice':'Índice e filtros'; });
+  $('#mtoggle').addEventListener('click',()=>{ const a=$('#index'); const open=!a.classList.contains('open'); a.classList.toggle('open',open); $('#mtoggle').setAttribute('aria-expanded',String(open)); $('#mtoggle').textContent=open?UI.idxClose:UI.idxOpen; });
 
   /* deep link */
   function writeHash(){
@@ -158,39 +159,54 @@
   }
   function focusCard(){ if(!state.focus) return; const el=document.getElementById('c-'+state.focus); if(!el) return; setTimeout(()=>{ el.scrollIntoView({behavior:'smooth',block:'start'}); el.classList.add('flash'); },150); }
 
+  /* envio de formulário: Web3Forms (chave em META.formsKey) ou, sem chave, Netlify Forms */
+  async function sendForm(f, subject){
+    const fd=new FormData(f);
+    if(fd.get('bot-field')) return; // honeypot
+    if(G.META.formsKey){
+      const body={access_key:G.META.formsKey, subject:'[Pode impulsionar?] '+subject, from_name:'Pode impulsionar?', idioma:G.META.lang||'pt-BR', pagina:location.href};
+      for(const [k,v] of fd.entries()){ if(k!=='form-name' && k!=='bot-field') body[k]=v; }
+      const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(body)});
+      const j=await r.json().catch(()=>({})); if(!r.ok || j.success===false) throw new Error(j.message||r.status);
+    } else {
+      const r=await fetch(location.pathname,{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(fd).toString()});
+      if(!r.ok) throw new Error(r.status);
+    }
+  }
+
   /* reportar */
   const modal=$('#reportModal');
-  function openReport(d){ $('#rCard').value=d?`${d.id}: ${d.q}`:'Geral'; $('#rCardLabel').textContent=d?`${numOf[d.id]} · ${d.q}`:'Sugestão geral (correção ou boa prática)'; $('#rMsg').value=''; $('#rOk').style.display='none'; $('#rForm').style.display='block'; modal.classList.add('show'); setTimeout(()=>$('#rMsg').focus(),50); }
+  function openReport(d){ $('#rCard').value=d?`${d.id}: ${d.q}`:UI.general; $('#rCardLabel').textContent=d?`${numOf[d.id]} · ${d.q}`:UI.generalLabel; $('#rMsg').value=''; $('#rOk').style.display='none'; $('#rForm').style.display='block'; modal.classList.add('show'); setTimeout(()=>$('#rMsg').focus(),50); }
   function closeReport(){ modal.classList.remove('show'); }
   $('#reportClose').addEventListener('click',closeReport); modal.addEventListener('click',e=>{ if(e.target===modal) closeReport(); });
   $('#reportGeneral').addEventListener('click',()=>openReport(null));
   $('#rForm').addEventListener('submit', async e=>{
-    e.preventDefault(); const f=e.target; const data=new URLSearchParams(new FormData(f)).toString();
-    const btn=f.querySelector('button[type=submit]'); btn.disabled=true; btn.textContent='Enviando…';
-    try{ const r=await fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:data}); if(!r.ok) throw new Error(r.status); f.style.display='none'; $('#rOk').style.display='block'; }
-    catch(err){ toast('não deu pra enviar agora, tenta de novo'); }
-    btn.disabled=false; btn.textContent='Enviar';
+    e.preventDefault(); const f=e.target;
+    const btn=f.querySelector('button[type=submit]'); btn.disabled=true; btn.textContent=UI.sending;
+    try{ await sendForm(f, 'Correção: '+($('#rCardLabel').textContent||'')); f.style.display='none'; $('#rOk').style.display='block'; }
+    catch(err){ toast(UI.sendFail); }
+    btn.disabled=false; btn.textContent=UI.send;
   });
 
   /* pergunte */
   $('#askForm').addEventListener('submit', async e=>{
-    e.preventDefault(); const f=e.target; const data=new URLSearchParams(new FormData(f)).toString();
-    const btn=f.querySelector('button[type=submit]'); btn.disabled=true; btn.textContent='Enviando…';
-    try{ const r=await fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:data}); if(!r.ok) throw new Error(r.status); f.classList.add('sent'); toast('pergunta enviada'); }
-    catch(err){ toast('não deu pra enviar agora, tenta de novo'); }
-    btn.disabled=false; btn.textContent='Enviar pergunta';
+    e.preventDefault(); const f=e.target;
+    const btn=f.querySelector('button[type=submit]'); btn.disabled=true; btn.textContent=UI.sending;
+    try{ await sendForm(f, 'Pergunta: '+($('#aPlat').value||'')); f.classList.add('sent'); toast(UI.qSent); }
+    catch(err){ toast(UI.sendFail); }
+    btn.disabled=false; btn.textContent=UI.sendQ;
   });
 
   /* boas práticas, changelog, share */
   $('#bp').innerHTML=G.BOAS.map(g=>`<div class="g"><h3>${esc(g.grupo)}</h3><dl>${g.itens.map(i=>`<dt>${esc(i.t)}</dt><dd>${esc(i.d)}</dd>`).join('')}</dl></div>`).join('');
   $('#log').innerHTML=[...G.CHANGELOG].reverse().map(c=>`<li><time>${fmtDate(c.date)}</time><span>${esc(c.text)}</span></li>`).join('');
-  $('#version').textContent=`versão ${G.META.version} · atualizado em ${fmtDate(G.META.updated)}`;
-  const shareText=`Pode impulsionar? O que pode e não pode receber mídia em Meta, Google/YouTube, LinkedIn e TikTok, com fonte oficial: ${SITE}`;
-  $('#shareSite').addEventListener('click', async ()=>{ if(navigator.share){ try{ await navigator.share({title:'Pode impulsionar?',text:shareText,url:SITE}); return; }catch(e){} } await copy(SITE); toast('link do guia copiado'); });
+  $('#version').textContent=`${UI.version} ${G.META.version} · ${UI.updated} ${fmtDate(G.META.updated)}`;
+  const shareText=`${UI.shareText} ${SITE}`;
+  $('#shareSite').addEventListener('click', async ()=>{ if(navigator.share){ try{ await navigator.share({title:UI.shareTitle,text:shareText,url:SITE}); return; }catch(e){} } await copy(SITE); toast(UI.siteCopied); });
   $('#shareWa').href='https://wa.me/?text='+encodeURIComponent(shareText);
 
   const totop=$('#totop'); window.addEventListener('scroll',()=>totop.classList.toggle('show',scrollY>700),{passive:true}); totop.addEventListener('click',()=>scrollTo({top:0,behavior:'smooth'}));
-  if('serviceWorker' in navigator && location.protocol==='https:'){ navigator.serviceWorker.register('sw.js').catch(()=>{}); }
+  if('serviceWorker' in navigator && location.protocol==='https:'){ navigator.serviceWorker.register(G.META.sw||'sw.js').catch(()=>{}); }
 
   readHash(); renderCheck(); counts(); render(); focusCard();
 })();

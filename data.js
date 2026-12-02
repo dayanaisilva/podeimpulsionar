@@ -3,7 +3,8 @@ window.GUIA = {
   "META": {
     "version": "1.2.1",
     "updated": "2026-12-02",
-    "site": "https://podeimpulsionar.pingadomidia.com.br"
+    "site": "https://podeimpulsionar.pingadomidia.com.br",
+    "formsKey": ""
   },
   "CHECK": {
     "social": {
