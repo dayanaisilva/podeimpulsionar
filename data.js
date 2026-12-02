@@ -1,35 +1,35 @@
-// Base de dados do guia. Cada card tem fonte oficial, data de verificação e tipo de fonte (doc = documentação da plataforma; pratica = experiência nas contas operadas).
+// Base de dados do guia. Cada pergunta tem fonte oficial, data de verificação e tipo de fonte (doc = documentação da plataforma; pratica = experiência nas contas operadas).
 window.GUIA = {
   "META": {
-    "version": "1.1.0",
+    "version": "1.2.0",
     "updated": "2026-12-02",
     "site": "https://podeimpulsionar.pingadomidia.com.br"
   },
   "CHECK": {
     "social": {
-      "title": "Antes de publicar um post que vai receber mídia, confere",
+      "title": "Antes de publicar um post que vai receber mídia",
       "items": [
-        "Som: original ou liberado pra uso comercial (música em alta não)",
-        "Carrossel: só imagens e no máximo 10 páginas. Misto ou com mais de 10 não impulsiona",
-        "Sem filtro de terceiro, GIF ou figurinha interativa",
-        "Sem marca d'água de outra rede (logo do TikTok, por exemplo)",
-        "No TikTok, só vídeo recebe mídia; foto e carrossel de imagem ficam no orgânico",
-        "Legenda sem “você” apontando característica da pessoa, sem antes e depois, sem promessa de número",
-        "Vai impulsionar? Avisa a mídia antes de publicar, pra checar se o post passa"
+        "Som original ou liberado pra uso comercial. Música em alta, não.",
+        "Carrossel só de imagens, até 10 páginas.",
+        "Sem filtro de terceiro, GIF ou figurinha interativa.",
+        "Sem marca d'água de outra rede.",
+        "No TikTok, só vídeo recebe mídia.",
+        "Legenda sem “você” apontando característica da pessoa, sem antes e depois, sem promessa de número.",
+        "Avisa a mídia antes de publicar, pra ela checar se passa."
       ],
-      "note": "Post que não passa não vira dark post: ele precisa ser republicado do jeito certo."
+      "note": "Post que não passa não vira dark post. Ele é republicado do jeito certo."
     },
     "midia": {
-      "title": "Antes de impulsionar, confere",
+      "title": "Antes de impulsionar",
       "items": [
-        "Só “usar publicação existente”. Se vier inelegível, devolve pro conteúdo com o motivo (sem dark post)",
-        "Carrossel misto ou com mais de 10 páginas, música protegida, filtro ou figurinha interativa: inelegível, nem tenta",
-        "Categoria Especial marcada quando for crédito, financeiro, emprego, moradia ou política",
-        "Acesso: papel certo na Página e na conta de anúncios",
-        "Spark Ads (TikTok): só vídeo; conta vinculada ou código de autorização, com prazo",
-        "A legenda do post é o texto do anúncio: sem atributo pessoal, promessa irreal ou pedido de dado bancário"
+        "Só “usar publicação existente”. Inelegível volta pro social com o motivo.",
+        "Carrossel misto ou com mais de 10 páginas, música protegida, filtro, figurinha: inelegível.",
+        "Categoria Especial marcada em crédito, financeiro, emprego, moradia e política.",
+        "Papel certo na Página e na conta de anúncios.",
+        "Spark Ads: só vídeo; conta vinculada ou código, com prazo.",
+        "Legenda do post é o texto do anúncio."
       ],
-      "note": "Cada card tem o link oficial. Em dúvida, a plataforma manda."
+      "note": "Em dúvida, o link oficial da pergunta. A plataforma manda."
     }
   },
   "CHANGELOG": [
@@ -52,6 +52,10 @@ window.GUIA = {
     {
       "date": "2026-12-02",
       "text": "TikTok: foto confirmada como \"não impulsiona\" pela doc (Spark Ads só promove vídeo). Card ganhou as specs oficiais do Carousel Ad caso um dia seja dark post."
+    },
+    {
+      "date": "2026-12-02",
+      "text": "v1.2: redesign no formato de manual editorial, texto reescrito e seção de boas práticas."
     }
   ],
   "DATA": [
@@ -66,16 +70,16 @@ window.GUIA = {
         "social",
         "midia"
       ],
-      "q": "Dá pra impulsionar um carrossel que mistura foto e vídeo?",
-      "a": "Não. Pra impulsionar post existente, a Meta aceita carrossel só de imagens. Carrossel com foto e vídeo juntos não entra como publicação existente, e o Gerenciador devolve o post como inelegível. Isso só rodaria como anúncio criado na campanha (dark post), que não é o nosso fluxo. Se o conteúdo precisa de vídeo, publica o vídeo separado (ou um Reels) e impulsiona ele.",
-      "social": "Vai impulsionar? Carrossel só de imagens. Se tem vídeo, publica separado ou faz um Reels.",
-      "midia": "Em “usar publicação existente”, carrossel misto não aparece como elegível. Sem dark post: devolve pro conteúdo com esse motivo.",
+      "q": "Carrossel com foto e vídeo misturados",
+      "a": "Não impulsiona. Quando a Meta lista o que aceita como publicação existente, carrossel entra só na versão de imagens. Um carrossel que mistura foto e vídeo volta do Gerenciador como inelegível, e não existe botão escondido que resolva isso. Se a ideia precisa de vídeo, o vídeo vai num post próprio (ou num Reels), e é esse post que recebe a verba.",
+      "social": "Carrossel que vai receber mídia é só de imagem. Vídeo vai separado.",
+      "midia": "Não aparece em “usar publicação existente”. Volta pro social com o motivo; não sobe dark post no lugar.",
       "src": "https://developers.facebook.com/docs/instagram/ads-api/guides/use-posts-as-ads/",
-      "srcLabel": "Meta — Usar posts como anúncio",
+      "srcLabel": "Meta: Usar posts como anúncio",
       "more": [
         {
           "u": "https://developers.facebook.com/documentation/ads-commerce/marketing-api/ad-creative/threads-ads/creation/use-posts-as-ads",
-          "l": "Meta — Tipos de mídia de post existente"
+          "l": "Meta: Tipos de mídia de post existente"
         }
       ],
       "verified": "2026-12-02",
@@ -92,16 +96,16 @@ window.GUIA = {
         "social",
         "midia"
       ],
-      "q": "Carrossel com mais de 10 páginas dá pra impulsionar?",
-      "a": "Não. O Instagram deixa publicar carrossel com até 20 páginas no orgânico, mas o formato de anúncio em carrossel da Meta vai de 2 a 10 cartões. Post com 11 páginas ou mais passa do limite e não entra como publicação existente. Se o post vai receber mídia, fecha em no máximo 10 páginas, todas em imagem.",
-      "social": "Carrossel pra impulsionar: no máximo 10 páginas. O resto do conteúdo vai pra outro post.",
-      "midia": "Carrossel orgânico acima de 10 cartões não é elegível; o formato de anúncio aceita de 2 a 10. Devolve pro conteúdo com esse motivo.",
+      "q": "Carrossel com mais de 10 páginas",
+      "a": "Não impulsiona. O Instagram deixa publicar até 20 páginas no orgânico, mas o anúncio em carrossel da Meta vai de 2 a 10 cartões. A partir da página 11 o post passa do limite e não entra como publicação existente. Pra impulsionar, o carrossel fecha em 10.",
+      "social": "Tem mais de 10 páginas? Divide em dois posts e impulsiona o primeiro.",
+      "midia": "Acima de 10 cartões o post não é elegível. Limite do formato: 2 a 10.",
       "src": "https://www.facebook.com/business/help/1114358518575630",
-      "srcLabel": "Meta Business — Especificações de carrossel",
+      "srcLabel": "Meta Business: Especificações de carrossel",
       "more": [
         {
           "u": "https://www.facebook.com/business/ads-guide/update/carousel/instagram-feed/link-clicks",
-          "l": "Meta — Specs de carrossel no feed do Instagram"
+          "l": "Meta: Specs de carrossel no feed do Instagram"
         }
       ],
       "verified": "2026-12-02",
@@ -118,16 +122,16 @@ window.GUIA = {
         "social",
         "midia"
       ],
-      "q": "Post de imagem única ou carrossel só de fotos, dá pra impulsionar?",
-      "a": "Dá. Foto única e carrossel de imagens são os formatos de feed que mais passam tranquilo, desde que o post esteja sem música protegida e sem elemento interativo. O carrossel entra inteiro, cada cartão do jeito que está no perfil.",
-      "social": "Carrossel pra impulsionar: todas as peças em imagem, com texto legível no celular.",
-      "midia": "Seleciona o post em “usar publicação existente”; o carrossel vem com todos os cartões do orgânico.",
+      "q": "Imagem única ou carrossel só de fotos",
+      "a": "Impulsiona. São os dois formatos de feed que menos dão trabalho. O carrossel entra inteiro, com os cartões na ordem em que estão no perfil. O que derruba é sempre outra coisa: música protegida, figurinha interativa, filtro.",
+      "social": "Imagem em boa resolução, texto legível no celular, e nada de música em alta na publicação.",
+      "midia": "Seleciona em “usar publicação existente”. O carrossel vem com todos os cartões.",
       "src": "https://developers.facebook.com/docs/instagram/ads-api/guides/use-posts-as-ads/",
-      "srcLabel": "Meta — Usar posts como anúncio",
+      "srcLabel": "Meta: Usar posts como anúncio",
       "more": [
         {
           "u": "https://transparency.meta.com/pt-br/policies/ad-standards",
-          "l": "Meta — Padrões de Publicidade"
+          "l": "Meta: Padrões de Publicidade"
         }
       ],
       "verified": "2026-12-02",
@@ -144,16 +148,16 @@ window.GUIA = {
         "social",
         "midia"
       ],
-      "q": "O post tem música em alta ou com direito autoral. Consigo impulsionar?",
-      "a": "Não. As faixas em alta da biblioteca do Instagram são liberadas só pra uso pessoal, então o post com elas não entra como publicação existente. A Meta escaneia o áudio e marca como inelegível. Pra impulsionar, o post precisa estar com áudio próprio, faixa livre de direitos ou música licenciada pra publicidade. Se já publicou com música em alta, não tem jeito: precisa de um post novo com som liberado.",
-      "social": "Se o post vai receber mídia, publica com áudio próprio ou faixa liberada. Música em alta só no post que fica orgânico.",
-      "midia": "Vem como inelegível no “usar publicação existente”. Sem dark post: pede republicação com som liberado.",
+      "q": "Post com música em alta ou com direito autoral",
+      "a": "Não impulsiona. As faixas em alta da biblioteca do Instagram são liberadas pra uso pessoal, não pra anúncio. A Meta escaneia o áudio, encontra a faixa protegida e marca o post como inelegível. Não dá pra trocar o som depois de publicado, então um post desses só serve pro orgânico. Pra impulsionar, o post precisa nascer com áudio próprio, faixa livre de direitos ou música licenciada pra publicidade.",
+      "social": "Post que vai receber mídia usa áudio próprio ou faixa liberada. Música em alta fica pros posts que vão ficar só no orgânico.",
+      "midia": "Vem inelegível. Pede republicação com som liberado; não recria como dark post.",
       "src": "https://developers.facebook.com/docs/instagram/ads-api/guides/use-posts-as-ads/",
-      "srcLabel": "Meta — Usar posts como anúncio",
+      "srcLabel": "Meta: Usar posts como anúncio",
       "more": [
         {
           "u": "https://transparency.meta.com/pt-br/policies/ad-standards",
-          "l": "Meta — Padrões de Publicidade"
+          "l": "Meta: Padrões de Publicidade"
         }
       ],
       "verified": "2026-12-02",
@@ -170,16 +174,16 @@ window.GUIA = {
         "social",
         "midia"
       ],
-      "q": "Consigo impulsionar um Reels?",
-      "a": "Consegue, desde que ele esteja limpo de coisa de terceiro: música com copyright, GIF, figurinha interativa ou filtro de câmera. E se tiver elemento clicável, também não passa. Reels gravado sem isso impulsiona tranquilo.",
+      "q": "Reels",
+      "a": "Impulsiona, desde que o Reels não carregue nada de terceiro: música com copyright, GIF, figurinha interativa ou filtro de câmera. Elemento clicável também derruba. Um Reels gravado limpo passa sem problema.",
       "social": "Reels pra impulsionar: sem filtro de terceiro, sem GIF, sem figurinha interativa, som liberado.",
-      "midia": "Reels com elemento tocável ou música protegida vem inelegível. Pede o Reels republicado limpo.",
+      "midia": "Se vier inelegível, é um desses elementos. Pede o Reels republicado sem ele.",
       "src": "https://developers.facebook.com/docs/instagram/ads-api/guides/use-posts-as-ads/",
-      "srcLabel": "Meta — Usar posts como anúncio",
+      "srcLabel": "Meta: Usar posts como anúncio",
       "more": [
         {
           "u": "https://www.facebook.com/business/help/240208966080581",
-          "l": "Meta Business — Sobre posts turbinados"
+          "l": "Meta Business: Sobre posts turbinados"
         }
       ],
       "verified": "2026-12-02",
@@ -196,16 +200,16 @@ window.GUIA = {
         "social",
         "midia"
       ],
-      "q": "E Stories, dá pra colocar verba?",
-      "a": "Dá, enquanto o Story tá no ar e é de um cartão só. Só valem efeitos e figurinhas da própria Instagram, filtro de terceiro derruba. Story de vários cartões não é suportado. Depois que expira, acabou.",
-      "social": "Story pra impulsionar: um cartão só, efeitos nativos, e avisa a mídia antes das 24h.",
-      "midia": "Só Stories ativos entram em “usar publicação existente”, e só de um cartão. Expirou, não dá mais.",
+      "q": "Stories",
+      "a": "Impulsiona enquanto estiver no ar, e só se for de um cartão. Stories de vários cartões não entram. Valem efeitos e figurinhas da própria Instagram; filtro de terceiro tira a elegibilidade. Expirou, acabou.",
+      "social": "Story pra impulsionar: um cartão, efeitos nativos, e avisa a mídia antes de ele expirar.",
+      "midia": "Em “usar publicação existente” só aparecem Stories ativos e de um cartão.",
       "src": "https://help.instagram.com/2281642782069520/",
-      "srcLabel": "Instagram — Impulsionar um story",
+      "srcLabel": "Instagram: Impulsionar um story",
       "more": [
         {
           "u": "https://developers.facebook.com/docs/instagram/ads-api/guides/use-posts-as-ads/",
-          "l": "Meta — Usar posts como anúncio"
+          "l": "Meta: Usar posts como anúncio"
         }
       ],
       "verified": "2026-12-02",
@@ -222,16 +226,16 @@ window.GUIA = {
         "social",
         "midia"
       ],
-      "q": "O Gerenciador não deixa usar esse post. E agora?",
-      "a": "Quase sempre é uma de duas coisas. Ou é o conteúdo do post (música protegida, filtro, elemento interativo, carrossel misto, post compartilhado, álbum, IGTV, ou post publicado antes de a conta virar profissional), e aí o post não impulsiona: precisa de um novo, publicado do jeito certo. Ou é acesso: conta não profissional, Instagram sem Página vinculada, sem conta de anúncios, ou teu usuário sem o papel certo. E se a conta ou o ativo tiver restrição da Meta, trava até resolver.",
-      "social": "Se a mídia devolver o post com o motivo, é regra da plataforma, não implicância. Republica do jeito certo.",
-      "midia": "Checa o motivo na seleção do post. Conteúdo: devolve pro social com o motivo. Acesso: confere papel na Página e na conta de anúncios.",
+      "q": "O Gerenciador não deixa usar o post",
+      "a": "Quase sempre é um de dois motivos. O primeiro é o conteúdo: música protegida, filtro, elemento interativo, carrossel misto, mais de 10 páginas, post compartilhado, álbum, IGTV ou post publicado antes de a conta virar profissional. Nesses casos o post não impulsiona e precisa de um novo, publicado do jeito certo. O segundo é acesso: conta que não é profissional, Instagram sem Página vinculada, conta de anúncios faltando ou seu usuário sem o papel certo. Se a conta ou o ativo estiver com restrição da Meta, trava até resolver.",
+      "social": "Se a mídia devolver o post com o motivo, não é implicância. Republica do jeito certo.",
+      "midia": "Olha o motivo na tela de seleção. Conteúdo: devolve pro social. Acesso: confere papéis na Página e na conta de anúncios.",
       "src": "https://developers.facebook.com/docs/instagram/ads-api/guides/use-posts-as-ads/",
-      "srcLabel": "Meta — Usar posts como anúncio",
+      "srcLabel": "Meta: Usar posts como anúncio",
       "more": [
         {
           "u": "https://www.facebook.com/business/help/1049406878442523",
-          "l": "Meta Business — Problemas ao impulsionar"
+          "l": "Meta Business: Problemas ao impulsionar"
         }
       ],
       "verified": "2026-12-02",
@@ -248,16 +252,16 @@ window.GUIA = {
         "social",
         "midia"
       ],
-      "q": "O post tem filtro ou figurinha interativa. Atrapalha?",
-      "a": "Atrapalha. Filtro e qualquer coisa interativa ou clicável deixam o post de fora do impulsionamento. Não tem como tirar depois: o post precisa ser publicado sem esses recursos.",
-      "social": "Filtro e figurinha interativa só no post que vai ficar orgânico.",
-      "midia": "Inelegível em “usar publicação existente”; pede republicação sem o recurso.",
+      "q": "Post com filtro ou figurinha interativa",
+      "a": "Não impulsiona. Filtro e qualquer elemento interativo ou clicável deixam o post de fora. Como não dá pra tirar depois de publicado, o jeito é publicar de novo sem o recurso.",
+      "social": "Filtro e figurinha interativa só em post que vai ficar no orgânico.",
+      "midia": "Inelegível. Pede republicação sem o recurso.",
       "src": "https://developers.facebook.com/docs/instagram/ads-api/guides/use-posts-as-ads/",
-      "srcLabel": "Meta — Usar posts como anúncio",
+      "srcLabel": "Meta: Usar posts como anúncio",
       "more": [
         {
           "u": "https://help.instagram.com/2281642782069520/",
-          "l": "Instagram — Impulsionar um story"
+          "l": "Instagram: Impulsionar um story"
         }
       ],
       "verified": "2026-12-02",
@@ -274,16 +278,16 @@ window.GUIA = {
         "social",
         "midia"
       ],
-      "q": "Post de crédito ou produto financeiro, posso impulsionar normal?",
-      "a": "Pode, só tem regra. Esse tipo de conteúdo entra nas Categorias Especiais da Meta (crédito e serviços financeiros), e isso corta parte da segmentação: nada de filtrar por idade restrita, gênero ou CEP, por exemplo. A mídia marca a categoria na campanha e fala só com maiores de 18.",
-      "social": "Conteúdo de crédito ou financeiro tem regra extra de segmentação. Combina com a mídia antes de prometer alcance pra esse tema.",
-      "midia": "Marca a Categoria Especial (crédito / produtos e serviços financeiros) no nível da campanha. Remove segmentação por idade restrita, gênero e CEP; público 18+.",
+      "q": "Post de crédito ou produto financeiro",
+      "a": "Impulsiona, com regra. Crédito e serviços financeiros entram nas Categorias Especiais da Meta. Isso corta parte da segmentação (idade restrita, gênero e CEP, por exemplo), obriga a marcar a categoria na campanha e limita o público a maiores de 18.",
+      "social": "Esse tema tem menos segmentação disponível. Combina a expectativa de alcance com a mídia antes.",
+      "midia": "Marca a Categoria Especial na campanha. Sem idade restrita, gênero ou CEP; público 18+.",
       "src": "https://developers.facebook.com/docs/marketing-api/audiences/special-ad-category",
-      "srcLabel": "Meta — Categorias Especiais",
+      "srcLabel": "Meta: Categorias Especiais",
       "more": [
         {
           "u": "https://transparency.meta.com/pt-br/policies/ad-standards/restricted-goods-services/financial-services/",
-          "l": "Meta — Serviços financeiros"
+          "l": "Meta: Serviços financeiros"
         }
       ],
       "verified": "2026-12-02",
@@ -300,16 +304,16 @@ window.GUIA = {
         "social",
         "midia"
       ],
-      "q": "O post pode pedir dado bancário ou do cartão da pessoa?",
-      "a": "Não, em hipótese nenhuma. Anúncio de produto financeiro não pode pedir dado pessoal nem financeiro, tipo conta, cartão ou número de roteamento. Pra Meta isso é violação de privacidade, e vale pra legenda do post também, porque ela vira o texto do anúncio.",
-      "social": "Nada de “manda seu CPF/conta” na arte ou na legenda. Direciona pra canal oficial.",
-      "midia": "Reprovação por violação de privacidade. Revisa legenda e destino: nenhum pedido de dado bancário ou cartão.",
+      "q": "Pedir dado bancário ou do cartão no post",
+      "a": "Não pode, em nenhuma hipótese. Anúncio de produto financeiro não pode pedir dado pessoal nem financeiro: conta, cartão, número de roteamento. A Meta trata como violação de privacidade. Como a legenda do post vira o texto do anúncio, a regra vale pra legenda também.",
+      "social": "Nada de “manda seu CPF/conta” na arte nem na legenda. Aponta pro canal oficial.",
+      "midia": "Reprova por violação de privacidade. Revisa legenda e destino.",
       "src": "https://transparency.meta.com/pt-br/policies/ad-standards/restricted-goods-services/financial-services/",
-      "srcLabel": "Meta — Serviços financeiros",
+      "srcLabel": "Meta: Serviços financeiros",
       "more": [
         {
           "u": "https://developers.facebook.com/docs/marketing-api/audiences/special-ad-category",
-          "l": "Meta — Categorias Especiais"
+          "l": "Meta: Categorias Especiais"
         }
       ],
       "verified": "2026-12-02",
@@ -326,16 +330,16 @@ window.GUIA = {
         "social",
         "midia"
       ],
-      "q": "Conteúdo de tema social ou político dá pra impulsionar?",
-      "a": "Dá, mas tem burocracia primeiro. Precisa de autorização e do selo “pago por”. No Brasil isso passa por CPF, comprovante de endereço e verificação em duas etapas. Enquanto esse processo não tá fechado, o anúncio não roda.",
-      "social": "Tema social ou político tem processo de autorização antes. Não promete prazo de veiculação sem checar com a mídia.",
-      "midia": "Conclui a autorização de anúncios sobre temas sociais, eleições ou política na conta (CPF, endereço, 2FA) e usa o selo “pago por”.",
+      "q": "Tema social, eleição ou política",
+      "a": "Impulsiona depois de uma burocracia. A Meta exige autorização prévia e o selo “pago por”. No Brasil o processo passa por CPF, comprovante de endereço e verificação em duas etapas. Enquanto não concluir, o anúncio não roda.",
+      "social": "Tem autorização antes. Não promete data de veiculação sem checar com a mídia.",
+      "midia": "Conclui a autorização de anúncios sobre temas sociais, eleições ou política na conta e usa o selo “pago por”.",
       "src": "https://transparency.meta.com/pt-br/policies/ad-standards/SIEP-advertising/SIEP/",
-      "srcLabel": "Meta — Temas sociais, eleições ou política",
+      "srcLabel": "Meta: Temas sociais, eleições ou política",
       "more": [
         {
           "u": "https://transparency.meta.com/pt-br/policies/ad-standards",
-          "l": "Meta — Padrões de Publicidade"
+          "l": "Meta: Padrões de Publicidade"
         }
       ],
       "verified": "2026-12-02",
@@ -352,12 +356,12 @@ window.GUIA = {
         "social",
         "midia"
       ],
-      "q": "Aquela regra dos 20% de texto na imagem ainda existe?",
-      "a": "Não reprova mais. A regra antiga que barrava imagem com mais de 20% de texto caiu lá em 2020, virou só recomendação. Então texto na arte não derruba o impulsionamento. Fica só a dica de não exagerar: arte muito carregada de texto costuma entregar menos e some fácil em tela pequena.",
-      "social": "Pode ter texto na arte. Só mantém legível no celular e deixa o essencial na legenda.",
-      "midia": "Sem bloqueio por texto. Ainda assim, arte carregada tende a custar mais.",
+      "q": "A regra dos 20% de texto na imagem",
+      "a": "Acabou em 2020. Texto na arte não reprova mais nem derruba a entrega por regra. O que continua valendo é bom senso: arte entupida de texto some no celular e costuma render menos.",
+      "social": "Pode ter texto na arte. Mantém legível no celular e deixa o essencial na legenda.",
+      "midia": "Sem bloqueio por texto. Arte carregada tende a entregar pior, mas não é regra.",
       "src": "https://transparency.meta.com/pt-br/policies/ad-standards",
-      "srcLabel": "Meta — Padrões de Publicidade",
+      "srcLabel": "Meta: Padrões de Publicidade",
       "more": [],
       "verified": "2026-12-02",
       "fonte": "doc"
@@ -373,12 +377,12 @@ window.GUIA = {
         "social",
         "midia"
       ],
-      "q": "Posso escrever “você está acima do peso?” ou “sabemos que você tem X”?",
-      "a": "Não. A Meta não deixa o anúncio afirmar nem insinuar característica pessoal de quem vê: idade, saúde, religião, situação financeira, orientação, essas coisas. Na prática, frase com “você” apontando pra um atributo cai (tipo “tem mais de 50?” ou “cansada de não emagrecer?”). E como a legenda do post vira o texto do anúncio, isso vale pra legenda também. O certo é falar do produto, não da pessoa: “nossa linha reduz linhas de expressão” no lugar de “acabe com SUAS rugas”.",
-      "social": "Evita “você” apontando característica da pessoa, na arte e na legenda. Fala do produto e do benefício.",
-      "midia": "Reprovação clássica por atributos pessoais. A legenda é o texto do anúncio: se tiver, o post precisa de legenda ajustada antes de impulsionar.",
+      "q": "Frases como “você está acima do peso?”",
+      "a": "Não pode. A Meta proíbe anúncio que afirme ou insinue uma característica de quem está vendo: idade, saúde, religião, dinheiro, orientação. Frase com “você” apontando pra um atributo cai (“tem mais de 50?”, “cansada de não emagrecer?”). A legenda é o texto do anúncio, então a regra vale pra legenda. O jeito é falar do produto, não da pessoa: “reduz linhas de expressão” em vez de “acabe com suas rugas”.",
+      "social": "Evita “você” apontando característica da pessoa, na arte e na legenda. Fala do produto.",
+      "midia": "Reprovação clássica por atributos pessoais. A legenda precisa mudar antes de impulsionar.",
       "src": "https://transparency.meta.com/pt-br/policies/ad-standards/objectionable-content/privacy-violations-personal-attributes/",
-      "srcLabel": "Meta — Atributos pessoais",
+      "srcLabel": "Meta: Atributos pessoais",
       "more": [],
       "verified": "2026-12-02",
       "fonte": "doc"
@@ -395,16 +399,16 @@ window.GUIA = {
         "social",
         "midia"
       ],
-      "q": "Posso usar foto de antes e depois (emagrecimento, estética)?",
-      "a": "Melhor não. A Meta barra imagem de antes e depois e qualquer coisa que gere autopercepção negativa (corpo na balança, dedo beliscando gordura) pra vender dieta, emagrecimento ou estética. Transformação de antes e depois em procedimento estético também entra na lista de restrição. Mostra o produto ou o serviço em uso, sem prometer transformação no corpo.",
-      "social": "Sem antes e depois, sem balança, sem beliscar gordura. Mostra o serviço acontecendo e o resultado sem comparação.",
-      "midia": "Políticas de Saúde e bem-estar e Saúde e aparência pessoal. Público 18+ pra emagrecimento e estética; evita imagem de comparação.",
+      "q": "Foto de antes e depois (emagrecimento, estética)",
+      "a": "Não pode. A Meta barra antes e depois e qualquer imagem que gere autopercepção negativa (corpo na balança, dedo beliscando gordura) pra vender dieta, emagrecimento ou estética. Transformação em procedimento estético entra na mesma lista. O que passa é o serviço acontecendo e o resultado sem comparação.",
+      "social": "Sem antes e depois, sem balança, sem beliscar gordura.",
+      "midia": "Políticas de Saúde e bem-estar e de Saúde e aparência pessoal. Público 18+ pra emagrecimento e estética.",
       "src": "https://transparency.meta.com/pt-br/policies/ad-standards/restricted-goods-services/health-wellness",
-      "srcLabel": "Meta — Saúde e bem-estar",
+      "srcLabel": "Meta: Saúde e bem-estar",
       "more": [
         {
           "u": "https://transparency.meta.com/pt-br/policies/ad-standards/objectionable-content/personal-health-and-appearance",
-          "l": "Meta — Saúde e aparência pessoal"
+          "l": "Meta: Saúde e aparência pessoal"
         }
       ],
       "verified": "2026-12-02",
@@ -421,12 +425,12 @@ window.GUIA = {
         "social",
         "midia"
       ],
-      "q": "Posso prometer resultado tipo “perca 5kg em um mês”?",
-      "a": "Não. A Meta proíbe promessa de resultado irreal em saúde, emagrecimento e oportunidade de ganho, tipo “perca 5% do peso em um mês” ou “ganhe R$1.000 por mês”. Clickbait e exagero entram junto. Vale pra arte e pra legenda. Fala do que o produto faz de verdade, sem garantir número ou prazo mágico.",
-      "social": "Não promete número nem prazo. Troca “perca 5kg em 30 dias” por “acompanhamento pra emagrecer com saúde”.",
-      "midia": "Política de Resultados irreais. Promessa na legenda reprova o impulsionamento; disclaimer não salva promessa impossível.",
+      "q": "Prometer resultado (“perca 5 kg em um mês”)",
+      "a": "Não pode. Promessa de resultado em saúde, emagrecimento ou ganho de dinheiro (“perca 5% do peso em um mês”, “ganhe R$ 1.000 por mês”) é proibida, e clickbait vai junto. Vale pra arte e pra legenda. Disclaimer não salva promessa impossível.",
+      "social": "Nada de número nem prazo. “Acompanhamento pra emagrecer com saúde” no lugar de “5 kg em 30 dias”.",
+      "midia": "Política de Resultados irreais. Promessa na legenda reprova o impulsionamento.",
       "src": "https://transparency.meta.com/pt-br/policies/ad-standards/deceptive-content/unrealistic-outcomes",
-      "srcLabel": "Meta — Resultados irreais",
+      "srcLabel": "Meta: Resultados irreais",
       "more": [],
       "verified": "2026-12-02",
       "fonte": "doc"
@@ -442,12 +446,12 @@ window.GUIA = {
         "social",
         "midia"
       ],
-      "q": "Posso publicar um vídeo do TikTok com a marca d'água e impulsionar no Reels?",
-      "a": "Evita. A Meta pede pra não usar marca d'água de outra rede (o logo do TikTok, por exemplo) nem conteúdo que parece reciclado de outro app. Isso derruba o alcance e, no impulsionamento, o sistema sinaliza como conteúdo repetido. Exporta sem marca d'água antes de publicar.",
-      "social": "Exporta sem marca d'água (ou grava direto no app de destino) antes de publicar. Conteúdo reciclado perde alcance.",
-      "midia": "Vídeo com logo de outra rede tende a entregar pior e pode ser sinalizado como reciclado. Pede republicação limpa.",
+      "q": "Vídeo com marca d'água do TikTok no Reels",
+      "a": "Evita. A Meta pede pra não publicar vídeo com marca d'água de outra rede nem conteúdo visivelmente reciclado. O alcance orgânico cai e, no impulsionamento, o sistema sinaliza como repetido. Exporta sem marca d'água antes de publicar.",
+      "social": "Exporta sem marca d'água ou grava direto no app de destino.",
+      "midia": "Vídeo com logo de outra rede entrega pior e pode ser sinalizado. Pede republicação limpa.",
       "src": "https://creators.facebook.com/blog/combating-unoriginal-content",
-      "srcLabel": "Meta — Conteúdo não original",
+      "srcLabel": "Meta: Conteúdo não original",
       "more": [],
       "verified": "2026-12-02",
       "fonte": "doc"
@@ -463,16 +467,16 @@ window.GUIA = {
         "social",
         "midia"
       ],
-      "q": "O que o Google simplesmente não deixa anunciar?",
-      "a": "Tem coisa que é não e acabou: produto falsificado, coisa perigosa, conteúdo feito pra enganar os outros e material ofensivo. Além disso tem as práticas proibidas, tipo tentar enganar o próprio sistema de anúncios.",
-      "social": "Se o conteúdo cheira a falsificado, perigoso ou enganoso, nem produz: não vai rodar.",
-      "midia": "Conteúdo proibido pode suspender a conta em reincidência. Checa a política antes de subir.",
+      "q": "O que o Google não deixa anunciar",
+      "a": "Tem uma lista fechada: produto falsificado, produto ou serviço perigoso, conteúdo que ajude a enganar alguém e material ofensivo. Além disso, práticas proibidas, como tentar enganar o sistema de anúncios. Reincidência pode suspender a conta.",
+      "social": "Se o conteúdo cheira a falsificado, perigoso ou enganoso, nem produz.",
+      "midia": "Conteúdo proibido reprova e, repetido, suspende a conta.",
       "src": "https://support.google.com/adspolicy/answer/6008942?hl=pt-BR",
-      "srcLabel": "Google Ads — Visão geral das políticas",
+      "srcLabel": "Google Ads: Visão geral das políticas",
       "more": [
         {
           "u": "https://support.google.com/adspolicy/answer/6018015?hl=pt-BR",
-          "l": "Google Ads — Direitos autorais"
+          "l": "Google Ads: Direitos autorais"
         }
       ],
       "verified": "2026-12-02",
@@ -489,16 +493,16 @@ window.GUIA = {
         "social",
         "midia"
       ],
-      "q": "No YouTube, posso promover um vídeo do canal que usa música que não é minha?",
-      "a": "Só se você tiver o direito. Pra anunciar com conteúdo protegido, música incluída, você precisa ser dono ou ter autorização legal pra usar aquilo no anúncio, e o Google ainda pede certificação pra rodar com conteúdo de terceiro. Sem isso, reprova. Na real: vídeo do canal que vai virar anúncio precisa de trilha própria, de biblioteca licenciada ou com licença pra uso publicitário.",
-      "social": "Vídeo do canal que vai receber mídia: trilha própria ou licenciada. Música “em alta” não.",
-      "midia": "Google exige direito ou licença e certificação pra conteúdo de terceiro. Guarda a comprovação de licença.",
+      "q": "Vídeo do canal com música que não é sua",
+      "a": "Só com direito de uso. Pra anunciar com conteúdo protegido, música incluída, você precisa ser dono ou ter autorização, e o Google ainda pede certificação pra rodar com conteúdo de terceiro. Sem isso, reprova. Vídeo que vai virar anúncio no YouTube usa trilha própria, de biblioteca licenciada ou com licença pra publicidade.",
+      "social": "Vídeo que vai receber mídia: trilha própria ou licenciada.",
+      "midia": "Direito ou licença mais certificação. Guarda a comprovação.",
       "src": "https://support.google.com/adspolicy/answer/2679940?hl=pt-BR",
-      "srcLabel": "Google Ads — Requisitos de anúncios em vídeo",
+      "srcLabel": "Google Ads: Requisitos de anúncios em vídeo",
       "more": [
         {
           "u": "https://support.google.com/adspolicy/answer/6018015?hl=pt-BR",
-          "l": "Google Ads — Direitos autorais"
+          "l": "Google Ads: Direitos autorais"
         }
       ],
       "verified": "2026-12-02",
@@ -515,12 +519,12 @@ window.GUIA = {
         "social",
         "midia"
       ],
-      "q": "Serviço financeiro ou crédito no Google, pode?",
-      "a": "Pode, mas é conteúdo restrito. Na prática você segue as leis locais e, em vários países, precisa mostrar divulgação obrigatória ou ter certificação como anunciante. Dentro disso, tá liberado.",
-      "social": "Conteúdo financeiro no Google tem exigência de divulgação. Deixa espaço na arte pra isso.",
-      "midia": "Serviços financeiros é conteúdo restrito; em vários países exige certificação do anunciante e disclaimers no destino.",
+      "q": "Serviço financeiro ou crédito no Google",
+      "a": "Pode, como conteúdo restrito. Precisa seguir a lei local e, em vários países, mostrar divulgação obrigatória ou ter certificação como anunciante. Dentro disso, roda.",
+      "social": "Deixa espaço na arte pra divulgação obrigatória.",
+      "midia": "Restrito: certificação do anunciante e disclaimers no destino, conforme o país.",
       "src": "https://support.google.com/adspolicy/answer/6008942?hl=pt-BR",
-      "srcLabel": "Google Ads — Visão geral das políticas",
+      "srcLabel": "Google Ads: Visão geral das políticas",
       "more": [],
       "verified": "2026-12-02",
       "fonte": "doc"
@@ -536,12 +540,12 @@ window.GUIA = {
         "social",
         "midia"
       ],
-      "q": "E álcool, aposta, remédio, conteúdo adulto?",
-      "a": "Tudo isso é restrito. Não é proibido, mas só roda em condição específica, com limite de segmentação, certificação ou liberado só em certas regiões. Solto, nunca.",
-      "social": "Temas sensíveis (álcool, aposta, saúde, adulto) têm limitação de público. Combina antes.",
-      "midia": "Conteúdo restrito: segmentação limitada, certificação e disponibilidade por país. Checa antes de prometer veiculação.",
+      "q": "Álcool, aposta, remédio, conteúdo adulto",
+      "a": "Restrito, não proibido. Roda só em condição específica: segmentação limitada, certificação ou liberação por região. Nunca solto.",
+      "social": "Tema sensível tem limitação de público. Combina antes.",
+      "midia": "Checa segmentação, certificação e disponibilidade por país antes de prometer veiculação.",
       "src": "https://support.google.com/adspolicy/answer/6008942?hl=pt-BR",
-      "srcLabel": "Google Ads — Visão geral das políticas",
+      "srcLabel": "Google Ads: Visão geral das políticas",
       "more": [],
       "verified": "2026-12-02",
       "fonte": "doc"
@@ -557,12 +561,12 @@ window.GUIA = {
         "social",
         "midia"
       ],
-      "q": "Posso usar a marca de outra empresa no anúncio?",
-      "a": "Depende. Marca registrada é assunto restrito no Google, tem regra pra quando o termo pode aparecer no texto ou na palavra-chave. Usar sem autorização é quase garantia de reprovação.",
-      "social": "Não usa nome ou logo de outra marca na arte sem autorização.",
-      "midia": "Política de marcas registradas: pode reprovar texto e palavra-chave. Com autorização do dono, solicita a liberação.",
+      "q": "Marca de outra empresa no anúncio",
+      "a": "Depende. Marca registrada é assunto restrito no Google, com regra pra quando o termo pode aparecer no texto ou na palavra-chave. Sem autorização do dono, é reprovação quase certa.",
+      "social": "Sem nome ou logo de outra marca na arte.",
+      "midia": "Com autorização do dono, solicita a liberação. Sem, nem tenta.",
       "src": "https://support.google.com/adspolicy/answer/6008942?hl=pt-BR",
-      "srcLabel": "Google Ads — Visão geral das políticas",
+      "srcLabel": "Google Ads: Visão geral das políticas",
       "more": [],
       "verified": "2026-12-02",
       "fonte": "doc"
@@ -578,16 +582,16 @@ window.GUIA = {
         "social",
         "midia"
       ],
-      "q": "Quais posts da Página dá pra impulsionar no LinkedIn?",
-      "a": "Usando um post que já existe na Página, dá pra patrocinar imagem única, vídeo, evento e artigo ou newsletter. Carrossel e documento (PDF) não entram como post existente: eles só rodam como conteúdo criado direto no Gerenciador de Campanhas (dark post), que não é o nosso fluxo. Então, se o post vai receber mídia, ele precisa ser de um desses quatro formatos.",
-      "social": "Post do LinkedIn que vai receber mídia: imagem única, vídeo, evento ou artigo/newsletter. Carrossel e PDF não impulsionam.",
-      "midia": "Sponsored Content com “procurar conteúdo existente”. Carrossel e documento são Direct Sponsored Content, fora do impulsionamento.",
+      "q": "Quais posts da Página impulsionam no LinkedIn",
+      "a": "Imagem única, vídeo, evento e artigo ou newsletter. Carrossel e documento (PDF) não entram como post existente; só existem como conteúdo criado direto no Gerenciador de Campanhas, que é dark post. Post do LinkedIn que vai receber mídia nasce em um desses quatro formatos.",
+      "social": "Pra impulsionar no LinkedIn: imagem única, vídeo, evento ou artigo/newsletter. Carrossel e PDF não.",
+      "midia": "Sponsored Content com “procurar conteúdo existente”. Carrossel e documento são Direct Sponsored Content.",
       "src": "https://www.linkedin.com/help/lms/answer/39575",
-      "srcLabel": "LinkedIn — Sponsored Content",
+      "srcLabel": "LinkedIn: Sponsored Content",
       "more": [
         {
           "u": "https://www.linkedin.com/help/lms/answer/126392",
-          "l": "LinkedIn — Posts que dá pra impulsionar"
+          "l": "LinkedIn: Posts que dá pra impulsionar"
         }
       ],
       "verified": "2026-12-02",
@@ -603,16 +607,16 @@ window.GUIA = {
       "aud": [
         "midia"
       ],
-      "q": "Preciso de algum acesso pra impulsionar no LinkedIn?",
-      "a": "Precisa. Pra patrocinar um post da Página pelo Gerenciador, seu usuário tem que ter papel de super admin, content admin ou Sponsored Content poster na Página, além de acesso à conta de anúncios. Sem isso, não sobe.",
+      "q": "Acesso pra impulsionar no LinkedIn",
+      "a": "Pra patrocinar post da Página pelo Gerenciador, seu usuário precisa ser super admin, content admin ou Sponsored Content poster na Página, e ter acesso à conta de anúncios.",
       "social": "",
-      "midia": "Pra patrocinar post da Página: super admin, content admin ou Sponsored Content poster na Página, mais acesso à conta de anúncios.",
+      "midia": "Super admin, content admin ou Sponsored Content poster na Página, mais acesso à conta de anúncios.",
       "src": "https://www.linkedin.com/help/linkedin/answer/39575",
-      "srcLabel": "LinkedIn — Sponsored Content",
+      "srcLabel": "LinkedIn: Sponsored Content",
       "more": [
         {
           "u": "https://business.linkedin.com/advertise/ads/ads-guide",
-          "l": "LinkedIn — Guia de formatos"
+          "l": "LinkedIn: Guia de formatos"
         }
       ],
       "verified": "2026-12-02",
@@ -630,16 +634,16 @@ window.GUIA = {
         "social",
         "midia"
       ],
-      "q": "Posso impulsionar um vídeo que já está no perfil do TikTok?",
-      "a": "Pode, e no TikTok isso se chama Spark Ads: a mídia usa o post do perfil como anúncio pelo Ads Manager, com a conta vinculada ou com um código de autorização do post. A regra que mais pega é o som: tem que ser som original ou da Commercial Music Library. Música geral ou em alta não vale em anúncio.",
-      "social": "Se o vídeo pode receber mídia, grava com som original ou da Commercial Music Library.",
-      "midia": "Spark Ads via conta vinculada (sem código) ou post autorizado (código). Verifica o som antes de pedir autorização.",
+      "q": "Vídeo que já está no perfil do TikTok",
+      "a": "Impulsiona via Spark Ads: a mídia usa o post do perfil como anúncio pelo Ads Manager, com a conta vinculada ou com um código de autorização. O que mais barra é o som: precisa ser original ou da Commercial Music Library. Música geral ou em alta não vale em anúncio.",
+      "social": "Vídeo que vai receber mídia: som original ou da Commercial Music Library.",
+      "midia": "Spark Ads por conta vinculada (sem código) ou post autorizado (código). Confere o som antes.",
       "src": "https://ads.tiktok.com/help/article/commercial-music-library",
-      "srcLabel": "TikTok — Commercial Music Library",
+      "srcLabel": "TikTok: Commercial Music Library",
       "more": [
         {
           "u": "https://ads.tiktok.com/help/article/spark-ads-creation-guide",
-          "l": "TikTok — Guia de criação de Spark Ads"
+          "l": "TikTok: Guia de criação de Spark Ads"
         }
       ],
       "verified": "2026-12-02",
@@ -656,20 +660,20 @@ window.GUIA = {
         "social",
         "midia"
       ],
-      "q": "Post de foto no TikTok (modo foto / carrossel) dá pra impulsionar?",
-      "a": "Não. Na própria doc do TikTok está escrito que o Spark Ads só promove vídeo; carrossel de imagem só roda com identidade customizada, ou seja, como anúncio criado na campanha (dark post). E mesmo como dark post ele não serve pra engajamento: os objetivos aceitos são Tráfego, Conversões na web, Promoção de app e Geração de leads. Se o cliente pede engajamento ou visualizações, foto não entra de jeito nenhum. Pra receber mídia no TikTok, publica vídeo.",
-      "social": "Post do TikTok que vai receber mídia: vídeo. Foto e carrossel de imagem ficam só no orgânico.",
-      "midia": "Spark Ads não puxa post de foto. Carrossel de imagem só como dark post e só em Tráfego, Conversão, App ou Leads (nada de Engajamento/Views). Se o objetivo é engajamento, nem propõe.",
+      "q": "Post de foto no TikTok (modo foto ou carrossel)",
+      "a": "Não impulsiona. A doc do TikTok diz que o Spark Ads só promove vídeo; carrossel de imagem só roda com identidade customizada, isto é, como anúncio criado na campanha. E mesmo como dark post ele não serve pra engajamento: os objetivos aceitos são Tráfego, Conversões na web, Promoção de app e Geração de leads. Cliente pedindo engajamento ou visualizações, foto está fora de qualquer jeito. Pra receber mídia no TikTok, vídeo.",
+      "social": "No TikTok, post que vai receber mídia é vídeo. Foto fica no orgânico.",
+      "midia": "Spark Ads não puxa foto. Carrossel de imagem só como dark post e só em Tráfego, Conversão, App ou Leads.",
       "src": "https://ads.tiktok.com/help/article/specifications-for-carousel-ads",
-      "srcLabel": "TikTok — Especificações de Carousel Ads",
+      "srcLabel": "TikTok: Especificações de Carousel Ads",
       "more": [
         {
           "u": "https://ads.tiktok.com/help/article/how-to-create-a-carousel-ad-in-tiktok-ads-manager?lang=en",
-          "l": "TikTok — Como criar um Carousel Ad"
+          "l": "TikTok: Como criar um Carousel Ad"
         },
         {
           "u": "https://ads.tiktok.com/resources/help/article/how-to-set-up-an-automotive-ads-campaign",
-          "l": "TikTok — \"Spark Ads só promove vídeo\" (doc)"
+          "l": "TikTok: \"Spark Ads só promove vídeo\" (doc)"
         }
       ],
       "verified": "2026-12-02",
@@ -697,16 +701,16 @@ window.GUIA = {
         "social",
         "midia"
       ],
-      "q": "Como autorizo um post pra ser impulsionado (Spark Ads)?",
-      "a": "Dois caminhos. Se a conta do TikTok já tá vinculada ao Ads Manager (a sua ou a do cliente), os posts dela ficam disponíveis como Spark Ads sem precisar de código. Se o post é de um creator ou de uma conta não vinculada, vai por código: o dono do post abre o vídeo no app, toca nos três pontos, entra em Configurações de anúncio, liga a autorização e gera o código. Com o código na mão, no Gerenciador você vai em Ferramentas, Biblioteca de criativos, Spark Ads, clica em Autorizar post do TikTok e cola. A autorização tem prazo (chega a 365 dias) e dá pra validar vários códigos de uma vez.",
-      "social": "Se a mídia pedir o código: no app, abre o vídeo, três pontos, Configurações de anúncio, liga a autorização e gera o código.",
-      "midia": "Ferramentas, Biblioteca de criativos, Spark Ads, Autorizar post do TikTok, cola o código. Autorização até 365 dias; até 20 códigos por vez.",
+      "q": "Autorizar um post pra Spark Ads",
+      "a": "Dois caminhos. Conta do TikTok vinculada ao Ads Manager (a sua ou a do cliente): os posts já aparecem como Spark Ads, sem código. Post de creator ou de conta não vinculada: o dono abre o vídeo no app, toca nos três pontos, entra em Configurações de anúncio, liga a autorização e gera o código. No Gerenciador, o caminho é Ferramentas, Biblioteca de criativos, Spark Ads, Autorizar post do TikTok, colar o código. A autorização tem prazo (até 365 dias) e dá pra validar até 20 códigos de uma vez.",
+      "social": "Se a mídia pedir o código: vídeo, três pontos, Configurações de anúncio, liga a autorização, gera o código.",
+      "midia": "Ferramentas › Biblioteca de criativos › Spark Ads › Autorizar post. Até 365 dias, até 20 códigos por lote.",
       "src": "https://ads.tiktok.com/help/article/spark-ads-creation-guide",
-      "srcLabel": "TikTok — Guia de criação de Spark Ads",
+      "srcLabel": "TikTok: Guia de criação de Spark Ads",
       "more": [
         {
           "u": "https://ads.tiktok.com/help/article/spark-ads-faq",
-          "l": "TikTok — Spark Ads FAQ"
+          "l": "TikTok: Spark Ads FAQ"
         }
       ],
       "verified": "2026-12-02",
@@ -723,20 +727,86 @@ window.GUIA = {
         "social",
         "midia"
       ],
-      "q": "Posso usar aquela música viral num post de marca?",
-      "a": "Melhor não. Conta Business e anúncio só podem usar a Commercial Music Library. As músicas em alta da biblioteca geral são pra uso pessoal, e o TikTok escaneia o áudio no upload: em conteúdo comercial elas podem ser silenciadas ou até derrubar o vídeo.",
-      "social": "Música da biblioteca geral só no pessoal. Conta Business e post que vai receber mídia: Commercial Music Library.",
-      "midia": "Som fora da CML reprova ou silencia. Confere a trilha antes de autorizar o Spark.",
+      "q": "Música viral em post de marca",
+      "a": "Não. Conta Business e anúncio só podem usar a Commercial Music Library. As músicas em alta da biblioteca geral são de uso pessoal, e o TikTok escaneia o áudio no upload: em conteúdo comercial, a faixa pode ser silenciada ou o vídeo removido.",
+      "social": "Conta Business e post que vai receber mídia: Commercial Music Library.",
+      "midia": "Som fora da CML reprova ou silencia. Confere antes de autorizar.",
       "src": "https://ads.tiktok.com/help/article/commercial-music-library",
-      "srcLabel": "TikTok — Commercial Music Library",
+      "srcLabel": "TikTok: Commercial Music Library",
       "more": [
         {
           "u": "https://ads.tiktok.com/help",
-          "l": "TikTok Business — Central de Ajuda"
+          "l": "TikTok Business: Central de Ajuda"
         }
       ],
       "verified": "2026-12-02",
       "fonte": "doc"
+    }
+  ],
+  "BOAS": [
+    {
+      "grupo": "Antes de publicar",
+      "itens": [
+        {
+          "t": "Lista da semana",
+          "d": "Fecha com a mídia quais posts vão receber verba antes de produzir. Evita refazer post por causa de música ou formato."
+        },
+        {
+          "t": "Pasta de trilhas liberadas",
+          "d": "Uma pasta só com áudio próprio ou licenciado. Post que vai receber mídia usa dali."
+        },
+        {
+          "t": "Guarda os arquivos originais",
+          "d": "Fotos e vídeos soltos, em alta. Se o post precisar ser republicado, não começa do zero."
+        }
+      ]
+    },
+    {
+      "grupo": "No criativo",
+      "itens": [
+        {
+          "t": "A primeira imagem segura sozinha",
+          "d": "No carrossel, é ela que aparece no feed e no anúncio. Mensagem e marca já no primeiro cartão."
+        },
+        {
+          "t": "Testa no celular",
+          "d": "Texto legível a 360 px de largura. Se precisa dar zoom, está pequeno."
+        },
+        {
+          "t": "Zona segura em Reels e Stories",
+          "d": "Rodapé e lateral direita livres de texto; é onde entram legenda, botão e ícones."
+        }
+      ]
+    },
+    {
+      "grupo": "Na legenda",
+      "itens": [
+        {
+          "t": "A primeira linha é o anúncio",
+          "d": "É o que aparece antes do “mais”. Benefício claro, sem pergunta sobre a pessoa."
+        },
+        {
+          "t": "Chamada pra ação explícita",
+          "d": "Diz o que fazer: “saiba mais”, “fale com a gente”. Link na legenda do Instagram não é clicável; o botão do anúncio é."
+        }
+      ]
+    },
+    {
+      "grupo": "Depois que subiu",
+      "itens": [
+        {
+          "t": "Não mexe em post que está rodando",
+          "d": "Combina com a mídia antes de editar ou arquivar. Mexer no post mexe no anúncio."
+        },
+        {
+          "t": "Comentário do anúncio cai no post",
+          "d": "Quem responde é o social. Define quem modera e em quanto tempo."
+        },
+        {
+          "t": "Avisa prazo de oferta",
+          "d": "Post com data ou promoção precisa ser pausado quando acabar. A mídia não sabe sozinha."
+        }
+      ]
     }
   ]
 };
