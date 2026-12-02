@@ -13,3 +13,5 @@ Site estático publicado na Netlify: https://podeimpulsionar.pingadomidia.com.br
 
 ## Como atualizar
 Edita `data.js` (cards, checklists, `CHANGELOG`, `META.version`), faz commit e push na `main`. A Netlify publica sozinha.
+
+_Publicado via GitHub → Netlify._
