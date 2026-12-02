@@ -52,14 +52,6 @@ window.GUIA = {
     {
       "date": "2026-12-02",
       "text": "TikTok: foto confirmada como \"não impulsiona\" pela doc (Spark Ads só promove vídeo). Card ganhou as specs oficiais do Carousel Ad caso um dia seja dark post."
-    },
-    {
-      "date": "2026-12-02",
-      "text": "v1.2: redesign no formato de manual editorial, texto reescrito e seção de boas práticas."
-    },
-    {
-      "date": "2026-12-02",
-      "text": "v1.2.1: seção Tem dúvida? Pergunte, pra mandar uma pergunta que ainda não está no guia (com aviso por e-mail opcional)."
     }
   ],
   "DATA": [
