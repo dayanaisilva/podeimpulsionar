@@ -1,7 +1,7 @@
 // Base de dados do guia. Cada pergunta tem fonte oficial, data de verificação e tipo de fonte (doc = documentação da plataforma; pratica = experiência nas contas operadas).
 window.GUIA = {
   "META": {
-    "version": "1.2.1",
+    "version": "1.3.0",
     "updated": "2026-12-02",
     "site": "https://podeimpulsionar.pingadomidia.com.br",
     "formsKey": ""
@@ -12,6 +12,7 @@ window.GUIA = {
       "items": [
         "Som original ou liberado pra uso comercial. Música em alta, não.",
         "Carrossel só de imagens, até 10 páginas.",
+        "No LinkedIn, carrossel que impulsiona é documento (PDF). Várias imagens no mesmo post, não.",
         "Sem filtro de terceiro, GIF ou figurinha interativa.",
         "Sem marca d'água de outra rede.",
         "No TikTok, só vídeo recebe mídia.",
@@ -53,6 +54,14 @@ window.GUIA = {
     {
       "date": "2026-12-02",
       "text": "TikTok: foto confirmada como \"não impulsiona\" pela doc (Spark Ads só promove vídeo). Card ganhou as specs oficiais do Carousel Ad caso um dia seja dark post."
+    },
+    {
+      "date": "2026-12-02",
+      "text": "LinkedIn: documento (PDF) passa a “impulsiona, com regra de objetivo”, conforme a doc de posts disponíveis pra patrocinar; carrossel de imagens segue fora."
+    },
+    {
+      "date": "2026-12-02",
+      "text": "Novas perguntas de LinkedIn (documento, várias imagens e repost, link pra tráfego, post de pessoa), TikTok (legenda depois de autorizar, vídeo privado e exclusão), Google/YouTube (vídeo privado, Shorts, capa e título) e Kwai (vídeo do perfil, revisão)."
     }
   ],
   "DATA": [
@@ -569,6 +578,80 @@ window.GUIA = {
       "fonte": "doc"
     },
     {
+      "id": "google-video-privado",
+      "p": "Google",
+      "v": "dep",
+      "tags": [
+        "Acesso e conta",
+        "Formato"
+      ],
+      "aud": [
+        "social",
+        "midia"
+      ],
+      "q": "Vídeo precisa estar público no YouTube pra virar anúncio?",
+      "a": "Precisa estar no YouTube, público ou não listado. Vídeo privado não roda. A diferença: não listado usado como anúncio não mostra logo, nome nem informações do canal. Vídeo que vai receber mídia no YouTube sobe no canal antes, e a mídia usa o link.",
+      "social": "Sobe o vídeo no canal (público ou não listado) e manda o link pra mídia. Privado não serve.",
+      "midia": "URL de vídeo do YouTube, público ou não listado. Não listado roda sem a identidade do canal.",
+      "src": "https://support.google.com/google-ads/answer/6055025?hl=pt-BR",
+      "srcLabel": "Google Ads: Anúncios in-stream puláveis",
+      "more": [
+        {
+          "u": "https://support.google.com/google-ads/answer/6227733?hl=pt-BR",
+          "l": "Google Ads: Anúncios de vídeo in-feed"
+        }
+      ],
+      "verified": "2026-12-02",
+      "fonte": "doc"
+    },
+    {
+      "id": "google-shorts",
+      "p": "Google",
+      "v": "ok",
+      "tags": [
+        "Formato"
+      ],
+      "aud": [
+        "social",
+        "midia"
+      ],
+      "q": "Shorts do canal como anúncio",
+      "a": "Impulsiona. Shorts entram como anúncio desde que o vídeo esteja no YouTube, público ou não listado. A doc recomenda vídeo vertical e até 60 segundos pro feed de Shorts, e o anúncio sai com o nome e a descrição do canal. Se só existir a versão horizontal, o Google pode gerar a vertical.",
+      "social": "Short que vai receber mídia: vertical, curto, no canal como público ou não listado.",
+      "midia": "Shorts entram em campanhas de visualizações, alcance e Demand Gen. Vertical e até 60 s.",
+      "src": "https://support.google.com/google-ads/answer/16041697?hl=pt-BR",
+      "srcLabel": "Google Ads: Anúncios em YouTube Shorts",
+      "more": [
+        {
+          "u": "https://support.google.com/google-ads/answer/6227733?hl=pt-BR",
+          "l": "Google Ads: Anúncios de vídeo in-feed"
+        }
+      ],
+      "verified": "2026-12-02",
+      "fonte": "doc"
+    },
+    {
+      "id": "google-capa-titulo",
+      "p": "Google",
+      "v": "ok",
+      "tags": [
+        "Formato"
+      ],
+      "aud": [
+        "social",
+        "midia"
+      ],
+      "q": "Capa e título do vídeo no anúncio in-feed",
+      "a": "Impulsiona, e a capa importa. No anúncio in-feed a mídia escolhe entre quatro miniaturas do próprio vídeo; capa personalizada só se já estiver no YouTube Studio. O título do anúncio é escrito pela mídia e precisa refletir o conteúdo do vídeo.",
+      "social": "Sobe a capa personalizada no YouTube Studio antes de pedir mídia. Sem isso, a mídia fica com as miniaturas automáticas.",
+      "midia": "Miniatura: quatro opções do vídeo ou a personalizada do Studio. Título e descrição são campos do anúncio.",
+      "src": "https://support.google.com/google-ads/answer/6227733?hl=pt-BR",
+      "srcLabel": "Google Ads: Anúncios de vídeo in-feed",
+      "more": [],
+      "verified": "2026-12-02",
+      "fonte": "doc"
+    },
+    {
       "id": "linkedin-formatos",
       "p": "LinkedIn",
       "v": "dep",
@@ -580,15 +663,15 @@ window.GUIA = {
         "midia"
       ],
       "q": "Quais posts da Página impulsionam no LinkedIn",
-      "a": "Imagem única, vídeo, evento e artigo ou newsletter. Carrossel e documento (PDF) não entram como post existente; só existem como conteúdo criado direto no Gerenciador de Campanhas, que é dark post. Post do LinkedIn que vai receber mídia nasce em um desses quatro formatos.",
-      "social": "Pra impulsionar no LinkedIn: imagem única, vídeo, evento ou artigo/newsletter. Carrossel e PDF não.",
-      "midia": "Sponsored Content com “procurar conteúdo existente”. Carrossel e documento são Direct Sponsored Content.",
-      "src": "https://www.linkedin.com/help/lms/answer/39575",
-      "srcLabel": "LinkedIn: Sponsored Content",
+      "a": "Imagem única, vídeo, documento (PDF), evento, artigo e newsletter. A doc do LinkedIn diz que a maioria dos posts da Página pode ser patrocinada como anúncio de imagem única ou de vídeo, e que o formato do anúncio precisa bater com a mídia do post. O que não entra: post com várias imagens e repost. Carrossel de imagens só existe como anúncio criado direto no Gerenciador de Campanhas, isto é, dark post. Na prática, o “carrossel” que impulsiona no LinkedIn é o documento.",
+      "social": "Pra impulsionar no LinkedIn: imagem única, vídeo, documento (PDF), evento ou artigo/newsletter. Várias imagens no mesmo post e repost, não.",
+      "midia": "Sponsored Content com “procurar conteúdo existente”, no formato igual ao do post. Carrossel de imagens é só Direct Sponsored Content.",
+      "src": "https://www.linkedin.com/help/lms/answer/a420316",
+      "srcLabel": "LinkedIn: Posts disponíveis pra patrocinar",
       "more": [
         {
-          "u": "https://www.linkedin.com/help/lms/answer/126392",
-          "l": "LinkedIn: Posts que dá pra impulsionar"
+          "u": "https://www.linkedin.com/help/lms/answer/39575",
+          "l": "LinkedIn: Sponsored Content"
         }
       ],
       "verified": "2026-12-02",
@@ -614,6 +697,101 @@ window.GUIA = {
         {
           "u": "https://business.linkedin.com/advertise/ads/ads-guide",
           "l": "LinkedIn: Guia de formatos"
+        }
+      ],
+      "verified": "2026-12-02",
+      "fonte": "doc"
+    },
+    {
+      "id": "linkedin-documento",
+      "p": "LinkedIn",
+      "v": "dep",
+      "tags": [
+        "Formato"
+      ],
+      "aud": [
+        "social",
+        "midia"
+      ],
+      "q": "Documento (PDF, o “carrossel” do LinkedIn)",
+      "a": "Impulsiona, com regra de objetivo. Post de documento da Página entra como Document ad pelo “procurar conteúdo existente”, mas a doc exige objetivo de reconhecimento de marca ou engajamento. Com geração de leads, não dá pra usar post orgânico; aí o documento só roda como anúncio criado no Gerenciador, com formulário, que é dark post. Quem quer impulsionar o PDF do perfil pede engajamento ou reconhecimento.",
+      "social": "PDF que vai receber mídia: sobe como documento no post da Página. É o único jeito de carrossel impulsionar no LinkedIn.",
+      "midia": "Document ad com “procurar conteúdo existente”, objetivo reconhecimento ou engajamento. Lead gen não aceita post orgânico.",
+      "src": "https://www.linkedin.com/help/lms/answer/a420316",
+      "srcLabel": "LinkedIn: Posts disponíveis pra patrocinar",
+      "more": [
+        {
+          "u": "https://www.linkedin.com/help/lms/answer/a733950",
+          "l": "LinkedIn: Criar Document ads"
+        }
+      ],
+      "verified": "2026-12-02",
+      "fonte": "doc"
+    },
+    {
+      "id": "linkedin-varias-imagens-repost",
+      "p": "LinkedIn",
+      "v": "no",
+      "tags": [
+        "Formato"
+      ],
+      "aud": [
+        "social",
+        "midia"
+      ],
+      "q": "Post com várias imagens ou repost",
+      "a": "Não impulsiona. A doc do LinkedIn é direta: não dá pra patrocinar post que seja repost nem post com múltiplas imagens. Se a ideia precisa de mais de uma imagem, o caminho que impulsiona é o documento (PDF) ou um vídeo. E imagem com vídeo no mesmo post não existe no LinkedIn orgânico.",
+      "social": "Mais de uma imagem no post do LinkedIn, só se for pra ficar no orgânico. Pra impulsionar: uma imagem, um vídeo ou um PDF.",
+      "midia": "Multi-image e repost não aparecem em “procurar conteúdo existente”. Devolve pro social com o motivo.",
+      "src": "https://www.linkedin.com/help/lms/answer/a420316",
+      "srcLabel": "LinkedIn: Posts disponíveis pra patrocinar",
+      "more": [],
+      "verified": "2026-12-02",
+      "fonte": "doc"
+    },
+    {
+      "id": "linkedin-link-site",
+      "p": "LinkedIn",
+      "v": "dep",
+      "tags": [
+        "Conteúdo e claims"
+      ],
+      "aud": [
+        "social",
+        "midia"
+      ],
+      "q": "Post sem link quando o objetivo é tráfego pro site",
+      "a": "Depende do objetivo. Pra visitas ao site, conversões no site ou candidaturas, o post patrocinado precisa ter um link de destino. Post sem link só impulsiona com reconhecimento ou engajamento. Post com link do YouTube entra como anúncio de imagem única.",
+      "social": "Se a mídia vai pedir clique pro site, o post nasce com o link no texto.",
+      "midia": "Website visits, website conversions e job applicants exigem URL de destino no post. Sem link, fica em reconhecimento ou engajamento.",
+      "src": "https://www.linkedin.com/help/lms/answer/a420316",
+      "srcLabel": "LinkedIn: Posts disponíveis pra patrocinar",
+      "more": [],
+      "verified": "2026-12-02",
+      "fonte": "doc"
+    },
+    {
+      "id": "linkedin-post-de-pessoa",
+      "p": "LinkedIn",
+      "v": "dep",
+      "tags": [
+        "Acesso e conta",
+        "Formato"
+      ],
+      "aud": [
+        "social",
+        "midia"
+      ],
+      "q": "Post do perfil de uma pessoa (CEO, funcionário)",
+      "a": "Impulsiona como Thought Leader Ad, com autorização. A mídia pede permissão pelo Gerenciador de Campanhas, a pessoa aprova, e o post roda com objetivo de reconhecimento ou engajamento. O anúncio é o post como está: sem título, sem texto extra, sem botão de CTA; link que estiver no texto continua clicável. Só edita quem escreveu. Post de pessoa com artigo, newsletter, várias imagens, enquete ou documento não entra.",
+      "social": "Vai pedir mídia num post do seu perfil? Deixa o texto final antes de aprovar; depois só você consegue editar.",
+      "midia": "Thought Leader Ads: solicita aprovação no Gerenciador, objetivo reconhecimento ou engajamento, formato imagem ou vídeo. Sem CTA e sem texto adicional.",
+      "src": "https://www.linkedin.com/help/lms/answer/a420316",
+      "srcLabel": "LinkedIn: Posts disponíveis pra patrocinar",
+      "more": [
+        {
+          "u": "https://business.linkedin.com/advertise/ads/sponsored-content/thought-leader-ads/specs",
+          "l": "LinkedIn: Specs de Thought Leader Ads"
         }
       ],
       "verified": "2026-12-02",
@@ -736,6 +914,108 @@ window.GUIA = {
           "l": "TikTok Business: Central de Ajuda"
         }
       ],
+      "verified": "2026-12-02",
+      "fonte": "doc"
+    },
+    {
+      "id": "tiktok-legenda-depois",
+      "p": "TikTok",
+      "v": "no",
+      "tags": [
+        "Conteúdo e claims"
+      ],
+      "aud": [
+        "social",
+        "midia"
+      ],
+      "q": "Mudar a legenda depois de autorizar o Spark Ad",
+      "a": "Não dá. A doc do TikTok avisa: depois que o post é autorizado como anúncio, a legenda não pode ser editada, e o Ads Manager mostra o nome e o texto do post como estão. A legenda precisa estar na versão final antes de gerar o código ou de selecionar o post.",
+      "social": "Revisa a legenda antes de autorizar. Depois não mexe.",
+      "midia": "O texto do Spark Ad é a legenda do post. Se precisar mudar, é novo post e nova autorização.",
+      "src": "https://ads.tiktok.com/help/article/spark-ads-creation-guide",
+      "srcLabel": "TikTok: Guia de criação de Spark Ads",
+      "more": [
+        {
+          "u": "https://ads.tiktok.com/help/article/spark-ads",
+          "l": "TikTok: Sobre Spark Ads"
+        }
+      ],
+      "verified": "2026-12-02",
+      "fonte": "doc"
+    },
+    {
+      "id": "tiktok-privado-apagar",
+      "p": "TikTok",
+      "v": "dep",
+      "tags": [
+        "Acesso e conta",
+        "Formato"
+      ],
+      "aud": [
+        "social",
+        "midia"
+      ],
+      "q": "Vídeo privado, vídeo longo ou apagar o vídeo durante a campanha",
+      "a": "Três regras da doc. Vídeo privado fica público quando entra numa campanha, e a privacidade não pode mudar enquanto o anúncio roda. Vídeo pra Spark Ad tem no máximo 10 minutos; fora isso, não há restrição de proporção, resolução, duração mínima ou tamanho. E pra apagar o vídeo da conta é preciso primeiro tirar a autorização de Spark Ad. Post banido pelo TikTok é recusado no Ads Manager também.",
+      "social": "Não apaga nem deixa privado um vídeo que está rodando como anúncio. Avisa a mídia primeiro.",
+      "midia": "Vídeo vira público ao entrar na campanha. Até 10 minutos. Pra o social apagar, desautoriza antes.",
+      "src": "https://ads.tiktok.com/help/article/spark-ads",
+      "srcLabel": "TikTok: Sobre Spark Ads",
+      "more": [
+        {
+          "u": "https://ads.tiktok.com/help/article/spark-ads-creation-guide",
+          "l": "TikTok: Guia de criação de Spark Ads"
+        }
+      ],
+      "verified": "2026-12-02",
+      "fonte": "doc"
+    },
+    {
+      "id": "kwai-video-perfil",
+      "p": "Kwai",
+      "v": "dep",
+      "tags": [
+        "Formato",
+        "Acesso e conta"
+      ],
+      "aud": [
+        "social",
+        "midia"
+      ],
+      "q": "Vídeo do perfil no Kwai pode receber mídia?",
+      "a": "Só vídeo público, um por pedido. A única documentação pública do Kwai sobre colocar mídia em post do perfil é a do Impulsionar (Booster), dentro do app: conta de criador ou comercial, cadastro e auditoria, vídeo público escolhido na central de Impulsionar, um vídeo por pedido, objetivos de visualizações, seguidores ou visitas ao site. O Kwai for Business (o gerenciador) não tem doc pública sobre usar publicação existente; o acesso é por contato comercial. Foto não aparece em lugar nenhum.",
+      "social": "No Kwai, post que vai receber mídia é vídeo público. Foto fica no orgânico.",
+      "midia": "Documentado só o Impulsionar no app. Pelo Kwai for Business, confirme com o atendimento antes de prometer.",
+      "src": "https://www.kwai.com/pt-BR/support/booster/o-que-e-o-impulsionamento-de-ads",
+      "srcLabel": "Kwai: O que é o impulsionamento",
+      "more": [
+        {
+          "u": "https://www.kwai.com/pt-BR/support/booster/why-isnt-there-this-function",
+          "l": "Kwai: Por que não há essa função"
+        }
+      ],
+      "verified": "2026-12-02",
+      "fonte": "doc"
+    },
+    {
+      "id": "kwai-revisao",
+      "p": "Kwai",
+      "v": "no",
+      "tags": [
+        "Conteúdo e claims",
+        "Formato"
+      ],
+      "aud": [
+        "social",
+        "midia"
+      ],
+      "q": "Por que o Kwai reprova o vídeo na revisão",
+      "a": "A doc do Kwai lista o que o vídeo precisa ter pra passar: ser público e já aprovado, seguir os padrões da comunidade, ser original e sem marca d'água de outra plataforma, não ter conteúdo ilegal ou produto regulado. E um detalhe que pega marca: não pode ter caráter de marketing ou publicidade. Vídeo que parece comercial reprova na revisão.",
+      "social": "Vídeo com cara de anúncio, marca d'água do TikTok ou produto regulado não passa. Conteúdo nativo, original e público.",
+      "midia": "Reprovação na revisão: confere marca d'água, originalidade e tom comercial antes de tentar de novo.",
+      "src": "https://www.kwai.com/pt-BR/support/booster/por-que-a-revisao-do-trabalho-falhou",
+      "srcLabel": "Kwai: Por que a revisão falhou",
+      "more": [],
       "verified": "2026-12-02",
       "fonte": "doc"
     }

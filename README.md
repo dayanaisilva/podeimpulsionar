@@ -8,7 +8,7 @@ Site estático publicado na Netlify: https://podeimpulsionar.pingadomidia.com.br
 - `index.html`: página
 - `styles.css`: estilo (claro e escuro, paleta Pingado Mídia)
 - `app.js`: busca, filtros, visões, compartilhamento, formulário de correção
-- `data.js`: base de dados: perguntas (com fonte oficial, data de verificação e tipo de fonte), checklists, boas práticas (`BOAS`) e histórico
+- `data.js`: base de dados: perguntas (com fonte oficial, data de verificação e tipo de fonte), checklists, boas práticas (`BOAS`), textos da interface (`UI`) e histórico. Plataformas: Meta, Google/YouTube, LinkedIn, TikTok e Kwai.
 - `og.png`, `icon-*.png`, `manifest.webmanifest`, `sw.js`: prévia de compartilhamento e app instalável
 
 ## Como atualizar
