@@ -289,6 +289,7 @@ const CHECK = {
       "Carrossel: só imagens e no máximo 10 páginas. Misto ou com mais de 10 não impulsiona",
       "Sem filtro de terceiro, GIF ou figurinha interativa",
       "Sem marca d'água de outra rede (logo do TikTok, por exemplo)",
+      "No TikTok, só vídeo recebe mídia; foto e carrossel de imagem ficam no orgânico",
       "Legenda sem “você” apontando característica da pessoa, sem antes e depois, sem promessa de número",
       "Vai impulsionar? Avisa a mídia antes de publicar, pra checar se o post passa"
     ],
@@ -301,7 +302,7 @@ const CHECK = {
       "Carrossel misto ou com mais de 10 páginas, música protegida, filtro ou figurinha interativa: inelegível, nem tenta",
       "Categoria Especial marcada quando for crédito, financeiro, emprego, moradia ou política",
       "Acesso: papel certo na Página e na conta de anúncios",
-      "Spark Ads (TikTok): conta vinculada ou código de autorização, com prazo",
+      "Spark Ads (TikTok): só vídeo; conta vinculada ou código de autorização, com prazo",
       "A legenda do post é o texto do anúncio: sem atributo pessoal, promessa irreal ou pedido de dado bancário"
     ],
     note:"Cada card tem o link oficial. Em dúvida, a plataforma manda."
@@ -537,11 +538,11 @@ const DATA = [
     more:[{u:"https://ads.tiktok.com/help/article/spark-ads-creation-guide",l:"TikTok — Guia de criação de Spark Ads"}]
   },
   {
-    p:"TikTok", color:"#111111", v:"ok", tags:["Formato"], aud:["social","midia"],
+    p:"TikTok", color:"#111111", v:"no", tags:["Formato"], aud:["social","midia"],
     q:"Post de foto no TikTok (modo foto / carrossel) dá pra impulsionar?",
-    a:"Dá, também via Spark Ads: o carrossel padrão aceita Spark, então um post de fotos do perfil pode receber mídia desde que esteja autorizado. Vale a mesma regra do som: original ou da Commercial Music Library. Dica dos materiais do TikTok: 3 ou de 7 a 9 imagens costumam render melhor.",
-    social:"Post de foto pra impulsionar: 3 ou de 7 a 9 imagens, som liberado, e autoriza pra Spark.",
-    midia:"Spark Ads em carrossel padrão. Carrossel de catálogo (VSA) não roda como Spark.",
+    a:"Na prática, não conta com isso. A documentação do TikTok até descreve um Carousel Ad de imagens, mas ele só vale pra objetivos de Tráfego, Conversões, Promoção de app, Leads, Catálogo e Alcance, não pra Engajamento nem Visualizações, que são os objetivos de impulsionamento. E nas contas que a gente opera aqui, post de foto nunca apareceu como elegível no Gerenciador: só vídeo. Então, pra receber mídia no TikTok, publica vídeo.",
+    social:"Post do TikTok que vai receber mídia: vídeo. Foto e carrossel de imagem ficam só no orgânico.",
+    midia:"No Spark Ads só vídeo aparece como elegível nas nossas contas. O Carousel Ad de imagem da doc é formato de campanha (Tráfego, Conversão, App, Leads, Catálogo, Alcance), não post orgânico impulsionado.",
     src:"https://ads.tiktok.com/resources/help/article/carousel-ads?lang=en", srcLabel:"TikTok — Sobre Carousel Ads",
     more:[{u:"https://ads.tiktok.com/help/article/spark-ads-creation-guide",l:"TikTok — Guia de criação de Spark Ads"}]
   },
