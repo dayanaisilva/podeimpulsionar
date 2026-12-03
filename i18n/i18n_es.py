@@ -538,3 +538,16 @@ ES["cards"].update({
     "srcLabel": "TikTok: Control de peso e imagen corporal", "more": []
   },
 })
+
+ES["cards"]["meta-live"] = {
+    "q": "Live de Instagram o de Facebook",
+    "a": "Se promociona, y hoy la live es el formato en alza. Meta anunció en 2026 que los anuncios de video en vivo llegaron a Instagram y se expandieron en Facebook, y el Centro de ayuda documenta la promoción de la live durante o después de la transmisión, desde el Administrador de anuncios, Live Producer o la Página. En el Administrador, medios elige entre live en curso y live programada, y define inicio y fin del anuncio. El detalle que decide el resultado, aprendido en las cuentas: el anuncio tiene que estar programado para empezar a la hora en que la live sube a pantalla, no a la hora en que empieza el contenido. Si va a haber cuenta regresiva, pantalla de espera o un cronograma corriendo antes, eso ya es la live, y el anuncio corre desde ahí. En vivo, solo entrega mientras la transmisión está al aire; una live programada no se promociona antes de empezar; en Facebook, promocionar video en vivo y programado pide Página verificada. Terminó, es un video normal y se promociona como video.",
+    "social": "Live que va a recibir pauta: pásale a medios la hora en que la transmisión va a subir (incluida pantalla de espera o cuenta regresiva), no la hora del contenido. Si cambia, avisa antes.",
+    "midia": "Administrador › live en curso o live programada; inicio del anuncio = hora en que la live entra al aire, aun con cuenta regresiva. Facebook: Página verificada. Programa con anticipación para no retrasar la entrega.",
+    "srcLabel": "Meta Business: Sobre anuncios de video en vivo",
+    "more": [
+        "Meta: Live Video Ads en Instagram (Cannes 2026)",
+        "Meta Business: Por qué la promoción no está disponible"
+    ]
+}
+ES["changelog"].append("Meta: la live de Instagram pasa a \"se promociona\" (los anuncios de video en vivo llegaron a Instagram en 2026); regla de programar el anuncio para la hora en que la live sube a pantalla, no para la hora del contenido.")

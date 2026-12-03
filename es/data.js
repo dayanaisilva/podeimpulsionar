@@ -68,6 +68,10 @@ window.GUIA = {
     {
       "date": "2026-12-03",
       "text": "Doce preguntas nuevas: live en cada canal (Facebook/Instagram, YouTube, LinkedIn, TikTok), política, finanzas y antes y después en Google, LinkedIn y TikTok, editar o borrar un post promocionado en Meta."
+    },
+    {
+      "date": "2026-12-03",
+      "text": "Meta: la live de Instagram pasa a \"se promociona\" (los anuncios de video en vivo llegaron a Instagram en 2026); regla de programar el anuncio para la hora en que la live sube a pantalla, no para la hora del contenido."
     }
   ],
   "DATA": [
@@ -471,7 +475,7 @@ window.GUIA = {
     {
       "id": "meta-live",
       "p": "Meta",
-      "v": "dep",
+      "v": "ok",
       "tags": [
         "Formato"
       ],
@@ -479,20 +483,24 @@ window.GUIA = {
         "social",
         "midia"
       ],
-      "q": "Live de Facebook o de Instagram",
-      "a": "Depende de la red y del momento. En Facebook, la doc de Meta dice que la live se puede promocionar durante o después de la transmisión, desde el Administrador de anuncios, Live Producer o la Página; una live programada solo cuando ya empezó; y promocionar durante la transmisión no está habilitado para todos los anunciantes. La página de “promoción no disponible” va más allá: solo las Páginas con la insignia azul de verificación promocionan videos en vivo y programados. Terminó la live, es un video normal y se promociona como tal. En Instagram, Meta anunció anuncios de live en 2026, en despliegue gradual, pero el Centro de ayuda aún no lo documenta; hasta que aparezca en la cuenta, trátalo como no disponible.",
-      "social": "Live que va a recibir pauta: en Facebook, con Página verificada y aviso previo a medios. En Instagram, cuenta solo con el replay.",
-      "midia": "Facebook: live video ad en el Administrador durante o después; la programada no se promociona antes de empezar; exige Página verificada. Instagram: sin doc, no prometas.",
+      "q": "Live de Instagram o de Facebook",
+      "a": "Se promociona, y hoy la live es el formato en alza. Meta anunció en 2026 que los anuncios de video en vivo llegaron a Instagram y se expandieron en Facebook, y el Centro de ayuda documenta la promoción de la live durante o después de la transmisión, desde el Administrador de anuncios, Live Producer o la Página. En el Administrador, medios elige entre live en curso y live programada, y define inicio y fin del anuncio. El detalle que decide el resultado, aprendido en las cuentas: el anuncio tiene que estar programado para empezar a la hora en que la live sube a pantalla, no a la hora en que empieza el contenido. Si va a haber cuenta regresiva, pantalla de espera o un cronograma corriendo antes, eso ya es la live, y el anuncio corre desde ahí. En vivo, solo entrega mientras la transmisión está al aire; una live programada no se promociona antes de empezar; en Facebook, promocionar video en vivo y programado pide Página verificada. Terminó, es un video normal y se promociona como video.",
+      "social": "Live que va a recibir pauta: pásale a medios la hora en que la transmisión va a subir (incluida pantalla de espera o cuenta regresiva), no la hora del contenido. Si cambia, avisa antes.",
+      "midia": "Administrador › live en curso o live programada; inicio del anuncio = hora en que la live entra al aire, aun con cuenta regresiva. Facebook: Página verificada. Programa con anticipación para no retrasar la entrega.",
       "src": "https://www.facebook.com/business/help/326071075057677",
       "srcLabel": "Meta Business: Sobre anuncios de video en vivo",
       "more": [
+        {
+          "u": "https://business.meta.com/news/cannes-2026-discovery-into-purchase/",
+          "l": "Meta: Live Video Ads en Instagram (Cannes 2026)"
+        },
         {
           "u": "https://www.facebook.com/business/help/1575107409431290",
           "l": "Meta Business: Por qué la promoción no está disponible"
         }
       ],
       "verified": "2026-12-03",
-      "fonte": "doc"
+      "fonte": "pratica"
     },
     {
       "id": "meta-editar-apagar",

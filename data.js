@@ -68,6 +68,10 @@ window.GUIA = {
     {
       "date": "2026-12-03",
       "text": "Doze perguntas novas: live em cada canal (Facebook/Instagram, YouTube, LinkedIn, TikTok), política, financeiro e antes e depois no Google, LinkedIn e TikTok, editar ou apagar post impulsionado na Meta."
+    },
+    {
+      "date": "2026-12-03",
+      "text": "Meta: live do Instagram passa a “impulsiona” (anúncios de vídeo ao vivo chegaram ao Instagram em 2026); regra de agendar o anúncio pra hora em que a live sobe na tela, não pra hora do conteúdo."
     }
   ],
   "DATA": [
@@ -471,7 +475,7 @@ window.GUIA = {
     {
       "id": "meta-live",
       "p": "Meta",
-      "v": "dep",
+      "v": "ok",
       "tags": [
         "Formato"
       ],
@@ -479,20 +483,24 @@ window.GUIA = {
         "social",
         "midia"
       ],
-      "q": "Live do Facebook ou do Instagram",
-      "a": "Depende da rede e do momento. No Facebook, a doc da Meta diz que dá pra impulsionar a live durante ou depois da transmissão, pelo Gerenciador de Anúncios, pelo Live Producer ou pela Página; live agendada só depois que começa; e impulsionar durante a transmissão não está liberado pra todo anunciante. A página de “impulsionamento indisponível” vai além: só Páginas com selo azul de verificação impulsionam vídeos ao vivo e agendados. Live acabou, virou vídeo normal e impulsiona como vídeo. No Instagram, a Meta anunciou anúncios de live em 2026, em liberação gradual, mas a Central de Ajuda ainda não documenta; até aparecer na conta, trate como indisponível.",
-      "social": "Live que vai receber mídia: no Facebook, com Página verificada e aviso prévio pra mídia. No Instagram, conte só com o replay.",
-      "midia": "Facebook: live video ad no Gerenciador durante ou depois; agendada não impulsiona antes de começar; exige Página verificada. Instagram: sem doc, não prometa.",
+      "q": "Live do Instagram ou do Facebook",
+      "a": "Impulsiona, e hoje a live é o formato em alta. A Meta anunciou em 2026 que os anúncios de vídeo ao vivo chegaram ao Instagram e se expandiram no Facebook, e a Central de Ajuda documenta o impulsionamento da live durante ou depois da transmissão, pelo Gerenciador de Anúncios, pelo Live Producer ou pela Página. No Gerenciador, a mídia escolhe entre live em andamento e live programada, e define início e fim do anúncio. O detalhe que decide o resultado, aprendido nas contas: o anúncio tem que estar agendado pra começar na hora em que a live sobe na tela, não na hora em que o conteúdo começa. Se vai ter contagem regressiva, tela de espera ou cronograma rodando antes, isso já é a live, e o anúncio roda a partir dali. Ao vivo, ele só entrega enquanto a transmissão estiver no ar; live agendada não impulsiona antes de começar; no Facebook, impulsionar vídeo ao vivo e agendado pede Página verificada. Acabou, virou vídeo normal e impulsiona como vídeo.",
+      "social": "Live que vai receber mídia: passe pra mídia o horário em que a transmissão vai subir (inclusive tela de espera ou contagem), não o horário do conteúdo. Se mudar, avisa antes.",
+      "midia": "Gerenciador › live em andamento ou live programada; início do anúncio = hora em que a live entra no ar, mesmo com contagem regressiva. Facebook: Página verificada. Agende com antecedência pra não atrasar a entrega.",
       "src": "https://www.facebook.com/business/help/326071075057677",
       "srcLabel": "Meta Business: Sobre anúncios de vídeo ao vivo",
       "more": [
+        {
+          "u": "https://business.meta.com/news/cannes-2026-discovery-into-purchase/",
+          "l": "Meta: Live Video Ads no Instagram (Cannes 2026)"
+        },
         {
           "u": "https://www.facebook.com/business/help/1575107409431290",
           "l": "Meta Business: Por que o impulsionamento está indisponível"
         }
       ],
       "verified": "2026-12-03",
-      "fonte": "doc"
+      "fonte": "pratica"
     },
     {
       "id": "meta-editar-apagar",

@@ -68,6 +68,10 @@ window.GUIA = {
     {
       "date": "2026-12-03",
       "text": "Twelve new questions: live on every channel (Facebook/Instagram, YouTube, LinkedIn, TikTok), politics, finance and before-and-after on Google, LinkedIn and TikTok, editing or deleting a boosted post on Meta."
+    },
+    {
+      "date": "2026-12-03",
+      "text": "Meta: Instagram Live changes to \"can be boosted\" (live video ads reached Instagram in 2026); rule to schedule the ad for the moment the live goes on screen, not the moment the content starts."
     }
   ],
   "DATA": [
@@ -471,7 +475,7 @@ window.GUIA = {
     {
       "id": "meta-live",
       "p": "Meta",
-      "v": "dep",
+      "v": "ok",
       "tags": [
         "Format"
       ],
@@ -479,20 +483,24 @@ window.GUIA = {
         "social",
         "midia"
       ],
-      "q": "Facebook or Instagram Live",
-      "a": "Depends on the network and the moment. On Facebook, Meta's docs say a live can be boosted during or after the broadcast, from Ads Manager, Live Producer or the Page; a scheduled live only once it has started; and boosting during the broadcast isn't available to every advertiser. The “boost unavailable” page goes further: only Pages with the blue verification badge can boost live and scheduled videos. Once the live ends it's a regular video and boosts as one. On Instagram, Meta announced live video ads in 2026 in a gradual rollout, but the Help Center doesn't document it yet; until it shows up in the account, treat it as unavailable.",
-      "social": "A live that will get paid media: on Facebook, with a verified Page and advance notice to the media team. On Instagram, count only on the replay.",
-      "midia": "Facebook: live video ad in Ads Manager during or after; a scheduled one can't be boosted before it starts; needs a verified Page. Instagram: no docs, don't promise.",
+      "q": "Instagram or Facebook Live",
+      "a": "Can be boosted, and right now live is the format on the rise. Meta announced in 2026 that live video ads reached Instagram and expanded on Facebook, and the Help Center documents boosting a live during or after the broadcast, from Ads Manager, Live Producer or the Page. In Ads Manager the media team chooses between a current live and an upcoming live, and sets the ad's start and end. The detail that decides the outcome, learned on the accounts: the ad has to be scheduled to start at the moment the live goes on screen, not when the content starts. If there's a countdown, a waiting screen or a schedule running beforehand, that's already the live, and the ad runs from there. While live, it only delivers while the broadcast is on; a scheduled live can't be boosted before it starts; on Facebook, boosting live and scheduled videos requires a verified Page. Once it ends it's a regular video and boosts as one.",
+      "social": "A live that will get paid media: give the media team the time the broadcast goes up (waiting screen or countdown included), not the time of the content. If it changes, say so beforehand.",
+      "midia": "Ads Manager › current live or upcoming live; ad start = the time the live goes on air, even with a countdown. Facebook: verified Page. Schedule ahead so delivery isn't delayed.",
       "src": "https://www.facebook.com/business/help/326071075057677",
       "srcLabel": "Meta Business: About live video ads",
       "more": [
+        {
+          "u": "https://business.meta.com/news/cannes-2026-discovery-into-purchase/",
+          "l": "Meta: Live Video Ads on Instagram (Cannes 2026)"
+        },
         {
           "u": "https://www.facebook.com/business/help/1575107409431290",
           "l": "Meta Business: Why boost is unavailable"
         }
       ],
       "verified": "2026-12-03",
-      "fonte": "doc"
+      "fonte": "pratica"
     },
     {
       "id": "meta-editar-apagar",

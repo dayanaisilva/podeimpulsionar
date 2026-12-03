@@ -68,6 +68,10 @@ window.GUIA = {
     {
       "date": "2026-12-03",
       "text": "Douze nouvelles questions : le live sur chaque canal (Facebook/Instagram, YouTube, LinkedIn, TikTok), politique, finance et avant/après sur Google, LinkedIn et TikTok, modifier ou supprimer un post sponsorisé sur Meta."
+    },
+    {
+      "date": "2026-12-03",
+      "text": "Meta : le live Instagram passe à « se sponsorise » (les publicités vidéo en direct sont arrivées sur Instagram en 2026) ; règle de programmer l'annonce à l'heure où le live apparaît à l'écran, pas à l'heure du contenu."
     }
   ],
   "DATA": [
@@ -471,7 +475,7 @@ window.GUIA = {
     {
       "id": "meta-live",
       "p": "Meta",
-      "v": "dep",
+      "v": "ok",
       "tags": [
         "Format"
       ],
@@ -479,20 +483,24 @@ window.GUIA = {
         "social",
         "midia"
       ],
-      "q": "Live Facebook ou Instagram",
-      "a": "Ça dépend du réseau et du moment. Sur Facebook, la doc de Meta dit qu'un live peut être sponsorisé pendant ou après la diffusion, depuis le Gestionnaire de publicités, Live Producer ou la Page ; un live programmé seulement une fois commencé ; et sponsoriser pendant la diffusion n'est pas ouvert à tous les annonceurs. La page « boost indisponible » va plus loin : seules les Pages avec le badge bleu de vérification peuvent sponsoriser les vidéos en direct et programmées. Le live terminé, c'est une vidéo normale et elle se sponsorise comme telle. Sur Instagram, Meta a annoncé des publicités de live en 2026, en déploiement progressif, mais le Centre d'aide ne le documente pas encore ; tant que ça n'apparaît pas dans le compte, considérez-le indisponible.",
-      "social": "Un live qui recevra du média payant : sur Facebook, avec une Page vérifiée et en prévenant l'équipe média à l'avance. Sur Instagram, ne comptez que sur le replay.",
-      "midia": "Facebook : live video ad dans le Gestionnaire pendant ou après ; un live programmé ne se sponsorise pas avant de commencer ; Page vérifiée obligatoire. Instagram : pas de doc, ne promettez rien.",
+      "q": "Live Instagram ou Facebook",
+      "a": "Se sponsorise, et le live est aujourd'hui le format qui monte. Meta a annoncé en 2026 l'arrivée des publicités vidéo en direct sur Instagram et leur extension sur Facebook, et le Centre d'aide documente le sponsoring d'un live pendant ou après la diffusion, depuis le Gestionnaire de publicités, Live Producer ou la Page. Dans le Gestionnaire, l'équipe média choisit entre live en cours et live à venir, et fixe le début et la fin de l'annonce. Le détail qui décide du résultat, appris sur les comptes : l'annonce doit être programmée pour démarrer au moment où le live apparaît à l'écran, pas au moment où le contenu commence. S'il y a un compte à rebours, un écran d'attente ou un programme qui tourne avant, c'est déjà le live, et l'annonce tourne à partir de là. En direct, elle ne diffuse que tant que la transmission est à l'antenne ; un live programmé ne se sponsorise pas avant de commencer ; sur Facebook, sponsoriser des vidéos en direct et programmées exige une Page vérifiée. Terminé, c'est une vidéo normale et elle se sponsorise comme telle.",
+      "social": "Un live qui recevra du média payant : donnez à l'équipe média l'heure à laquelle la diffusion apparaît (écran d'attente ou compte à rebours compris), pas l'heure du contenu. Si ça change, prévenez avant.",
+      "midia": "Gestionnaire › live en cours ou live à venir ; début de l'annonce = heure à laquelle le live passe à l'antenne, même avec un compte à rebours. Facebook : Page vérifiée. Programmez à l'avance pour ne pas retarder la diffusion.",
       "src": "https://www.facebook.com/business/help/326071075057677",
       "srcLabel": "Meta Business : À propos des publicités vidéo en direct",
       "more": [
+        {
+          "u": "https://business.meta.com/news/cannes-2026-discovery-into-purchase/",
+          "l": "Meta : Live Video Ads sur Instagram (Cannes 2026)"
+        },
         {
           "u": "https://www.facebook.com/business/help/1575107409431290",
           "l": "Meta Business : Pourquoi le boost est indisponible"
         }
       ],
       "verified": "2026-12-03",
-      "fonte": "doc"
+      "fonte": "pratica"
     },
     {
       "id": "meta-editar-apagar",
