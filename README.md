@@ -19,7 +19,8 @@ Live: https://podeimpulsionar.pingadomidia.com.br (Portuguese), also in [English
 ## Forms
 "Found an error?" and "Got a question? Ask" submit through Web3Forms to the registered email. The access key lives in `META.formsKey` in `data.js` (public by design). Without a key, the code falls back to Netlify Forms, which only works when hosted on Netlify.
 
-Content and code © 2026 Pingado Mídia, licensed CC BY-NC-ND 4.0 (see LICENSE.md): share with credit, no derivatives, no commercial use.
-
 ## Hosting
 GitHub Pages, `main` branch, repository root, custom domain `podeimpulsionar.pingadomidia.com.br` (DNS CNAME pointing to `dayanaisilva.github.io`).
+
+## License
+Content and code © 2026 Pingado Mídia (Dayana Silva), licensed CC BY-NC-ND 4.0 (see LICENSE.md): share with credit, no derivatives, no commercial use.
