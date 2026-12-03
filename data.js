@@ -14,6 +14,7 @@ window.GUIA = {
       "items": [
         "Som original ou liberado pra uso comercial. Música em alta, não.",
         "Carrossel só de imagens, até 10 páginas.",
+        "Carrossel que vai receber mídia precisa de um link relacionado ao conteúdo, mesmo pra engajamento.",
         "No LinkedIn, carrossel que impulsiona é documento (PDF). Várias imagens no mesmo post, não.",
         "Sem filtro de terceiro, GIF ou figurinha interativa.",
         "Sem marca d'água de outra rede.",
@@ -76,6 +77,10 @@ window.GUIA = {
     {
       "date": "2026-12-03",
       "text": "Novas perguntas sobre link: quais formatos precisam de URL de destino na Meta, no Google/YouTube e no TikTok (o link entra no anúncio, não no post; obrigatório só com objetivo de clique)."
+    },
+    {
+      "date": "2026-12-03",
+      "text": "Meta: carrossel existente exige URL de destino em qualquer objetivo, engajamento incluído (experiência nas contas); imagem, Reels e vídeo só nos objetivos de site."
     }
   ],
   "DATA": [
@@ -546,9 +551,9 @@ window.GUIA = {
         "midia"
       ],
       "q": "Quais formatos precisam de link na Meta (carrossel, imagem, Reels)",
-      "a": "O post orgânico não precisa de link; o link entra pelo anúncio. Na Meta, quando a mídia usa uma publicação existente, ela adiciona o botão de chamada pra ação com a URL no nível do anúncio, e o post do perfil continua como estava. É assim pra imagem, carrossel, Reels e vídeo. A diferença é o objetivo: com tráfego, vendas ou cadastro no site, o anúncio precisa de uma URL de destino; com engajamento, alcance ou visualizações, não precisa. Carrossel impulsionado leva um botão com um link só, pra todos os cards. Carrossel com link diferente em cada card só existe como anúncio criado no Gerenciador, que é dark post.",
-      "social": "Não precisa colocar link na legenda (no Instagram ele nem é clicável). Se a mídia pedir clique pro site, manda a URL certa pra ela colocar no botão.",
-      "midia": "Publicação existente + botão de CTA com a URL de destino. Um link pro carrossel inteiro. Objetivos de site exigem URL; engajamento e alcance não.",
+      "a": "Depende do formato. Imagem, Reels e vídeo: o post não precisa de link; se o objetivo for tráfego, vendas ou cadastro, a mídia adiciona o botão de chamada pra ação com a URL no nível do anúncio, e o post do perfil continua igual. Carrossel é a exceção: nas contas que a gente opera, o Gerenciador não deixa subir um carrossel existente sem URL de destino, qualquer que seja o objetivo, engajamento incluído. O formato de carrossel da Meta é construído em cima de link, e isso vale também pro post orgânico que vira anúncio. O link tem que ter a ver com o conteúdo do post (página do produto, do serviço ou do assunto), senão o anúncio é reprovado ou entrega mal. Um link só, pra todos os cards; link diferente por card só existe como dark post.",
+      "social": "Carrossel que vai receber mídia: já manda pra mídia um link relacionado ao conteúdo, mesmo que o pedido seja só engajamento. Imagem e Reels não precisam.",
+      "midia": "Carrossel existente exige URL de destino em qualquer objetivo; peça o link ao social antes de montar. Imagem, Reels e vídeo: CTA com URL só nos objetivos de site.",
       "src": "https://developers.facebook.com/docs/instagram/ads-api/guides/use-posts-as-ads/",
       "srcLabel": "Meta: Usar publicações como anúncios",
       "more": [
@@ -558,7 +563,7 @@ window.GUIA = {
         }
       ],
       "verified": "2026-12-03",
-      "fonte": "doc"
+      "fonte": "pratica"
     },
     {
       "id": "google-proibido",

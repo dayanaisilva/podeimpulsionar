@@ -14,6 +14,7 @@ window.GUIA = {
       "items": [
         "Sonido original o liberado para uso comercial. Música en tendencia, no.",
         "Carrusel solo de imágenes, hasta 10 tarjetas.",
+        "Un carrusel que va a recibir pauta necesita un enlace relacionado con el contenido, incluso para interacción.",
         "En LinkedIn, el carrusel que se promociona es un documento (PDF). Varias imágenes en un mismo post, no.",
         "Sin filtro de terceros, GIF ni sticker interactivo.",
         "Sin marca de agua de otra red.",
@@ -76,6 +77,10 @@ window.GUIA = {
     {
       "date": "2026-12-03",
       "text": "Nuevas preguntas sobre enlaces: qué formatos necesitan URL de destino en Meta, Google/YouTube y TikTok (el enlace va en el anuncio, no en el post; obligatorio solo con objetivo de clic)."
+    },
+    {
+      "date": "2026-12-03",
+      "text": "Meta: un carrusel existente exige URL de destino con cualquier objetivo, interacción incluida (experiencia en cuentas); imagen, Reels y video solo con objetivos de sitio."
     }
   ],
   "DATA": [
@@ -546,9 +551,9 @@ window.GUIA = {
         "midia"
       ],
       "q": "Qué formatos necesitan enlace en Meta (carrusel, imagen, Reels)",
-      "a": "El post orgánico no necesita enlace; el enlace entra por el anuncio. En Meta, cuando medios usa una publicación existente, agrega el botón de llamada a la acción con la URL a nivel de anuncio, y el post del perfil sigue como estaba. Es así para imagen, carrusel, Reels y video. La diferencia es el objetivo: con tráfico, ventas o registro en el sitio, el anuncio necesita una URL de destino; con interacción, alcance o visualizaciones, no. Un carrusel promocionado lleva un botón con un solo enlace para todas las tarjetas. Un carrusel con enlace distinto en cada tarjeta solo existe como anuncio creado en el Administrador, que es dark post.",
-      "social": "No hace falta poner enlace en el texto (en Instagram ni siquiera es clicable). Si medios pide clics al sitio, mándale la URL correcta para el botón.",
-      "midia": "Publicación existente + botón de CTA con la URL de destino. Un enlace para todo el carrusel. Los objetivos de sitio exigen URL; interacción y alcance no.",
+      "a": "Depende del formato. Imagen, Reels y video: el post no necesita enlace; si el objetivo es tráfico, ventas o registro, medios agrega el botón de llamada a la acción con la URL a nivel de anuncio, y el post del perfil sigue igual. El carrusel es la excepción: en las cuentas que operamos, el Administrador no deja subir un carrusel existente sin URL de destino, sea cual sea el objetivo, interacción incluida. El formato de carrusel de Meta está construido sobre un enlace, y eso vale también para el post orgánico que se vuelve anuncio. El enlace tiene que relacionarse con el contenido del post (página del producto, del servicio o del tema); si no, el anuncio se rechaza o entrega mal. Un solo enlace para todas las tarjetas; enlace distinto por tarjeta solo existe como dark post.",
+      "social": "Carrusel que va a recibir pauta: mándale a medios desde el inicio un enlace relacionado con el contenido, aunque el pedido sea solo interacción. Imagen y Reels no lo necesitan.",
+      "midia": "Un carrusel existente exige URL de destino con cualquier objetivo; pide el enlace a social antes de armar. Imagen, Reels y video: CTA con URL solo en objetivos de sitio.",
       "src": "https://developers.facebook.com/docs/instagram/ads-api/guides/use-posts-as-ads/",
       "srcLabel": "Meta: Usar publicaciones como anuncios",
       "more": [
@@ -558,7 +563,7 @@ window.GUIA = {
         }
       ],
       "verified": "2026-12-03",
-      "fonte": "doc"
+      "fonte": "pratica"
     },
     {
       "id": "google-proibido",

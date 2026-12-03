@@ -14,6 +14,7 @@ window.GUIA = {
       "items": [
         "Original sound or music cleared for commercial use. Trending tracks, no.",
         "Carousel of images only, up to 10 cards.",
+        "A carousel that will get paid media needs a link related to the content, even for engagement.",
         "On LinkedIn, the carousel that can be boosted is a document (PDF). Several images in one post, no.",
         "No third-party filter, GIF or interactive sticker.",
         "No watermark from another network.",
@@ -76,6 +77,10 @@ window.GUIA = {
     {
       "date": "2026-12-03",
       "text": "New questions about links: which formats need a destination URL on Meta, Google/YouTube and TikTok (the link goes in the ad, not the post; required only with a click objective)."
+    },
+    {
+      "date": "2026-12-03",
+      "text": "Meta: an existing carousel requires a destination URL under any objective, engagement included (hands-on experience); image, Reels and video only under site objectives."
     }
   ],
   "DATA": [
@@ -546,9 +551,9 @@ window.GUIA = {
         "midia"
       ],
       "q": "Which formats need a link on Meta (carousel, image, Reels)",
-      "a": "The organic post doesn't need a link; the link comes in through the ad. On Meta, when the media team uses an existing post, it adds the call-to-action button with the URL at the ad level, and the profile post stays as it was. Same for image, carousel, Reels and video. What changes is the objective: with traffic, sales or sign-ups on a site, the ad needs a destination URL; with engagement, reach or views, it doesn't. A boosted carousel carries one button with a single link for all cards. A carousel with a different link on each card only exists as an ad created in Ads Manager, which is a dark post.",
-      "social": "No need to put a link in the caption (on Instagram it isn't even clickable). If the media team asks for clicks to the site, send them the right URL for the button.",
-      "midia": "Existing post + CTA button with the destination URL. One link for the whole carousel. Site objectives require a URL; engagement and reach don't.",
+      "a": "Depends on the format. Image, Reels and video: the post doesn't need a link; if the objective is traffic, sales or sign-ups, the media team adds the call-to-action button with the URL at the ad level, and the profile post stays the same. Carousel is the exception: on the accounts we run, Ads Manager won't let an existing carousel go up without a destination URL, whatever the objective, engagement included. Meta's carousel format is built around a link, and that applies to the organic post turned into an ad too. The link has to relate to the post's content (product, service or topic page), or the ad gets rejected or delivers poorly. One link for all cards; a different link per card only exists as a dark post.",
+      "social": "A carousel that will get paid media: send the media team a link related to the content upfront, even if the ask is only engagement. Image and Reels don't need one.",
+      "midia": "An existing carousel requires a destination URL under any objective; ask social for the link before building. Image, Reels and video: CTA with URL only under site objectives.",
       "src": "https://developers.facebook.com/docs/instagram/ads-api/guides/use-posts-as-ads/",
       "srcLabel": "Meta: Use posts as ads",
       "more": [
@@ -558,7 +563,7 @@ window.GUIA = {
         }
       ],
       "verified": "2026-12-03",
-      "fonte": "doc"
+      "fonte": "pratica"
     },
     {
       "id": "google-proibido",

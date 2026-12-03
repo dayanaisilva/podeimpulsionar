@@ -14,6 +14,7 @@ window.GUIA = {
       "items": [
         "Son original ou libéré pour un usage commercial. Musique tendance, non.",
         "Carrousel d'images uniquement, 10 cartes au plus.",
+        "Un carrousel qui recevra du média payant a besoin d'un lien en rapport avec le contenu, même pour l'engagement.",
         "Sur LinkedIn, le carrousel sponsorisable est un document (PDF). Plusieurs images dans un même post, non.",
         "Pas de filtre tiers, de GIF ni de sticker interactif.",
         "Pas de filigrane d'un autre réseau.",
@@ -76,6 +77,10 @@ window.GUIA = {
     {
       "date": "2026-12-03",
       "text": "Nouvelles questions sur les liens : quels formats exigent une URL de destination sur Meta, Google/YouTube et TikTok (le lien va dans l'annonce, pas dans le post ; obligatoire seulement avec un objectif de clic)."
+    },
+    {
+      "date": "2026-12-03",
+      "text": "Meta : un carrousel existant exige une URL de destination quel que soit l'objectif, engagement compris (expérience terrain) ; image, Reels et vidéo seulement avec un objectif site."
     }
   ],
   "DATA": [
@@ -546,9 +551,9 @@ window.GUIA = {
         "midia"
       ],
       "q": "Quels formats exigent un lien sur Meta (carrousel, image, Reels)",
-      "a": "Le post organique n'a pas besoin de lien ; le lien passe par l'annonce. Sur Meta, quand l'équipe média utilise une publication existante, elle ajoute le bouton d'appel à l'action avec l'URL au niveau de l'annonce, et le post du profil reste tel quel. C'est pareil pour l'image, le carrousel, les Reels et la vidéo. Ce qui change, c'est l'objectif : avec trafic, ventes ou inscriptions sur un site, l'annonce a besoin d'une URL de destination ; avec engagement, couverture ou vues, non. Un carrousel sponsorisé porte un bouton avec un seul lien pour toutes les cartes. Un carrousel avec un lien différent par carte n'existe que comme annonce créée dans le Gestionnaire, donc un dark post.",
-      "social": "Pas besoin de mettre un lien dans la légende (sur Instagram il n'est même pas cliquable). Si l'équipe média demande des clics vers le site, envoyez-lui la bonne URL pour le bouton.",
-      "midia": "Publication existante + bouton CTA avec l'URL de destination. Un seul lien pour tout le carrousel. Les objectifs site exigent une URL ; engagement et couverture, non.",
+      "a": "Ça dépend du format. Image, Reels et vidéo : le post n'a pas besoin de lien ; si l'objectif est trafic, ventes ou inscriptions, l'équipe média ajoute le bouton d'appel à l'action avec l'URL au niveau de l'annonce, et le post du profil reste tel quel. Le carrousel est l'exception : sur les comptes que nous gérons, le Gestionnaire refuse de lancer un carrousel existant sans URL de destination, quel que soit l'objectif, engagement compris. Le format carrousel de Meta est bâti autour d'un lien, et ça vaut aussi pour le post organique transformé en annonce. Le lien doit être en rapport avec le contenu du post (page du produit, du service ou du sujet), sinon l'annonce est refusée ou diffuse mal. Un seul lien pour toutes les cartes ; un lien différent par carte n'existe qu'en dark post.",
+      "social": "Un carrousel qui recevra du média payant : envoyez d'emblée à l'équipe média un lien en rapport avec le contenu, même si la demande n'est que de l'engagement. Image et Reels n'en ont pas besoin.",
+      "midia": "Un carrousel existant exige une URL de destination quel que soit l'objectif ; demandez le lien au social avant de monter. Image, Reels et vidéo : CTA avec URL seulement pour les objectifs site.",
       "src": "https://developers.facebook.com/docs/instagram/ads-api/guides/use-posts-as-ads/",
       "srcLabel": "Meta : Utiliser des posts comme publicités",
       "more": [
@@ -558,7 +563,7 @@ window.GUIA = {
         }
       ],
       "verified": "2026-12-03",
-      "fonte": "doc"
+      "fonte": "pratica"
     },
     {
       "id": "google-proibido",
