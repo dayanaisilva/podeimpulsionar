@@ -1,8 +1,8 @@
 // Guide database. Every question has an official source, a verification date and a source type (doc = platform documentation; pratica = hands-on experience on the accounts we run).
 window.GUIA = {
   "META": {
-    "version": "1.3.0",
-    "updated": "2026-12-02",
+    "version": "1.4.0",
+    "updated": "2026-12-03",
     "site": "https://podeimpulsionar.pingadomidia.com.br/en",
     "formsKey": "9b616795-63bf-4e01-a66f-ca74bf3062c0",
     "lang": "en",
@@ -64,6 +64,10 @@ window.GUIA = {
     {
       "date": "2026-12-02",
       "text": "New questions for LinkedIn (document, multiple images and reposts, link for traffic, a person's post), TikTok (caption after authorizing, private video and deletion), Google/YouTube (private video, Shorts, thumbnail and title) and Kwai (profile video, review)."
+    },
+    {
+      "date": "2026-12-03",
+      "text": "Twelve new questions: live on every channel (Facebook/Instagram, YouTube, LinkedIn, TikTok), politics, finance and before-and-after on Google, LinkedIn and TikTok, editing or deleting a boosted post on Meta."
     }
   ],
   "DATA": [
@@ -465,6 +469,59 @@ window.GUIA = {
       "fonte": "doc"
     },
     {
+      "id": "meta-live",
+      "p": "Meta",
+      "v": "dep",
+      "tags": [
+        "Format"
+      ],
+      "aud": [
+        "social",
+        "midia"
+      ],
+      "q": "Facebook or Instagram Live",
+      "a": "Depends on the network and the moment. On Facebook, Meta's docs say a live can be boosted during or after the broadcast, from Ads Manager, Live Producer or the Page; a scheduled live only once it has started; and boosting during the broadcast isn't available to every advertiser. The “boost unavailable” page goes further: only Pages with the blue verification badge can boost live and scheduled videos. Once the live ends it's a regular video and boosts as one. On Instagram, Meta announced live video ads in 2026 in a gradual rollout, but the Help Center doesn't document it yet; until it shows up in the account, treat it as unavailable.",
+      "social": "A live that will get paid media: on Facebook, with a verified Page and advance notice to the media team. On Instagram, count only on the replay.",
+      "midia": "Facebook: live video ad in Ads Manager during or after; a scheduled one can't be boosted before it starts; needs a verified Page. Instagram: no docs, don't promise.",
+      "src": "https://www.facebook.com/business/help/326071075057677",
+      "srcLabel": "Meta Business: About live video ads",
+      "more": [
+        {
+          "u": "https://www.facebook.com/business/help/1575107409431290",
+          "l": "Meta Business: Why boost is unavailable"
+        }
+      ],
+      "verified": "2026-12-03",
+      "fonte": "doc"
+    },
+    {
+      "id": "meta-editar-apagar",
+      "p": "Meta",
+      "v": "no",
+      "tags": [
+        "Content and claims",
+        "Access and account"
+      ],
+      "aud": [
+        "social",
+        "midia"
+      ],
+      "q": "Editing or deleting a post that's being boosted",
+      "a": "Editing, no. Once the boost has been reviewed and published, text, image and video are locked; what the media team can still change is audience, budget and duration. A mistake in the caption means a new post and a new boost. Deleting the post ends the ad with it, along with the comments and reach it gathered. That's how it works on the accounts we run and it's the warning Meta's own Help Center shows when boosting.",
+      "social": "Review caption and artwork before asking for paid media. Once it's up, don't edit or delete without talking to the media team.",
+      "midia": "A boosted post doesn't take creative edits. A fix is a new post. Agree with social that nobody deletes a post with budget running.",
+      "src": "https://www.facebook.com/business/help/240208966080581",
+      "srcLabel": "Meta Business: About boosted posts",
+      "more": [
+        {
+          "u": "https://developers.facebook.com/docs/instagram/ads-api/guides/use-posts-as-ads/",
+          "l": "Meta: Use posts as ads"
+        }
+      ],
+      "verified": "2026-12-03",
+      "fonte": "pratica"
+    },
+    {
       "id": "google-proibido",
       "p": "Google",
       "v": "no",
@@ -654,6 +711,84 @@ window.GUIA = {
       "fonte": "doc"
     },
     {
+      "id": "google-live",
+      "p": "Google",
+      "v": "dep",
+      "tags": [
+        "Format"
+      ],
+      "aud": [
+        "social",
+        "midia"
+      ],
+      "q": "A YouTube live as an ad",
+      "a": "During the broadcast, only with Google. The video ad we create in Google Ads needs a public or unlisted YouTube video; a live stream as the creative only exists in the livestream Masthead, a reserved format that goes through Google's sales team, with policy pre-approval and allow-list access. Once the live ends, the recording stays on the channel as a regular video and then fits any video campaign.",
+      "social": "For a live with paid media on YouTube, what you can promise is the replay. The broadcast itself only with a direct deal with Google.",
+      "midia": "Livestream Masthead: reserved, through the account team, pre-approval. In self-serve, use the recorded video after the live.",
+      "src": "https://support.google.com/displayvideo/answer/17197680?hl=en",
+      "srcLabel": "Display & Video 360: Livestream Masthead",
+      "more": [
+        {
+          "u": "https://support.google.com/google-ads/answer/6055025?hl=en",
+          "l": "Google Ads: Skippable in-stream ads"
+        }
+      ],
+      "verified": "2026-12-03",
+      "fonte": "doc"
+    },
+    {
+      "id": "google-politico",
+      "p": "Google",
+      "v": "no",
+      "tags": [
+        "Regulated sector"
+      ],
+      "aud": [
+        "social",
+        "midia"
+      ],
+      "q": "Political or electoral content on Google (Brazil)",
+      "a": "Doesn't run. Since May 2024 Google prohibits political-electoral content ads in Brazil, following TSE Resolution 23.732/2024: elections, parties, federations and coalitions, elected offices, proposals and bills, voting and matters of the electoral process. In other countries there's verification and a “paid for by” disclosure; here the rule is a block.",
+      "social": "A post about elections or parties won't get paid media on Google in Brazil. No point producing it for that.",
+      "midia": "Political content policy, Brazil regional restriction. Guaranteed rejection; don't insist.",
+      "src": "https://support.google.com/adspolicy/answer/14777186?hl=en",
+      "srcLabel": "Google Ads: Political content policy update (Brazil)",
+      "more": [
+        {
+          "u": "https://support.google.com/adspolicy/answer/6014595?hl=en",
+          "l": "Google Ads: Political content"
+        }
+      ],
+      "verified": "2026-12-03",
+      "fonte": "doc"
+    },
+    {
+      "id": "google-promessa-atributos",
+      "p": "Google",
+      "v": "no",
+      "tags": [
+        "Content and claims"
+      ],
+      "aud": [
+        "social",
+        "midia"
+      ],
+      "q": "Promised results and health on Google",
+      "a": "Doesn't pass. Google's unreliable claims policy blocks promising an improbable result as if it were the expected one: unrealistic weight loss in a time frame or with little effort, cures for incurable conditions, guaranteed investment returns. And the personalized advertising policy forbids targeting that exploits someone's hardships or sensitive categories such as health. A post video or caption with that kind of line gets rejected.",
+      "social": "No “lose X kg in Y days”, no cure, no guaranteed gain. Describe the service; don't promise the result.",
+      "midia": "Misrepresentation / Unreliable claims. Personalized advertising: no audiences by health condition or personal hardship.",
+      "src": "https://support.google.com/adspolicy/answer/15936857?hl=en",
+      "srcLabel": "Google Ads: Unreliable claims",
+      "more": [
+        {
+          "u": "https://support.google.com/adspolicy/answer/143465?hl=en",
+          "l": "Google Ads: Personalized advertising"
+        }
+      ],
+      "verified": "2026-12-03",
+      "fonte": "doc"
+    },
+    {
       "id": "linkedin-formatos",
       "p": "LinkedIn",
       "v": "dep",
@@ -797,6 +932,95 @@ window.GUIA = {
         }
       ],
       "verified": "2026-12-02",
+      "fonte": "doc"
+    },
+    {
+      "id": "linkedin-live",
+      "p": "LinkedIn",
+      "v": "ok",
+      "tags": [
+        "Format"
+      ],
+      "aud": [
+        "social",
+        "midia"
+      ],
+      "q": "LinkedIn Live or a Page event",
+      "a": "Can be boosted, before, during and after. LinkedIn's docs say the event can be boosted at all three moments, from the event page or Live Studio, and Campaign Manager uses the event ad with “browse existing content”. The creative changes on its own: image before, livestream during, replay after. Condition: whoever published the event post must be an organizer.",
+      "social": "An event or live that will get paid media: create it as a LinkedIn Event (LinkedIn Live format) and post it from an organizer's profile.",
+      "midia": "Event ad via “browse existing content”, post author = organizer. Run before for registrations and after for the replay.",
+      "src": "https://www.linkedin.com/help/linkedin/answer/a8338312",
+      "srcLabel": "LinkedIn: Boost a LinkedIn Live event",
+      "more": [
+        {
+          "u": "https://www.linkedin.com/help/lms/answer/a420316",
+          "l": "LinkedIn: Posts available to sponsor"
+        }
+      ],
+      "verified": "2026-12-03",
+      "fonte": "doc"
+    },
+    {
+      "id": "linkedin-politico",
+      "p": "LinkedIn",
+      "v": "no",
+      "tags": [
+        "Regulated sector"
+      ],
+      "aud": [
+        "social",
+        "midia"
+      ],
+      "q": "Politics and elections on LinkedIn",
+      "a": "Prohibited. LinkedIn's advertising policy bans political ads, including those advocating for or against a candidate, party or proposition. A post with that content stays organic.",
+      "social": "Political or electoral topics don't get paid media on LinkedIn.",
+      "midia": "Prohibited Content: Political. Guaranteed rejection.",
+      "src": "https://www.linkedin.com/legal/ads-policy",
+      "srcLabel": "LinkedIn: Advertising Policies",
+      "more": [],
+      "verified": "2026-12-03",
+      "fonte": "doc"
+    },
+    {
+      "id": "linkedin-saude-antes-depois",
+      "p": "LinkedIn",
+      "v": "no",
+      "tags": [
+        "Content and claims"
+      ],
+      "aud": [
+        "social",
+        "midia"
+      ],
+      "q": "Before-and-after and health promises on LinkedIn",
+      "a": "Doesn't pass. LinkedIn's policy prohibits ads with unrealistic or misleading claims about health improvements, diet and weight loss included, and LinkedIn's health guidelines name before-and-after images among what's out. LinkedIn also reserves the right to restrict any health-related ad.",
+      "social": "No before-and-after, no number of kilos, no cure. Even in a corporate post.",
+      "midia": "Prohibited Content: Health Matters. Review artwork and copy before sponsoring.",
+      "src": "https://www.linkedin.com/legal/ads-policy",
+      "srcLabel": "LinkedIn: Advertising Policies",
+      "more": [],
+      "verified": "2026-12-03",
+      "fonte": "doc"
+    },
+    {
+      "id": "linkedin-financeiro",
+      "p": "LinkedIn",
+      "v": "dep",
+      "tags": [
+        "Regulated sector"
+      ],
+      "aud": [
+        "social",
+        "midia"
+      ],
+      "q": "Credit and financial products on LinkedIn",
+      "a": "Can be boosted, as a restricted category. LinkedIn's policy treats lending, mortgages, credit, investments and investment advising as restricted content, and prohibits schemes, pyramids and fraudulent “opportunities”. A financial product ad has to follow local law and may require authorization by country.",
+      "social": "A credit post can get paid media; keep the copy free of promised returns and “guaranteed approval”.",
+      "midia": "Restricted Content: Financial. Check authorization requirements in the country of delivery.",
+      "src": "https://www.linkedin.com/legal/ads-policy",
+      "srcLabel": "LinkedIn: Advertising Policies",
+      "more": [],
+      "verified": "2026-12-03",
       "fonte": "doc"
     },
     {
@@ -970,6 +1194,96 @@ window.GUIA = {
         }
       ],
       "verified": "2026-12-02",
+      "fonte": "doc"
+    },
+    {
+      "id": "tiktok-live",
+      "p": "TikTok",
+      "v": "dep",
+      "tags": [
+        "Format",
+        "Access and account"
+      ],
+      "aud": [
+        "social",
+        "midia"
+      ],
+      "q": "A TikTok LIVE",
+      "a": "Yes, by two routes in Ads Manager. Without a shop: the Community interaction objective includes “promote your livestream”, with the account linked. With TikTok Shop: LIVE Shopping Ads, which since July 2025 run only in a GMV Max campaign; they require the shop connected to the ad account, the identity of the account that will go live, an 18+ audience and the live starting within 48 hours of the planned time. No published video is needed: the “Real-time LIVE” option uses the broadcast itself. The Promote button inside the app we ignore.",
+      "social": "A live that will get paid media: tell the media team in advance, linked account and a fixed time (48-hour window in the shop case).",
+      "midia": "No Shop: Community interaction › promote livestream. With Shop: LIVE GMV Max, account identity, 18+, start within 48 h.",
+      "src": "https://ads.tiktok.com/help/article/live-shopping-ads?lang=en",
+      "srcLabel": "TikTok: LIVE Shopping Ads",
+      "more": [
+        {
+          "u": "https://ads.tiktok.com/help/article/choose-right-objective",
+          "l": "TikTok: How to choose the right objective"
+        }
+      ],
+      "verified": "2026-12-03",
+      "fonte": "doc"
+    },
+    {
+      "id": "tiktok-politico",
+      "p": "TikTok",
+      "v": "no",
+      "tags": [
+        "Regulated sector"
+      ],
+      "aud": [
+        "social",
+        "midia"
+      ],
+      "q": "Politics and elections on TikTok",
+      "a": "Prohibited. TikTok doesn't accept paid political advertising, and the rule also covers branded content: a creator paid to make political content falls under the ban.",
+      "social": "Political or electoral topics don't get paid media on TikTok.",
+      "midia": "Political advertising: prohibited in any paid format.",
+      "src": "https://www.tiktok.com/legal/page/global/bc-policy/en",
+      "srcLabel": "TikTok: Branded Content Policy",
+      "more": [],
+      "verified": "2026-12-03",
+      "fonte": "doc"
+    },
+    {
+      "id": "tiktok-financeiro",
+      "p": "TikTok",
+      "v": "dep",
+      "tags": [
+        "Regulated sector"
+      ],
+      "aud": [
+        "social",
+        "midia"
+      ],
+      "q": "Credit and financial products on TikTok",
+      "a": "Can be boosted, with requirements. TikTok's financial services policy, in its Brazil section, accepts the ad if the advertiser is licensed by local authorities, meets disclosure requirements (disclaimers) and restricts the audience to 18+. Get-rich-quick offers, pyramid schemes and too-good-to-be-true offers are out.",
+      "social": "A credit post can get paid media; copy without “easy money”, with the mandatory information.",
+      "midia": "Financial Services, Brazil: license, disclaimers, 18+. Keep proof of the license for review.",
+      "src": "https://ads.tiktok.com/help/article/tiktok-ads-policy-financial-services?lang=en",
+      "srcLabel": "TikTok: Financial Services policy",
+      "more": [],
+      "verified": "2026-12-03",
+      "fonte": "doc"
+    },
+    {
+      "id": "tiktok-antes-depois",
+      "p": "TikTok",
+      "v": "no",
+      "tags": [
+        "Content and claims"
+      ],
+      "aud": [
+        "social",
+        "midia"
+      ],
+      "q": "Before-and-after, body and weight loss on TikTok",
+      "a": "Doesn't pass. TikTok's weight management and body image policy prohibits ads and landing pages that shame bodies, suggest an ideal body type or promise a better life from a change in weight or appearance. Weight loss products, where allowed, run with age restriction and licensing; weight loss surgery only with clearance from the sales representative. A before-and-after video gets rejected.",
+      "social": "On TikTok, no before-and-after, scales or “ideal body”. Weight loss products, don't even publish with paid media in mind.",
+      "midia": "Weight Management and Body Image: rejection for body image; restricted products, 18+, license.",
+      "src": "https://ads.tiktok.com/help/article/tiktok-ads-policy-weight-management?lang=en",
+      "srcLabel": "TikTok: Weight Management and Body Image",
+      "more": [],
+      "verified": "2026-12-03",
       "fonte": "doc"
     },
     {

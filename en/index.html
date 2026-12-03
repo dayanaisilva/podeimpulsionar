@@ -156,7 +156,7 @@
 
     <section class="sec" id="pergunte">
       <div class="sec-h"><span class="mono">§5</span><h2>Got a question? Ask</h2></div>
-      <p class="prose" style="margin-bottom:18px">Didn't find your case here? Send the question. We check the platform's official documentation and, if it makes sense, it joins the guide with the source next to it. If you leave your email, we'll let you know when the answer is live.</p>
+      <p class="prose" style="margin-bottom:18px">Didn't find your case here? Send the question and say which channel it's about (the rules change from one network to another). We check the platform's official documentation and, if it makes sense, it joins the guide with the source next to it. If you leave your email, we'll let you know when the answer is live.</p>
       <form class="ask" id="askForm" name="pergunta" method="POST" data-netlify="true" netlify-honeypot="bot-field">
         <input type="hidden" name="form-name" value="pergunta">
         <input type="hidden" name="idioma" value="en">
@@ -164,7 +164,8 @@
         <div class="f2">
           <div>
             <label for="aPlat">Platform</label>
-            <select id="aPlat" name="plataforma">
+            <select id="aPlat" name="plataforma" required>
+              <option value="" selected disabled>Pick the channel</option>
               <option>Meta</option><option>Google / YouTube</option><option>LinkedIn</option><option>TikTok</option><option>Kwai</option><option>Not sure / other</option>
             </select>
           </div>

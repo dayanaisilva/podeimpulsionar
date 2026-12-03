@@ -403,7 +403,7 @@ FR = {
   ("O que a gente aprendeu operando. Não é regra de plataforma; é o que evita retrabalho entre social e mídia.", "Ce que nous avons appris en gérant des comptes. Pas des règles de plateforme ; ce qui évite de refaire le travail entre social et média."),
   ("Tem uma prática que funciona na sua equipe e não está aqui? Manda pelo botão de correção no rodapé.", "Une pratique qui marche dans votre équipe et qui n'est pas ici ? Envoyez-la via le bouton de correction en pied de page."),
   ("<h2>Tem dúvida? Pergunte</h2>", "<h2>Une question ? Demandez</h2>"),
-  ("Não achou o seu caso aqui? Manda a pergunta. A gente confere na documentação oficial da plataforma e, se fizer sentido, ela entra no guia com a fonte ao lado. Se deixar seu e-mail, avisamos quando a resposta estiver no ar.", "Votre cas n'est pas ici ? Envoyez la question. Nous vérifions dans la documentation officielle de la plateforme et, si c'est pertinent, elle entre dans le guide avec la source à côté. Si vous laissez votre e-mail, nous vous prévenons quand la réponse est en ligne."),
+  ("Não achou o seu caso aqui? Manda a pergunta, dizendo de qual canal é (a regra muda de uma rede pra outra). A gente confere na documentação oficial da plataforma e, se fizer sentido, ela entra no guia com a fonte ao lado. Se deixar seu e-mail, avisamos quando a resposta estiver no ar.", "Votre cas n'est pas ici ? Envoyez la question en précisant le canal (la règle change d'un réseau à l'autre). Nous vérifions dans la documentation officielle de la plateforme et, si c'est pertinent, elle entre dans le guide avec la source à côté. Si vous laissez votre e-mail, nous vous prévenons quand la réponse est en ligne."),
   ('<label for="aPlat">Plataforma</label>', '<label for="aPlat">Plateforme</label>'),
   ("<option>Não sei / outra</option>", "<option>Je ne sais pas / autre</option>"),
   ("Toda pergunta linka a documentação da Meta, do Google, do LinkedIn, do TikTok ou do Kwai.", "Chaque question renvoie à la documentation de Meta, Google, LinkedIn, TikTok ou Kwai."),
@@ -440,3 +440,101 @@ FR = {
   ('<nav class="lang" aria-label="Idioma">', '<nav class="lang" aria-label="Langue">'),
 ]
 }
+
+FR["changelog"].append("Douze nouvelles questions : le live sur chaque canal (Facebook/Instagram, YouTube, LinkedIn, TikTok), politique, finance et avant/après sur Google, LinkedIn et TikTok, modifier ou supprimer un post sponsorisé sur Meta.")
+FR["html"] += [
+  ('<option value="" selected disabled>Escolha o canal</option>', '<option value="" selected disabled>Choisissez le canal</option>'),
+]
+FR["cards"].update({
+  "meta-live": {
+    "q": "Live Facebook ou Instagram",
+    "a": "Ça dépend du réseau et du moment. Sur Facebook, la doc de Meta dit qu'un live peut être sponsorisé pendant ou après la diffusion, depuis le Gestionnaire de publicités, Live Producer ou la Page ; un live programmé seulement une fois commencé ; et sponsoriser pendant la diffusion n'est pas ouvert à tous les annonceurs. La page « boost indisponible » va plus loin : seules les Pages avec le badge bleu de vérification peuvent sponsoriser les vidéos en direct et programmées. Le live terminé, c'est une vidéo normale et elle se sponsorise comme telle. Sur Instagram, Meta a annoncé des publicités de live en 2026, en déploiement progressif, mais le Centre d'aide ne le documente pas encore ; tant que ça n'apparaît pas dans le compte, considérez-le indisponible.",
+    "social": "Un live qui recevra du média payant : sur Facebook, avec une Page vérifiée et en prévenant l'équipe média à l'avance. Sur Instagram, ne comptez que sur le replay.",
+    "midia": "Facebook : live video ad dans le Gestionnaire pendant ou après ; un live programmé ne se sponsorise pas avant de commencer ; Page vérifiée obligatoire. Instagram : pas de doc, ne promettez rien.",
+    "srcLabel": "Meta Business : À propos des publicités vidéo en direct", "more": ["Meta Business : Pourquoi le boost est indisponible"]
+  },
+  "meta-editar-apagar": {
+    "q": "Modifier ou supprimer un post en cours de sponsoring",
+    "a": "Modifier, non. Une fois le sponsoring examiné et publié, texte, image et vidéo sont verrouillés ; ce que l'équipe média peut encore changer, c'est l'audience, le budget et la durée. Une erreur dans la légende, c'est un nouveau post et un nouveau sponsoring. Supprimer le post met fin à l'annonce avec lui, commentaires et portée accumulés compris. C'est ainsi sur les comptes que nous gérons et c'est l'avertissement que le Centre d'aide de Meta affiche au moment de sponsoriser.",
+    "social": "Relisez légende et visuel avant de demander du média payant. Une fois en ligne, ne modifiez ni ne supprimez sans parler à l'équipe média.",
+    "midia": "Un post sponsorisé n'accepte pas de modification de création. La correction, c'est un nouveau post. Convenez avec le social que personne ne supprime un post avec du budget en cours.",
+    "srcLabel": "Meta Business : À propos des posts boostés", "more": ["Meta : Utiliser des posts comme publicités"]
+  },
+  "google-live": {
+    "q": "Un live YouTube comme annonce",
+    "a": "Pendant la diffusion, seulement avec Google. L'annonce vidéo que l'on crée dans Google Ads a besoin d'une vidéo YouTube publique ou non répertoriée ; un direct comme création n'existe que dans le Masthead livestream, un format réservé qui passe par l'équipe commerciale de Google, avec pré-approbation des règles et accès sur liste. Le live terminé, l'enregistrement reste sur la chaîne comme vidéo normale et entre alors dans n'importe quelle campagne vidéo.",
+    "social": "Pour un live avec média payant sur YouTube, ce qu'on peut promettre, c'est le replay. La diffusion elle-même, seulement avec un accord direct avec Google.",
+    "midia": "Livestream Masthead : réservé, via l'équipe de compte, pré-approbation. En libre-service, utilisez la vidéo enregistrée après le live.",
+    "srcLabel": "Display & Video 360 : Masthead livestream", "more": ["Google Ads : Annonces InStream désactivables"]
+  },
+  "google-politico": {
+    "q": "Contenu politique ou électoral sur Google (Brésil)",
+    "a": "Ne tourne pas. Depuis mai 2024, Google interdit au Brésil les publicités à contenu politico-électoral, conformément à la résolution TSE 23.732/2024 : élections, partis, fédérations et coalitions, mandats électifs, propositions et projets de loi, vote et questions du processus électoral. Dans d'autres pays il y a une vérification et une mention « payé par » ; ici, la règle est le blocage.",
+    "social": "Un post sur les élections ou les partis ne recevra pas de média payant sur Google au Brésil. Inutile de le produire pour ça.",
+    "midia": "Règles sur le contenu politique, restriction régionale Brésil. Refus garanti ; n'insistez pas.",
+    "srcLabel": "Google Ads : Mise à jour des règles sur le contenu politique (Brésil)", "more": ["Google Ads : Contenu politique"]
+  },
+  "google-promessa-atributos": {
+    "q": "Promesse de résultat et santé sur Google",
+    "a": "Ne passe pas. La règle de Google sur les allégations non fiables interdit de promettre un résultat improbable comme s'il était attendu : perte de poids irréaliste dans un délai ou sans effort, guérison d'une maladie incurable, rendement garanti d'un placement. Et la règle de publicité personnalisée interdit de cibler en exploitant les difficultés d'une personne ou des catégories sensibles comme la santé. Une vidéo ou une légende avec ce genre de phrase est refusée.",
+    "social": "Pas de « perdez X kg en Y jours », pas de guérison, pas de gain garanti. Décrivez le service ; ne promettez pas le résultat.",
+    "midia": "Misrepresentation / Unreliable claims. Publicité personnalisée : pas d'audience par état de santé ou difficulté personnelle.",
+    "srcLabel": "Google Ads : Allégations non fiables", "more": ["Google Ads : Publicité personnalisée"]
+  },
+  "linkedin-live": {
+    "q": "LinkedIn Live ou événement de la Page",
+    "a": "Se sponsorise, avant, pendant et après. La doc LinkedIn dit que l'événement peut être sponsorisé aux trois moments, depuis la page de l'événement ou Live Studio, et Campaign Manager utilise l'annonce événement avec « parcourir le contenu existant ». La création change toute seule : image avant, direct pendant, replay après. Condition : la personne qui a publié le post de l'événement doit en être organisatrice.",
+    "social": "Un événement ou un live qui recevra du média payant : créez-le comme Événement LinkedIn (format LinkedIn Live) et publiez-le depuis le profil d'un organisateur.",
+    "midia": "Event ad via « parcourir le contenu existant », auteur du post = organisateur. Diffusez avant pour les inscriptions et après pour le replay.",
+    "srcLabel": "LinkedIn : Sponsoriser un événement LinkedIn Live", "more": ["LinkedIn : Posts disponibles au sponsoring"]
+  },
+  "linkedin-politico": {
+    "q": "Politique et élections sur LinkedIn",
+    "a": "Interdit. La politique publicitaire de LinkedIn proscrit la publicité politique, y compris celle qui défend ou attaque un candidat, un parti ou une proposition. Un post avec ce contenu reste en organique.",
+    "social": "Un sujet politique ou électoral ne reçoit pas de média payant sur LinkedIn.",
+    "midia": "Prohibited Content : Political. Refus garanti.",
+    "srcLabel": "LinkedIn : Politique publicitaire", "more": []
+  },
+  "linkedin-saude-antes-depois": {
+    "q": "Avant/après et promesses de santé sur LinkedIn",
+    "a": "Ne passe pas. La politique de LinkedIn interdit les publicités aux allégations irréalistes ou trompeuses d'amélioration de la santé, régime et perte de poids compris, et les lignes directrices santé de LinkedIn citent l'image avant/après parmi ce qui est exclu. LinkedIn se réserve en outre le droit de restreindre toute publicité liée à la santé.",
+    "social": "Pas d'avant/après, pas de nombre de kilos, pas de guérison. Même dans un post d'entreprise.",
+    "midia": "Prohibited Content : Health Matters. Revoyez visuel et texte avant de sponsoriser.",
+    "srcLabel": "LinkedIn : Politique publicitaire", "more": []
+  },
+  "linkedin-financeiro": {
+    "q": "Crédit et produits financiers sur LinkedIn",
+    "a": "Se sponsorise, comme catégorie restreinte. La politique de LinkedIn traite prêts, hypothèques, crédit, placements et conseil en investissement comme du contenu restreint, et interdit les combines, les pyramides et les « opportunités » frauduleuses. Une publicité pour un produit financier doit respecter la loi locale et peut exiger une autorisation selon le pays.",
+    "social": "Un post sur le crédit peut recevoir du média payant ; gardez le texte sans promesse de rendement ni « approbation garantie ».",
+    "midia": "Restricted Content : Financial. Vérifiez l'exigence d'autorisation dans le pays de diffusion.",
+    "srcLabel": "LinkedIn : Politique publicitaire", "more": []
+  },
+  "tiktok-live": {
+    "q": "Un LIVE sur TikTok",
+    "a": "Oui, par deux chemins dans Ads Manager. Sans boutique : l'objectif Interaction avec la communauté inclut « promouvoir votre diffusion en direct », avec le compte lié. Avec TikTok Shop : LIVE Shopping Ads, qui depuis juillet 2025 ne tournent qu'en campagne GMV Max ; elles exigent la boutique connectée au compte publicitaire, l'identité du compte qui diffusera, une audience 18+ et un live démarrant dans les 48 heures de l'horaire prévu. Pas besoin de vidéo publiée au préalable : l'option « Real-time LIVE » utilise la diffusion elle-même. Le bouton Promouvoir dans l'appli, on l'ignore.",
+    "social": "Un live qui recevra du média payant : prévenez l'équipe média à l'avance, compte lié et horaire fixé (fenêtre de 48 h pour la boutique).",
+    "midia": "Sans Shop : Community interaction › promouvoir le live. Avec Shop : LIVE GMV Max, identité du compte, 18+, démarrage sous 48 h.",
+    "srcLabel": "TikTok : LIVE Shopping Ads", "more": ["TikTok : Choisir le bon objectif"]
+  },
+  "tiktok-politico": {
+    "q": "Politique et élections sur TikTok",
+    "a": "Interdit. TikTok n'accepte pas la publicité politique payante, et la règle vaut aussi pour le contenu de marque : un créateur payé pour produire du contenu politique tombe sous l'interdiction.",
+    "social": "Un sujet politique ou électoral ne reçoit pas de média payant sur TikTok.",
+    "midia": "Political advertising : interdit dans tout format payant.",
+    "srcLabel": "TikTok : Politique de contenu de marque", "more": []
+  },
+  "tiktok-financeiro": {
+    "q": "Crédit et produits financiers sur TikTok",
+    "a": "Se sponsorise, sous conditions. La politique de TikTok sur les services financiers, section Brésil, accepte l'annonce si l'annonceur est agréé par les autorités locales, respecte les obligations d'information (mentions) et limite l'audience aux 18 ans et plus. Promesses d'enrichissement rapide, pyramides et offres trop belles pour être vraies sont exclues.",
+    "social": "Un post sur le crédit peut recevoir du média payant ; texte sans « gagnez facilement », avec les informations obligatoires.",
+    "midia": "Financial Services, Brésil : agrément, mentions, 18+. Gardez le justificatif d'agrément pour l'examen.",
+    "srcLabel": "TikTok : Politique sur les services financiers", "more": []
+  },
+  "tiktok-antes-depois": {
+    "q": "Avant/après, corps et perte de poids sur TikTok",
+    "a": "Ne passe pas. La politique de TikTok sur la gestion du poids et l'image corporelle interdit les annonces et pages de destination qui font honte au corps, suggèrent un type de corps idéal ou promettent une vie meilleure grâce à un changement de poids ou d'apparence. Les produits amaigrissants, là où ils sont autorisés, tournent avec restriction d'âge et agrément ; la chirurgie de l'obésité seulement avec l'accord du représentant commercial. Une vidéo avant/après est refusée.",
+    "social": "Sur TikTok, pas d'avant/après, de balance ni de « corps idéal ». Produit amaigrissant : ne le publiez même pas en pensant au média payant.",
+    "midia": "Weight Management and Body Image : refus pour image corporelle ; produits restreints, 18+, agrément.",
+    "srcLabel": "TikTok : Gestion du poids et image corporelle", "more": []
+  },
+})

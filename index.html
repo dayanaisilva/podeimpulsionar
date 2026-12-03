@@ -156,14 +156,15 @@
 
     <section class="sec" id="pergunte">
       <div class="sec-h"><span class="mono">§5</span><h2>Tem dúvida? Pergunte</h2></div>
-      <p class="prose" style="margin-bottom:18px">Não achou o seu caso aqui? Manda a pergunta. A gente confere na documentação oficial da plataforma e, se fizer sentido, ela entra no guia com a fonte ao lado. Se deixar seu e-mail, avisamos quando a resposta estiver no ar.</p>
+      <p class="prose" style="margin-bottom:18px">Não achou o seu caso aqui? Manda a pergunta, dizendo de qual canal é (a regra muda de uma rede pra outra). A gente confere na documentação oficial da plataforma e, se fizer sentido, ela entra no guia com a fonte ao lado. Se deixar seu e-mail, avisamos quando a resposta estiver no ar.</p>
       <form class="ask" id="askForm" name="pergunta" method="POST" data-netlify="true" netlify-honeypot="bot-field">
         <input type="hidden" name="form-name" value="pergunta">
         <p class="sr"><label>Não preencha: <input name="bot-field"></label></p>
         <div class="f2">
           <div>
             <label for="aPlat">Plataforma</label>
-            <select id="aPlat" name="plataforma">
+            <select id="aPlat" name="plataforma" required>
+              <option value="" selected disabled>Escolha o canal</option>
               <option>Meta</option><option>Google / YouTube</option><option>LinkedIn</option><option>TikTok</option><option>Kwai</option><option>Não sei / outra</option>
             </select>
           </div>
