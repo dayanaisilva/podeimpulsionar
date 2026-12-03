@@ -355,13 +355,11 @@ EN = {
   }
 },
 "html": [
-  ("<title>Pode impulsionar? | Guia de Mídia Paga</title>", "<title>Can we boost it? | Paid Media Guide</title>"),
   ('content="Esse post, do jeito que está no perfil, pode receber mídia? Guia de impulsionamento em', 'content="Can this post, as it sits on the profile, get paid media? A boosting guide for'),
   ('content="Pode impulsionar? Descubra em segundos."', 'content="Can we boost it? Find out in seconds."'),
   ('content="O que pode e o que não pode receber mídia em Meta, Google/YouTube, LinkedIn, TikTok e Kwai. Resposta direta, o porquê e o link oficial."', 'content="What can and can\'t get paid media on Meta, Google/YouTube, LinkedIn and TikTok. A straight answer, the why and the official link."'),
   ('content="O que pode e o que não pode receber mídia em Meta, Google/YouTube, LinkedIn, TikTok e Kwai, com fonte oficial."', 'content="What can and can\'t get paid media on Meta, Google/YouTube, LinkedIn, TikTok and Kwai, with the official source."'),
   ("Meta, Google/YouTube, LinkedIn, TikTok e Kwai, com fonte oficial em cada resposta.", "Meta, Google/YouTube, LinkedIn, TikTok and Kwai, with an official source on every answer."),
-  ("<span>Guia de mídia paga</span><span id=\"edicao\">Edição dez/2026</span>", "<span>Paid media guide</span><span id=\"edicao\">Dec 2026 edition</span>"),
   ('aria-label="Compartilhar o guia" title="Compartilhar"', 'aria-label="Share the guide" title="Share"'),
   ('aria-label="Mudar tema" title="Claro / escuro"', 'aria-label="Switch theme" title="Light / dark"'),
   ("<h1>Pode impulsionar? <em>Descubra em segundos.</em></h1>", "<h1>Can we boost it? <em>Find out in seconds.</em></h1>"),
@@ -554,3 +552,5 @@ EN["cards"]["meta-live"] = {
 EN["changelog"].append("Meta: Instagram Live changes to \"can be boosted\" (live video ads reached Instagram in 2026); rule to schedule the ad for the moment the live goes on screen, not the moment the content starts.")
 
 EN["html"].append(("Criado por <b>Dayana Silva</b> (Pingado Mídia), publicado em 2 de dezembro de 2026. Conteúdo sob <a href=\"https://creativecommons.org/licenses/by-nc-nd/4.0/deed.pt-br\" target=\"_blank\" rel=\"license noopener\">CC BY-NC-ND 4.0</a>: compartilhe à vontade com crédito e link; não republique nem crie versões derivadas, com ou sem IA, sem autorização.", "Created by <b>Dayana Silva</b> (Pingado Mídia), published December 2, 2026. Content under <a href=\"https://creativecommons.org/licenses/by-nc-nd/4.0/\" target=\"_blank\" rel=\"license noopener\">CC BY-NC-ND 4.0</a>: share freely with credit and a link; don't republish or create derivative versions, with or without AI, without permission."))
+
+EN["html"] += [["<title>Pode impulsionar? | Pingado Mídia</title>", "<title>Can we boost it? | Pingado Mídia</title>"], ["<span>Pode impulsionar?</span><span id=\"edicao\">Edição dez/2026</span><a class=\"gm\" href=\"https://guiademidia.pingadomidia.com.br\" target=\"_blank\" rel=\"noopener\">Guia de Mídia completo ↗</a>", "<span>Can we boost it?</span><span id=\"edicao\">Dec 2026 edition</span><a class=\"gm\" href=\"https://guiademidia.pingadomidia.com.br\" target=\"_blank\" rel=\"noopener\">Full Media Guide (PT) ↗</a>"], ["Pra formatos, specs e planejamento, veja o <a href=\"https://guiademidia.pingadomidia.com.br\" target=\"_blank\" rel=\"noopener\">Guia de Mídia</a>, o guia completo da Pingado.", "For formats, specs and planning, see the <a href=\"https://guiademidia.pingadomidia.com.br\" target=\"_blank\" rel=\"noopener\">Guia de Mídia</a>, Pingado's full guide (in Portuguese)."]]

@@ -355,13 +355,11 @@ FR = {
   }
 },
 "html": [
-  ("<title>Pode impulsionar? | Guia de Mídia Paga</title>", "<title>Peut-on le sponsoriser ? | Guide du média payant</title>"),
   ('content="Esse post, do jeito que está no perfil, pode receber mídia? Guia de impulsionamento em', 'content="Ce post, tel qu\'il est sur le profil, peut-il recevoir du média payant ? Guide du sponsoring sur'),
   ("Meta, Google/YouTube, LinkedIn, TikTok e Kwai, com fonte oficial em cada resposta.", "Meta, Google/YouTube, LinkedIn, TikTok et Kwai, avec une source officielle pour chaque réponse."),
   ('content="Pode impulsionar? Descubra em segundos."', 'content="Peut-on le sponsoriser ? Réponse en quelques secondes."'),
   ('content="O que pode e o que não pode receber mídia em Meta, Google/YouTube, LinkedIn, TikTok e Kwai. Resposta direta, o porquê e o link oficial."', 'content="Ce qui peut et ne peut pas recevoir de média payant sur Meta, Google/YouTube, LinkedIn, TikTok et Kwai. Réponse directe, le pourquoi et le lien officiel."'),
   ('content="O que pode e o que não pode receber mídia em Meta, Google/YouTube, LinkedIn, TikTok e Kwai, com fonte oficial."', 'content="Ce qui peut et ne peut pas recevoir de média payant sur Meta, Google/YouTube, LinkedIn, TikTok et Kwai, avec la source officielle."'),
-  ("<span>Guia de mídia paga</span><span id=\"edicao\">Edição dez/2026</span>", "<span>Guide du média payant</span><span id=\"edicao\">Édition déc. 2026</span>"),
   ('aria-label="Compartilhar o guia" title="Compartilhar"', 'aria-label="Partager le guide" title="Partager"'),
   ('aria-label="Mudar tema" title="Claro / escuro"', 'aria-label="Changer de thème" title="Clair / sombre"'),
   ("<h1>Pode impulsionar? <em>Descubra em segundos.</em></h1>", "<h1>Peut-on le sponsoriser ? <em>Réponse en quelques secondes.</em></h1>"),
@@ -553,3 +551,5 @@ FR["cards"]["meta-live"] = {
 FR["changelog"].append("Meta : le live Instagram passe à « se sponsorise » (les publicités vidéo en direct sont arrivées sur Instagram en 2026) ; règle de programmer l'annonce à l'heure où le live apparaît à l'écran, pas à l'heure du contenu.")
 
 FR["html"].append(("Criado por <b>Dayana Silva</b> (Pingado Mídia), publicado em 2 de dezembro de 2026. Conteúdo sob <a href=\"https://creativecommons.org/licenses/by-nc-nd/4.0/deed.pt-br\" target=\"_blank\" rel=\"license noopener\">CC BY-NC-ND 4.0</a>: compartilhe à vontade com crédito e link; não republique nem crie versões derivadas, com ou sem IA, sem autorização.", "Créé par <b>Dayana Silva</b> (Pingado Mídia), publié le 2 décembre 2026. Contenu sous <a href=\"https://creativecommons.org/licenses/by-nc-nd/4.0/deed.fr\" target=\"_blank\" rel=\"license noopener\">CC BY-NC-ND 4.0</a> : partagez librement avec crédit et lien ; pas de republication ni de version dérivée, avec ou sans IA, sans autorisation."))
+
+FR["html"] += [["<title>Pode impulsionar? | Pingado Mídia</title>", "<title>Peut-on le sponsoriser ? | Pingado Mídia</title>"], ["<span>Pode impulsionar?</span><span id=\"edicao\">Edição dez/2026</span><a class=\"gm\" href=\"https://guiademidia.pingadomidia.com.br\" target=\"_blank\" rel=\"noopener\">Guia de Mídia completo ↗</a>", "<span>Peut-on le sponsoriser ?</span><span id=\"edicao\">Édition déc. 2026</span><a class=\"gm\" href=\"https://guiademidia.pingadomidia.com.br\" target=\"_blank\" rel=\"noopener\">Guide média complet (PT) ↗</a>"], ["Pra formatos, specs e planejamento, veja o <a href=\"https://guiademidia.pingadomidia.com.br\" target=\"_blank\" rel=\"noopener\">Guia de Mídia</a>, o guia completo da Pingado.", "Pour les formats, specs et la planification, voyez le <a href=\"https://guiademidia.pingadomidia.com.br\" target=\"_blank\" rel=\"noopener\">Guia de Mídia</a>, le guide complet de Pingado (en portugais)."]]

@@ -355,13 +355,11 @@ ES = {
   }
 },
 "html": [
-  ("<title>Pode impulsionar? | Guia de Mídia Paga</title>", "<title>¿Se puede promocionar? | Guía de Medios Pagos</title>"),
   ('content="Esse post, do jeito que está no perfil, pode receber mídia? Guia de impulsionamento em', 'content="¿Este post, tal como está en el perfil, puede recibir pauta? Guía de promoción en'),
   ("Meta, Google/YouTube, LinkedIn, TikTok e Kwai, com fonte oficial em cada resposta.", "Meta, Google/YouTube, LinkedIn, TikTok y Kwai, con fuente oficial en cada respuesta."),
   ('content="Pode impulsionar? Descubra em segundos."', 'content="¿Se puede promocionar? Descúbrelo en segundos."'),
   ('content="O que pode e o que não pode receber mídia em Meta, Google/YouTube, LinkedIn, TikTok e Kwai. Resposta direta, o porquê e o link oficial."', 'content="Qué puede y qué no puede recibir pauta en Meta, Google/YouTube, LinkedIn, TikTok y Kwai. Respuesta directa, el porqué y el enlace oficial."'),
   ('content="O que pode e o que não pode receber mídia em Meta, Google/YouTube, LinkedIn, TikTok e Kwai, com fonte oficial."', 'content="Qué puede y qué no puede recibir pauta en Meta, Google/YouTube, LinkedIn, TikTok y Kwai, con fuente oficial."'),
-  ("<span>Guia de mídia paga</span><span id=\"edicao\">Edição dez/2026</span>", "<span>Guía de medios pagos</span><span id=\"edicao\">Edición dic/2026</span>"),
   ('aria-label="Compartilhar o guia" title="Compartilhar"', 'aria-label="Compartir la guía" title="Compartir"'),
   ('aria-label="Mudar tema" title="Claro / escuro"', 'aria-label="Cambiar tema" title="Claro / oscuro"'),
   ("<h1>Pode impulsionar? <em>Descubra em segundos.</em></h1>", "<h1>¿Se puede promocionar? <em>Descúbrelo en segundos.</em></h1>"),
@@ -553,3 +551,5 @@ ES["cards"]["meta-live"] = {
 ES["changelog"].append("Meta: la live de Instagram pasa a \"se promociona\" (los anuncios de video en vivo llegaron a Instagram en 2026); regla de programar el anuncio para la hora en que la live sube a pantalla, no para la hora del contenido.")
 
 ES["html"].append(("Criado por <b>Dayana Silva</b> (Pingado Mídia), publicado em 2 de dezembro de 2026. Conteúdo sob <a href=\"https://creativecommons.org/licenses/by-nc-nd/4.0/deed.pt-br\" target=\"_blank\" rel=\"license noopener\">CC BY-NC-ND 4.0</a>: compartilhe à vontade com crédito e link; não republique nem crie versões derivadas, com ou sem IA, sem autorização.", "Creado por <b>Dayana Silva</b> (Pingado Mídia), publicado el 2 de diciembre de 2026. Contenido bajo <a href=\"https://creativecommons.org/licenses/by-nc-nd/4.0/deed.es\" target=\"_blank\" rel=\"license noopener\">CC BY-NC-ND 4.0</a>: comparte con crédito y enlace; no republiques ni crees versiones derivadas, con o sin IA, sin autorización."))
+
+ES["html"] += [["<title>Pode impulsionar? | Pingado Mídia</title>", "<title>¿Se puede promocionar? | Pingado Mídia</title>"], ["<span>Pode impulsionar?</span><span id=\"edicao\">Edição dez/2026</span><a class=\"gm\" href=\"https://guiademidia.pingadomidia.com.br\" target=\"_blank\" rel=\"noopener\">Guia de Mídia completo ↗</a>", "<span>¿Se puede promocionar?</span><span id=\"edicao\">Edición dic/2026</span><a class=\"gm\" href=\"https://guiademidia.pingadomidia.com.br\" target=\"_blank\" rel=\"noopener\">Guía de medios completa (PT) ↗</a>"], ["Pra formatos, specs e planejamento, veja o <a href=\"https://guiademidia.pingadomidia.com.br\" target=\"_blank\" rel=\"noopener\">Guia de Mídia</a>, o guia completo da Pingado.", "Para formatos, specs y planificación, mira el <a href=\"https://guiademidia.pingadomidia.com.br\" target=\"_blank\" rel=\"noopener\">Guia de Mídia</a>, la guía completa de Pingado (en portugués)."]]
