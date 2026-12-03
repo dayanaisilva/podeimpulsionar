@@ -76,15 +76,21 @@ def build_html(pt_html, lang, T):
     return h
 
 def main():
+    import seo
     pt = load_pt()
     pt_html = open(os.path.join(ROOT, "index.html"), encoding="utf-8").read()
+    urls = seo.write_all(ROOT, pt, "pt", pt_html)
     assert switcher("pt") in pt_html, "index.html precisa do seletor de idioma gerado por switcher('pt')"
     assert hreflangs() in pt_html, "index.html precisa dos hreflang"
     for lang, T in LANGS.items():
         os.makedirs(os.path.join(ROOT, lang), exist_ok=True)
-        open(os.path.join(ROOT, lang, "data.js"), "w", encoding="utf-8").write(build_data(pt, lang, T))
-        open(os.path.join(ROOT, lang, "index.html"), "w", encoding="utf-8").write(build_html(pt_html, lang, T))
+        data_js = build_data(pt, lang, T)
+        open(os.path.join(ROOT, lang, "data.js"), "w", encoding="utf-8").write(data_js)
+        G = json.loads(data_js[data_js.index("{"): data_js.rindex("}") + 1])
+        urls += seo.write_all(ROOT, G, lang, build_html(pt_html, lang, T))
         print("ok", lang)
+    seo.sitemap(ROOT, urls, pt["META"]["updated"])
+    print("sitemap", len(urls), "urls")
 
 if __name__ == "__main__":
     import sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
