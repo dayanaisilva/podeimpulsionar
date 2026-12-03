@@ -554,3 +554,38 @@ EN["changelog"].append("Meta: Instagram Live changes to \"can be boosted\" (live
 EN["html"].append(("Criado por <b>Dayana Silva</b> (Pingado Mídia), publicado em 2 de dezembro de 2026. Conteúdo sob <a href=\"https://creativecommons.org/licenses/by-nc-nd/4.0/deed.pt-br\" target=\"_blank\" rel=\"license noopener\">CC BY-NC-ND 4.0</a>: compartilhe à vontade com crédito e link; não republique nem crie versões derivadas, com ou sem IA, sem autorização.", "Created by <b>Dayana Silva</b> (Pingado Mídia), published December 2, 2026. Content under <a href=\"https://creativecommons.org/licenses/by-nc-nd/4.0/\" target=\"_blank\" rel=\"license noopener\">CC BY-NC-ND 4.0</a>: share freely with credit and a link; don't republish or create derivative versions, with or without AI, without permission."))
 
 EN["html"] += [["<title>Pode impulsionar? | Pingado Mídia</title>", "<title>Can we boost it? | Pingado Mídia</title>"], ["<span>Pode impulsionar?</span><span id=\"edicao\">Edição dez/2026</span><a class=\"gm\" href=\"https://guiademidia.pingadomidia.com.br\" target=\"_blank\" rel=\"noopener\">Guia de Mídia completo ↗</a>", "<span>Can we boost it?</span><span id=\"edicao\">Dec 2026 edition</span><a class=\"gm\" href=\"https://guiademidia.pingadomidia.com.br\" target=\"_blank\" rel=\"noopener\">Full Media Guide (PT) ↗</a>"], ["Pra formatos, specs e planejamento, veja o <a href=\"https://guiademidia.pingadomidia.com.br\" target=\"_blank\" rel=\"noopener\">Guia de Mídia</a>, o guia completo da Pingado.", "For formats, specs and planning, see the <a href=\"https://guiademidia.pingadomidia.com.br\" target=\"_blank\" rel=\"noopener\">Guia de Mídia</a>, Pingado's full guide (in Portuguese)."]]
+
+EN["cards"].update({
+  "meta-link-cta": {
+    "q": "Which formats need a link on Meta (carousel, image, Reels)",
+    "a": "The organic post doesn't need a link; the link comes in through the ad. On Meta, when the media team uses an existing post, it adds the call-to-action button with the URL at the ad level, and the profile post stays as it was. Same for image, carousel, Reels and video. What changes is the objective: with traffic, sales or sign-ups on a site, the ad needs a destination URL; with engagement, reach or views, it doesn't. A boosted carousel carries one button with a single link for all cards. A carousel with a different link on each card only exists as an ad created in Ads Manager, which is a dark post.",
+    "social": "No need to put a link in the caption (on Instagram it isn't even clickable). If the media team asks for clicks to the site, send them the right URL for the button.",
+    "midia": "Existing post + CTA button with the destination URL. One link for the whole carousel. Site objectives require a URL; engagement and reach don't.",
+    "srcLabel": "Meta: Use posts as ads",
+    "more": [
+      "Meta Business: About carousel ads"
+    ]
+  },
+  "google-link-final": {
+    "q": "Does the video need a link to be advertised on YouTube?",
+    "a": "In the video, no; in the ad, it depends on the objective. The link is an ad field in Google Ads (the final URL), filled in by the media team, not something that has to exist in the video description. In in-stream and Shorts formats the call-to-action button goes to the final URL; in in-feed, clicking the thumbnail opens the video page on YouTube. With a traffic, leads or sales objective the final URL is required; with reach and views, the ad runs without a site.",
+    "social": "Upload the video as usual. If the media team asks for clicks to the site, send the URL; it goes in the ad, not the description.",
+    "midia": "Final URL at the ad level. Required for traffic, leads and sales; optional for reach and views. In-feed: the click goes to the video.",
+    "srcLabel": "Google Ads: Skippable in-stream ads",
+    "more": [
+      "Google Ads: Video ads specs"
+    ]
+  },
+  "tiktok-link-destino": {
+    "q": "Which formats need a link on TikTok",
+    "a": "Spark Ads: the link goes in the ad, not the video. When creating the Spark Ad, the media team sets the destination (page, app or form) after picking the post; with a traffic, conversion, app or leads objective that destination is required, and the button shows over the video. With community interaction or views, the Spark Ad runs without a link, pointing to the profile or the video itself. An image carousel (Carousel Ad) is a different story: it only exists as a dark post, requires one destination link for all images and only takes click objectives.",
+    "social": "On TikTok, no link needed in the video or the caption. If the objective is clicks, send the URL for the media team to put in the ad.",
+    "midia": "Spark Ad: destination set in the Ad details step; required for Traffic, Conversions, App and Lead Gen. Carousel Ad: single link required.",
+    "srcLabel": "TikTok: Spark Ads creation guide",
+    "more": [
+      "TikTok: Carousel Ads specifications"
+    ]
+  }
+})
+EN["changelog"].append("New questions about links: which formats need a destination URL on Meta, Google/YouTube and TikTok (the link goes in the ad, not the post; required only with a click objective).")
+EN["cards"]["linkedin-link-site"]["q"] = "Which formats need a link on LinkedIn (post without a link and a traffic objective)"

@@ -1,7 +1,7 @@
 // Guide database. Every question has an official source, a verification date and a source type (doc = platform documentation; pratica = hands-on experience on the accounts we run).
 window.GUIA = {
   "META": {
-    "version": "1.4.0",
+    "version": "1.5.0",
     "updated": "2026-12-03",
     "site": "https://podeimpulsionar.pingadomidia.com.br/en",
     "formsKey": "9b616795-63bf-4e01-a66f-ca74bf3062c0",
@@ -72,6 +72,10 @@ window.GUIA = {
     {
       "date": "2026-12-03",
       "text": "Meta: Instagram Live changes to \"can be boosted\" (live video ads reached Instagram in 2026); rule to schedule the ad for the moment the live goes on screen, not the moment the content starts."
+    },
+    {
+      "date": "2026-12-03",
+      "text": "New questions about links: which formats need a destination URL on Meta, Google/YouTube and TikTok (the link goes in the ad, not the post; required only with a click objective)."
     }
   ],
   "DATA": [
@@ -530,6 +534,33 @@ window.GUIA = {
       "fonte": "pratica"
     },
     {
+      "id": "meta-link-cta",
+      "p": "Meta",
+      "v": "dep",
+      "tags": [
+        "Format",
+        "Content and claims"
+      ],
+      "aud": [
+        "social",
+        "midia"
+      ],
+      "q": "Which formats need a link on Meta (carousel, image, Reels)",
+      "a": "The organic post doesn't need a link; the link comes in through the ad. On Meta, when the media team uses an existing post, it adds the call-to-action button with the URL at the ad level, and the profile post stays as it was. Same for image, carousel, Reels and video. What changes is the objective: with traffic, sales or sign-ups on a site, the ad needs a destination URL; with engagement, reach or views, it doesn't. A boosted carousel carries one button with a single link for all cards. A carousel with a different link on each card only exists as an ad created in Ads Manager, which is a dark post.",
+      "social": "No need to put a link in the caption (on Instagram it isn't even clickable). If the media team asks for clicks to the site, send them the right URL for the button.",
+      "midia": "Existing post + CTA button with the destination URL. One link for the whole carousel. Site objectives require a URL; engagement and reach don't.",
+      "src": "https://developers.facebook.com/docs/instagram/ads-api/guides/use-posts-as-ads/",
+      "srcLabel": "Meta: Use posts as ads",
+      "more": [
+        {
+          "u": "https://www.facebook.com/business/help/1049406878442523?locale=en_US",
+          "l": "Meta Business: About carousel ads"
+        }
+      ],
+      "verified": "2026-12-03",
+      "fonte": "doc"
+    },
+    {
       "id": "google-proibido",
       "p": "Google",
       "v": "no",
@@ -797,6 +828,33 @@ window.GUIA = {
       "fonte": "doc"
     },
     {
+      "id": "google-link-final",
+      "p": "Google",
+      "v": "dep",
+      "tags": [
+        "Format",
+        "Content and claims"
+      ],
+      "aud": [
+        "social",
+        "midia"
+      ],
+      "q": "Does the video need a link to be advertised on YouTube?",
+      "a": "In the video, no; in the ad, it depends on the objective. The link is an ad field in Google Ads (the final URL), filled in by the media team, not something that has to exist in the video description. In in-stream and Shorts formats the call-to-action button goes to the final URL; in in-feed, clicking the thumbnail opens the video page on YouTube. With a traffic, leads or sales objective the final URL is required; with reach and views, the ad runs without a site.",
+      "social": "Upload the video as usual. If the media team asks for clicks to the site, send the URL; it goes in the ad, not the description.",
+      "midia": "Final URL at the ad level. Required for traffic, leads and sales; optional for reach and views. In-feed: the click goes to the video.",
+      "src": "https://support.google.com/google-ads/answer/6055025?hl=en",
+      "srcLabel": "Google Ads: Skippable in-stream ads",
+      "more": [
+        {
+          "u": "https://support.google.com/google-ads/answer/17091270?hl=en",
+          "l": "Google Ads: Video ads specs"
+        }
+      ],
+      "verified": "2026-12-03",
+      "fonte": "doc"
+    },
+    {
       "id": "linkedin-formatos",
       "p": "LinkedIn",
       "v": "dep",
@@ -905,7 +963,7 @@ window.GUIA = {
         "social",
         "midia"
       ],
-      "q": "Post without a link when the objective is website traffic",
+      "q": "Which formats need a link on LinkedIn (post without a link and a traffic objective)",
       "a": "Depends on the objective. For website visits, website conversions or job applicants, the sponsored post needs a destination link. A post without a link only gets boosted with awareness or engagement. A post with a YouTube link qualifies as a single image ad.",
       "social": "If the media team will ask for clicks to the site, the post is born with the link in the copy.",
       "midia": "Website visits, website conversions and job applicants require a destination URL in the post. No link, stay on awareness or engagement.",
@@ -1291,6 +1349,33 @@ window.GUIA = {
       "src": "https://ads.tiktok.com/help/article/tiktok-ads-policy-weight-management?lang=en",
       "srcLabel": "TikTok: Weight Management and Body Image",
       "more": [],
+      "verified": "2026-12-03",
+      "fonte": "doc"
+    },
+    {
+      "id": "tiktok-link-destino",
+      "p": "TikTok",
+      "v": "dep",
+      "tags": [
+        "Format",
+        "Content and claims"
+      ],
+      "aud": [
+        "social",
+        "midia"
+      ],
+      "q": "Which formats need a link on TikTok",
+      "a": "Spark Ads: the link goes in the ad, not the video. When creating the Spark Ad, the media team sets the destination (page, app or form) after picking the post; with a traffic, conversion, app or leads objective that destination is required, and the button shows over the video. With community interaction or views, the Spark Ad runs without a link, pointing to the profile or the video itself. An image carousel (Carousel Ad) is a different story: it only exists as a dark post, requires one destination link for all images and only takes click objectives.",
+      "social": "On TikTok, no link needed in the video or the caption. If the objective is clicks, send the URL for the media team to put in the ad.",
+      "midia": "Spark Ad: destination set in the Ad details step; required for Traffic, Conversions, App and Lead Gen. Carousel Ad: single link required.",
+      "src": "https://ads.tiktok.com/help/article/spark-ads-creation-guide?lang=en",
+      "srcLabel": "TikTok: Spark Ads creation guide",
+      "more": [
+        {
+          "u": "https://ads.tiktok.com/help/article/specifications-for-carousel-ads?lang=en",
+          "l": "TikTok: Carousel Ads specifications"
+        }
+      ],
       "verified": "2026-12-03",
       "fonte": "doc"
     },

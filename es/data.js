@@ -1,7 +1,7 @@
 // Base de datos de la guía. Cada pregunta tiene fuente oficial, fecha de verificación y tipo de fuente (doc = documentación de la plataforma; pratica = experiencia en las cuentas que operamos).
 window.GUIA = {
   "META": {
-    "version": "1.4.0",
+    "version": "1.5.0",
     "updated": "2026-12-03",
     "site": "https://podeimpulsionar.pingadomidia.com.br/es",
     "formsKey": "9b616795-63bf-4e01-a66f-ca74bf3062c0",
@@ -72,6 +72,10 @@ window.GUIA = {
     {
       "date": "2026-12-03",
       "text": "Meta: la live de Instagram pasa a \"se promociona\" (los anuncios de video en vivo llegaron a Instagram en 2026); regla de programar el anuncio para la hora en que la live sube a pantalla, no para la hora del contenido."
+    },
+    {
+      "date": "2026-12-03",
+      "text": "Nuevas preguntas sobre enlaces: qué formatos necesitan URL de destino en Meta, Google/YouTube y TikTok (el enlace va en el anuncio, no en el post; obligatorio solo con objetivo de clic)."
     }
   ],
   "DATA": [
@@ -530,6 +534,33 @@ window.GUIA = {
       "fonte": "pratica"
     },
     {
+      "id": "meta-link-cta",
+      "p": "Meta",
+      "v": "dep",
+      "tags": [
+        "Formato",
+        "Contenido y claims"
+      ],
+      "aud": [
+        "social",
+        "midia"
+      ],
+      "q": "Qué formatos necesitan enlace en Meta (carrusel, imagen, Reels)",
+      "a": "El post orgánico no necesita enlace; el enlace entra por el anuncio. En Meta, cuando medios usa una publicación existente, agrega el botón de llamada a la acción con la URL a nivel de anuncio, y el post del perfil sigue como estaba. Es así para imagen, carrusel, Reels y video. La diferencia es el objetivo: con tráfico, ventas o registro en el sitio, el anuncio necesita una URL de destino; con interacción, alcance o visualizaciones, no. Un carrusel promocionado lleva un botón con un solo enlace para todas las tarjetas. Un carrusel con enlace distinto en cada tarjeta solo existe como anuncio creado en el Administrador, que es dark post.",
+      "social": "No hace falta poner enlace en el texto (en Instagram ni siquiera es clicable). Si medios pide clics al sitio, mándale la URL correcta para el botón.",
+      "midia": "Publicación existente + botón de CTA con la URL de destino. Un enlace para todo el carrusel. Los objetivos de sitio exigen URL; interacción y alcance no.",
+      "src": "https://developers.facebook.com/docs/instagram/ads-api/guides/use-posts-as-ads/",
+      "srcLabel": "Meta: Usar publicaciones como anuncios",
+      "more": [
+        {
+          "u": "https://www.facebook.com/business/help/1049406878442523?locale=es_LA",
+          "l": "Meta Business: Sobre anuncios en carrusel"
+        }
+      ],
+      "verified": "2026-12-03",
+      "fonte": "doc"
+    },
+    {
       "id": "google-proibido",
       "p": "Google",
       "v": "no",
@@ -797,6 +828,33 @@ window.GUIA = {
       "fonte": "doc"
     },
     {
+      "id": "google-link-final",
+      "p": "Google",
+      "v": "dep",
+      "tags": [
+        "Formato",
+        "Contenido y claims"
+      ],
+      "aud": [
+        "social",
+        "midia"
+      ],
+      "q": "¿Hace falta enlace en el video para anunciar en YouTube?",
+      "a": "En el video, no; en el anuncio, depende del objetivo. El enlace es un campo del anuncio en Google Ads (la URL final), que completa medios, y no algo que tenga que existir en la descripción del video. En in-stream y Shorts el botón de llamada lleva a la URL final; en in-feed, el clic en la miniatura abre la página del video en YouTube. Con objetivo de tráfico, leads o ventas la URL final es obligatoria; con alcance y visualizaciones, el anuncio corre sin sitio.",
+      "social": "Sube el video normal. Si medios pide clics al sitio, manda la URL; va en el anuncio, no en la descripción.",
+      "midia": "URL final a nivel de anuncio. Obligatoria en tráfico, leads y ventas; opcional en alcance y views. In-feed: el clic lleva al video.",
+      "src": "https://support.google.com/google-ads/answer/6055025?hl=es",
+      "srcLabel": "Google Ads: Anuncios in-stream saltables",
+      "more": [
+        {
+          "u": "https://support.google.com/google-ads/answer/17091270?hl=es",
+          "l": "Google Ads: Especificaciones de anuncios de video"
+        }
+      ],
+      "verified": "2026-12-03",
+      "fonte": "doc"
+    },
+    {
       "id": "linkedin-formatos",
       "p": "LinkedIn",
       "v": "dep",
@@ -905,7 +963,7 @@ window.GUIA = {
         "social",
         "midia"
       ],
-      "q": "Post sin enlace cuando el objetivo es tráfico al sitio",
+      "q": "Qué formatos necesitan enlace en LinkedIn (post sin enlace y objetivo de tráfico)",
       "a": "Depende del objetivo. Para visitas al sitio web, conversiones en el sitio o candidaturas, el post patrocinado necesita un enlace de destino. Un post sin enlace solo se promociona con reconocimiento o interacción. Un post con enlace de YouTube entra como anuncio de imagen única.",
       "social": "Si medios va a pedir clics al sitio, el post nace con el enlace en el texto.",
       "midia": "Website visits, website conversions y job applicants exigen URL de destino en el post. Sin enlace, queda en reconocimiento o interacción.",
@@ -1291,6 +1349,33 @@ window.GUIA = {
       "src": "https://ads.tiktok.com/help/article/tiktok-ads-policy-weight-management?lang=es",
       "srcLabel": "TikTok: Control de peso e imagen corporal",
       "more": [],
+      "verified": "2026-12-03",
+      "fonte": "doc"
+    },
+    {
+      "id": "tiktok-link-destino",
+      "p": "TikTok",
+      "v": "dep",
+      "tags": [
+        "Formato",
+        "Contenido y claims"
+      ],
+      "aud": [
+        "social",
+        "midia"
+      ],
+      "q": "Qué formatos necesitan enlace en TikTok",
+      "a": "Spark Ads: el enlace va en el anuncio, no en el video. Al crear el Spark Ad, medios define el destino (página, app o formulario) después de elegir el post; con objetivo de tráfico, conversión, app o leads ese destino es obligatorio, y el botón aparece sobre el video. Con interacción con la comunidad o visualizaciones, el Spark Ad corre sin enlace, llevando al perfil o al propio video. El carrusel de imágenes (Carousel Ad) es otra historia: solo existe como dark post, exige un único enlace de destino para todas las imágenes y solo acepta objetivos de clic.",
+      "social": "En TikTok no hace falta enlace en el video ni en el texto. Si el objetivo es clic, manda la URL para que medios la ponga en el anuncio.",
+      "midia": "Spark Ad: destino definido en la etapa Ad details; obligatorio en Traffic, Conversions, App y Lead Gen. Carousel Ad: enlace único obligatorio.",
+      "src": "https://ads.tiktok.com/help/article/spark-ads-creation-guide?lang=es",
+      "srcLabel": "TikTok: Guía de creación de Spark Ads",
+      "more": [
+        {
+          "u": "https://ads.tiktok.com/help/article/specifications-for-carousel-ads?lang=es",
+          "l": "TikTok: Especificaciones de Carousel Ads"
+        }
+      ],
       "verified": "2026-12-03",
       "fonte": "doc"
     },
