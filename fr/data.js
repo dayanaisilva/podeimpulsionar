@@ -116,7 +116,7 @@ window.GUIA = {
       "a": "Ne se sponsorise pas. Instagram laisse publier jusqu'à 20 cartes en organique, mais la publicité carrousel de Meta va de 2 à 10 cartes. À partir de la 11e, le post dépasse la limite et n'entre pas comme publication existante. Pour sponsoriser, le carrousel s'arrête à 10.",
       "social": "Plus de 10 cartes ? Coupez en deux posts et sponsorisez le premier.",
       "midia": "Au-delà de 10 cartes, le post n'est pas éligible. Limite du format : 2 à 10.",
-      "src": "https://www.facebook.com/business/help/1114358518575630",
+      "src": "https://www.facebook.com/business/help/1114358518575630?locale=fr_FR",
       "srcLabel": "Meta Business : Spécifications du carrousel",
       "more": [
         {
@@ -146,7 +146,7 @@ window.GUIA = {
       "srcLabel": "Meta : Utiliser des posts comme publicités",
       "more": [
         {
-          "u": "https://transparency.meta.com/policies/ad-standards",
+          "u": "https://transparency.meta.com/fr-fr/policies/ad-standards",
           "l": "Meta : Standards publicitaires"
         }
       ],
@@ -172,7 +172,7 @@ window.GUIA = {
       "srcLabel": "Meta : Utiliser des posts comme publicités",
       "more": [
         {
-          "u": "https://transparency.meta.com/policies/ad-standards",
+          "u": "https://transparency.meta.com/fr-fr/policies/ad-standards",
           "l": "Meta : Standards publicitaires"
         }
       ],
@@ -198,7 +198,7 @@ window.GUIA = {
       "srcLabel": "Meta : Utiliser des posts comme publicités",
       "more": [
         {
-          "u": "https://www.facebook.com/business/help/240208966080581",
+          "u": "https://www.facebook.com/business/help/240208966080581?locale=fr_FR",
           "l": "Meta Business : À propos des posts boostés"
         }
       ],
@@ -220,7 +220,7 @@ window.GUIA = {
       "a": "Se sponsorise tant qu'elle est en ligne, et seulement si elle tient en une carte. Les Stories à plusieurs cartes n'entrent pas. Les effets et stickers d'Instagram passent ; un filtre tiers retire l'éligibilité. Expirée, c'est fini.",
       "social": "Story à sponsoriser : une carte, effets natifs, et prévenez l'équipe média avant qu'elle expire.",
       "midia": "Dans « utiliser une publication existante » n'apparaissent que les Stories actives à une carte.",
-      "src": "https://help.instagram.com/2281642782069520/",
+      "src": "https://help.instagram.com/2281642782069520?locale=fr_FR",
       "srcLabel": "Instagram : Booster une story",
       "more": [
         {
@@ -250,7 +250,7 @@ window.GUIA = {
       "srcLabel": "Meta : Utiliser des posts comme publicités",
       "more": [
         {
-          "u": "https://www.facebook.com/business/help/1049406878442523",
+          "u": "https://www.facebook.com/business/help/1049406878442523?locale=fr_FR",
           "l": "Meta Business : Problèmes de boost"
         }
       ],
@@ -276,7 +276,7 @@ window.GUIA = {
       "srcLabel": "Meta : Utiliser des posts comme publicités",
       "more": [
         {
-          "u": "https://help.instagram.com/2281642782069520/",
+          "u": "https://help.instagram.com/2281642782069520?locale=fr_FR",
           "l": "Instagram : Booster une story"
         }
       ],
@@ -302,7 +302,7 @@ window.GUIA = {
       "srcLabel": "Meta : Catégories publicitaires spéciales",
       "more": [
         {
-          "u": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/financial-services/",
+          "u": "https://transparency.meta.com/fr-fr/policies/ad-standards/restricted-goods-services/financial-services/",
           "l": "Meta : Services financiers"
         }
       ],
@@ -324,7 +324,7 @@ window.GUIA = {
       "a": "Interdit, dans tous les cas. Une publicité pour un produit financier ne peut pas demander de données personnelles ou financières : compte, carte, numéro de routage. Meta traite ça comme une violation de la vie privée. Comme la légende du post devient le texte de l'annonce, la règle vaut aussi pour la légende.",
       "social": "Pas de « envoyez votre numéro/compte » dans le visuel ni la légende. Renvoyez vers le canal officiel.",
       "midia": "Refusé pour violation de la vie privée. Revoyez légende et destination.",
-      "src": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/financial-services/",
+      "src": "https://transparency.meta.com/fr-fr/policies/ad-standards/restricted-goods-services/financial-services/",
       "srcLabel": "Meta : Services financiers",
       "more": [
         {
@@ -350,11 +350,11 @@ window.GUIA = {
       "a": "Se sponsorise après des formalités. Meta exige une autorisation préalable et la mention « payé par ». Au Brésil, la procédure passe par un identifiant fiscal, un justificatif de domicile et une vérification en deux étapes. Tant que ce n'est pas terminé, l'annonce ne tourne pas.",
       "social": "Autorisation d'abord. Ne promettez pas de date de diffusion sans vérifier avec l'équipe média.",
       "midia": "Terminez l'autorisation pour les publicités sur les enjeux sociaux, les élections ou la politique sur le compte et utilisez la mention « payé par ».",
-      "src": "https://transparency.meta.com/policies/ad-standards/SIEP-advertising/SIEP/",
+      "src": "https://transparency.meta.com/fr-fr/policies/ad-standards/SIEP-advertising/SIEP/",
       "srcLabel": "Meta : Enjeux sociaux, élections ou politique",
       "more": [
         {
-          "u": "https://transparency.meta.com/policies/ad-standards",
+          "u": "https://transparency.meta.com/fr-fr/policies/ad-standards",
           "l": "Meta : Standards publicitaires"
         }
       ],
@@ -376,7 +376,7 @@ window.GUIA = {
       "a": "Terminée en 2020. Le texte sur le visuel n'est plus refusé ni bridé par règle. Ce qui reste, c'est le bon sens : un visuel saturé de texte disparaît sur téléphone et performe souvent moins.",
       "social": "Du texte sur le visuel, c'est possible. Gardez-le lisible sur téléphone et mettez l'essentiel dans la légende.",
       "midia": "Pas de blocage pour le texte. Un visuel chargé tend à moins bien diffuser, mais ce n'est pas une règle.",
-      "src": "https://transparency.meta.com/policies/ad-standards",
+      "src": "https://transparency.meta.com/fr-fr/policies/ad-standards",
       "srcLabel": "Meta : Standards publicitaires",
       "more": [],
       "verified": "2026-12-02",
@@ -397,7 +397,7 @@ window.GUIA = {
       "a": "Interdit. Meta proscrit les publicités qui affirment ou laissent entendre une caractéristique de la personne qui regarde : âge, santé, religion, argent, orientation. Une phrase avec « vous » qui pointe un attribut tombe (« plus de 50 ans ? », « fatiguée de ne pas maigrir ? »). La légende est le texte de l'annonce, donc la règle s'applique à la légende. La solution : parler du produit, pas de la personne : « réduit les ridules » plutôt que « finissez-en avec vos rides ».",
       "social": "Évitez le « vous » qui pointe une caractéristique de la personne, dans le visuel et la légende. Parlez du produit.",
       "midia": "Refus classique pour attributs personnels. La légende doit changer avant de sponsoriser.",
-      "src": "https://transparency.meta.com/policies/ad-standards/objectionable-content/privacy-violations-personal-attributes/",
+      "src": "https://transparency.meta.com/fr-fr/policies/ad-standards/objectionable-content/privacy-violations-personal-attributes/",
       "srcLabel": "Meta : Attributs personnels",
       "more": [],
       "verified": "2026-12-02",
@@ -419,11 +419,11 @@ window.GUIA = {
       "a": "Interdit. Meta bloque l'avant/après et toute image qui crée une perception négative de soi (corps sur la balance, doigt qui pince la graisse) pour vendre un régime, une perte de poids ou de l'esthétique. La transformation après une intervention esthétique est sur la même liste. Ce qui passe : le service en train d'être rendu et le résultat sans comparaison.",
       "social": "Pas d'avant/après, pas de balance, pas de graisse pincée.",
       "midia": "Politiques Santé et bien-être et Santé et apparence personnelle. Audience 18+ pour la perte de poids et l'esthétique.",
-      "src": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/health-wellness",
+      "src": "https://transparency.meta.com/fr-fr/policies/ad-standards/restricted-goods-services/health-wellness",
       "srcLabel": "Meta : Santé et bien-être",
       "more": [
         {
-          "u": "https://transparency.meta.com/policies/ad-standards/objectionable-content/personal-health-and-appearance",
+          "u": "https://transparency.meta.com/fr-fr/policies/ad-standards/objectionable-content/personal-health-and-appearance",
           "l": "Meta : Santé et apparence personnelle"
         }
       ],
@@ -445,7 +445,7 @@ window.GUIA = {
       "a": "Interdit. Promettre un résultat en santé, en perte de poids ou en gain d'argent (« perdez 5 % de votre poids en un mois », « gagnez 1 000 par mois ») est proscrit, et le clickbait avec. Ça vaut pour le visuel et la légende. Un avertissement ne sauve pas une promesse impossible.",
       "social": "Pas de chiffre ni de délai. « Un accompagnement pour maigrir sainement » plutôt que « 5 kg en 30 jours ».",
       "midia": "Politique des Résultats irréalistes. Une promesse dans la légende fait refuser le sponsoring.",
-      "src": "https://transparency.meta.com/policies/ad-standards/deceptive-content/unrealistic-outcomes",
+      "src": "https://transparency.meta.com/fr-fr/policies/ad-standards/deceptive-content/unrealistic-outcomes",
       "srcLabel": "Meta : Résultats irréalistes",
       "more": [],
       "verified": "2026-12-02",
@@ -487,7 +487,7 @@ window.GUIA = {
       "a": "Se sponsorise, et le live est aujourd'hui le format qui monte. Meta a annoncé en 2026 l'arrivée des publicités vidéo en direct sur Instagram et leur extension sur Facebook, et le Centre d'aide documente le sponsoring d'un live pendant ou après la diffusion, depuis le Gestionnaire de publicités, Live Producer ou la Page. Dans le Gestionnaire, l'équipe média choisit entre live en cours et live à venir, et fixe le début et la fin de l'annonce. Le détail qui décide du résultat, appris sur les comptes : l'annonce doit être programmée pour démarrer au moment où le live apparaît à l'écran, pas au moment où le contenu commence. S'il y a un compte à rebours, un écran d'attente ou un programme qui tourne avant, c'est déjà le live, et l'annonce tourne à partir de là. En direct, elle ne diffuse que tant que la transmission est à l'antenne ; un live programmé ne se sponsorise pas avant de commencer ; sur Facebook, sponsoriser des vidéos en direct et programmées exige une Page vérifiée. Terminé, c'est une vidéo normale et elle se sponsorise comme telle.",
       "social": "Un live qui recevra du média payant : donnez à l'équipe média l'heure à laquelle la diffusion apparaît (écran d'attente ou compte à rebours compris), pas l'heure du contenu. Si ça change, prévenez avant.",
       "midia": "Gestionnaire › live en cours ou live à venir ; début de l'annonce = heure à laquelle le live passe à l'antenne, même avec un compte à rebours. Facebook : Page vérifiée. Programmez à l'avance pour ne pas retarder la diffusion.",
-      "src": "https://www.facebook.com/business/help/326071075057677",
+      "src": "https://www.facebook.com/business/help/326071075057677?locale=fr_FR",
       "srcLabel": "Meta Business : À propos des publicités vidéo en direct",
       "more": [
         {
@@ -495,7 +495,7 @@ window.GUIA = {
           "l": "Meta : Live Video Ads sur Instagram (Cannes 2026)"
         },
         {
-          "u": "https://www.facebook.com/business/help/1575107409431290",
+          "u": "https://www.facebook.com/business/help/1575107409431290?locale=fr_FR",
           "l": "Meta Business : Pourquoi le boost est indisponible"
         }
       ],
@@ -518,7 +518,7 @@ window.GUIA = {
       "a": "Modifier, non. Une fois le sponsoring examiné et publié, texte, image et vidéo sont verrouillés ; ce que l'équipe média peut encore changer, c'est l'audience, le budget et la durée. Une erreur dans la légende, c'est un nouveau post et un nouveau sponsoring. Supprimer le post met fin à l'annonce avec lui, commentaires et portée accumulés compris. C'est ainsi sur les comptes que nous gérons et c'est l'avertissement que le Centre d'aide de Meta affiche au moment de sponsoriser.",
       "social": "Relisez légende et visuel avant de demander du média payant. Une fois en ligne, ne modifiez ni ne supprimez sans parler à l'équipe média.",
       "midia": "Un post sponsorisé n'accepte pas de modification de création. La correction, c'est un nouveau post. Convenez avec le social que personne ne supprime un post avec du budget en cours.",
-      "src": "https://www.facebook.com/business/help/240208966080581",
+      "src": "https://www.facebook.com/business/help/240208966080581?locale=fr_FR",
       "srcLabel": "Meta Business : À propos des posts boostés",
       "more": [
         {
@@ -811,11 +811,11 @@ window.GUIA = {
       "a": "Image unique, vidéo, document (PDF), événement, article et newsletter. La doc LinkedIn dit que la plupart des posts de Page peuvent être sponsorisés en annonce image unique ou vidéo, et que le format de l'annonce doit correspondre au média du post. Ce qui n'entre pas : post à plusieurs images et repost. Le carrousel d'images n'existe que comme annonce créée directement dans Campaign Manager, c'est-à-dire un dark post. En pratique, le « carrousel » sponsorisable sur LinkedIn, c'est le document.",
       "social": "Pour sponsoriser sur LinkedIn : image unique, vidéo, document (PDF), événement ou article/newsletter. Plusieurs images dans un même post et repost, non.",
       "midia": "Sponsored Content avec « parcourir le contenu existant », dans le même format que le post. Le carrousel d'images n'est que du Direct Sponsored Content.",
-      "src": "https://www.linkedin.com/help/lms/answer/a420316",
+      "src": "https://www.linkedin.com/help/lms/answer/a420316?lang=fr",
       "srcLabel": "LinkedIn : Posts disponibles au sponsoring",
       "more": [
         {
-          "u": "https://www.linkedin.com/help/lms/answer/39575",
+          "u": "https://www.linkedin.com/help/lms/answer/39575?lang=fr",
           "l": "LinkedIn : Sponsored Content"
         }
       ],
@@ -836,7 +836,7 @@ window.GUIA = {
       "a": "Pour sponsoriser un post de la Page via Campaign Manager, votre utilisateur doit être super admin, content admin ou Sponsored Content poster sur la Page, et avoir accès au compte publicitaire.",
       "social": "",
       "midia": "Super admin, content admin ou Sponsored Content poster sur la Page, plus l'accès au compte publicitaire.",
-      "src": "https://www.linkedin.com/help/linkedin/answer/39575",
+      "src": "https://www.linkedin.com/help/linkedin/answer/39575?lang=fr",
       "srcLabel": "LinkedIn : Sponsored Content",
       "more": [
         {
@@ -862,11 +862,11 @@ window.GUIA = {
       "a": "Se sponsorise, avec une règle d'objectif. Un post document de la Page entre comme Document ad via « parcourir le contenu existant », mais la doc exige l'objectif notoriété de la marque ou engagement. Avec la génération de leads, impossible d'utiliser un post organique ; le document ne tourne alors que comme annonce créée dans Campaign Manager, avec formulaire, donc un dark post. Pour sponsoriser le PDF du profil, demandez engagement ou notoriété.",
       "social": "Un PDF qui recevra du média payant se publie comme document dans le post de la Page. C'est la seule façon de sponsoriser un carrousel sur LinkedIn.",
       "midia": "Document ad avec « parcourir le contenu existant », objectif notoriété ou engagement. La lead gen n'accepte pas de post organique.",
-      "src": "https://www.linkedin.com/help/lms/answer/a420316",
+      "src": "https://www.linkedin.com/help/lms/answer/a420316?lang=fr",
       "srcLabel": "LinkedIn : Posts disponibles au sponsoring",
       "more": [
         {
-          "u": "https://www.linkedin.com/help/lms/answer/a733950",
+          "u": "https://www.linkedin.com/help/lms/answer/a733950?lang=fr",
           "l": "LinkedIn : Créer des Document ads"
         }
       ],
@@ -888,7 +888,7 @@ window.GUIA = {
       "a": "Ne se sponsorise pas. La doc LinkedIn est directe : impossible de sponsoriser un post qui est un repost ou qui contient plusieurs images. Si l'idée a besoin de plus d'une image, la voie sponsorisable est le document (PDF) ou une vidéo. Et image plus vidéo dans un même post n'existe pas en organique sur LinkedIn.",
       "social": "Plus d'une image dans un post LinkedIn, seulement s'il reste en organique. Pour sponsoriser : une image, une vidéo ou un PDF.",
       "midia": "Multi-images et reposts n'apparaissent pas dans « parcourir le contenu existant ». Retour au social avec le motif.",
-      "src": "https://www.linkedin.com/help/lms/answer/a420316",
+      "src": "https://www.linkedin.com/help/lms/answer/a420316?lang=fr",
       "srcLabel": "LinkedIn : Posts disponibles au sponsoring",
       "more": [],
       "verified": "2026-12-02",
@@ -909,7 +909,7 @@ window.GUIA = {
       "a": "Ça dépend de l'objectif. Pour les visites du site web, les conversions sur le site ou les candidatures, le post sponsorisé doit contenir un lien de destination. Un post sans lien ne se sponsorise qu'en notoriété ou en engagement. Un post avec un lien YouTube entre comme annonce image unique.",
       "social": "Si l'équipe média demandera des clics vers le site, le post naît avec le lien dans le texte.",
       "midia": "Website visits, website conversions et job applicants exigent une URL de destination dans le post. Sans lien, restez en notoriété ou engagement.",
-      "src": "https://www.linkedin.com/help/lms/answer/a420316",
+      "src": "https://www.linkedin.com/help/lms/answer/a420316?lang=fr",
       "srcLabel": "LinkedIn : Posts disponibles au sponsoring",
       "more": [],
       "verified": "2026-12-02",
@@ -931,7 +931,7 @@ window.GUIA = {
       "a": "Se sponsorise en Thought Leader Ad, avec autorisation. L'équipe média demande la permission via Campaign Manager, la personne approuve, et le post tourne avec l'objectif notoriété ou engagement. L'annonce, c'est le post tel quel : pas de titre, pas de texte en plus, pas de bouton CTA ; un lien dans le texte reste cliquable. Seul l'auteur peut le modifier. Un post de personne avec article, newsletter, plusieurs images, sondage ou document n'entre pas.",
       "social": "Vous allez demander du média payant sur un post de votre profil ? Finalisez le texte avant d'approuver ; ensuite, vous seul pourrez le modifier.",
       "midia": "Thought Leader Ads : demande d'approbation dans Campaign Manager, objectif notoriété ou engagement, format image ou vidéo. Sans CTA ni texte supplémentaire.",
-      "src": "https://www.linkedin.com/help/lms/answer/a420316",
+      "src": "https://www.linkedin.com/help/lms/answer/a420316?lang=fr",
       "srcLabel": "LinkedIn : Posts disponibles au sponsoring",
       "more": [
         {
@@ -957,11 +957,11 @@ window.GUIA = {
       "a": "Se sponsorise, avant, pendant et après. La doc LinkedIn dit que l'événement peut être sponsorisé aux trois moments, depuis la page de l'événement ou Live Studio, et Campaign Manager utilise l'annonce événement avec « parcourir le contenu existant ». La création change toute seule : image avant, direct pendant, replay après. Condition : la personne qui a publié le post de l'événement doit en être organisatrice.",
       "social": "Un événement ou un live qui recevra du média payant : créez-le comme Événement LinkedIn (format LinkedIn Live) et publiez-le depuis le profil d'un organisateur.",
       "midia": "Event ad via « parcourir le contenu existant », auteur du post = organisateur. Diffusez avant pour les inscriptions et après pour le replay.",
-      "src": "https://www.linkedin.com/help/linkedin/answer/a8338312",
+      "src": "https://www.linkedin.com/help/linkedin/answer/a8338312?lang=fr",
       "srcLabel": "LinkedIn : Sponsoriser un événement LinkedIn Live",
       "more": [
         {
-          "u": "https://www.linkedin.com/help/lms/answer/a420316",
+          "u": "https://www.linkedin.com/help/lms/answer/a420316?lang=fr",
           "l": "LinkedIn : Posts disponibles au sponsoring"
         }
       ],
@@ -1047,11 +1047,11 @@ window.GUIA = {
       "a": "Se sponsorise via Spark Ads : l'équipe média utilise le post du profil comme annonce dans Ads Manager, avec le compte lié ou un code d'autorisation. Ce qui bloque le plus, c'est le son : il doit être original ou venir de la Commercial Music Library. La musique générale ou tendance ne passe pas en publicité.",
       "social": "Vidéo qui recevra du média payant : son original ou Commercial Music Library.",
       "midia": "Spark Ads via compte lié (sans code) ou post autorisé (code). Vérifiez le son avant.",
-      "src": "https://ads.tiktok.com/help/article/commercial-music-library",
+      "src": "https://ads.tiktok.com/help/article/commercial-music-library?lang=fr",
       "srcLabel": "TikTok : Commercial Music Library",
       "more": [
         {
-          "u": "https://ads.tiktok.com/help/article/spark-ads-creation-guide",
+          "u": "https://ads.tiktok.com/help/article/spark-ads-creation-guide?lang=fr",
           "l": "TikTok : Guide de création des Spark Ads"
         }
       ],
@@ -1073,15 +1073,15 @@ window.GUIA = {
       "a": "Ne se sponsorise pas. La doc TikTok dit que Spark Ads ne promeut que la vidéo ; le carrousel d'images ne tourne qu'avec une identité personnalisée, c'est-à-dire comme annonce créée dans la campagne. Et même en dark post, il ne sert pas à l'engagement : les objectifs acceptés sont Trafic, Conversions web, Promotion d'application et Génération de leads. Si le client veut de l'engagement ou des vues, la photo est exclue de toute façon. Pour recevoir du média payant sur TikTok, de la vidéo.",
       "social": "Sur TikTok, un post qui recevra du média payant est une vidéo. La photo reste en organique.",
       "midia": "Spark Ads ne prend pas la photo. Carrousel d'images seulement en dark post et seulement en Trafic, Conversion, App ou Leads.",
-      "src": "https://ads.tiktok.com/help/article/specifications-for-carousel-ads",
+      "src": "https://ads.tiktok.com/help/article/specifications-for-carousel-ads?lang=fr",
       "srcLabel": "TikTok : Spécifications des Carousel Ads",
       "more": [
         {
-          "u": "https://ads.tiktok.com/help/article/how-to-create-a-carousel-ad-in-tiktok-ads-manager?lang=en",
+          "u": "https://ads.tiktok.com/help/article/how-to-create-a-carousel-ad-in-tiktok-ads-manager?lang=fr",
           "l": "TikTok : Créer un Carousel Ad"
         },
         {
-          "u": "https://ads.tiktok.com/resources/help/article/how-to-set-up-an-automotive-ads-campaign",
+          "u": "https://ads.tiktok.com/resources/help/article/how-to-set-up-an-automotive-ads-campaign?lang=fr",
           "l": "TikTok : « Spark Ads ne promeut que la vidéo » (doc)"
         }
       ],
@@ -1114,11 +1114,11 @@ window.GUIA = {
       "a": "Deux chemins. Compte TikTok lié à Ads Manager (le vôtre ou celui du client) : les posts apparaissent déjà comme Spark Ads, sans code. Post d'un créateur ou d'un compte non lié : le propriétaire ouvre la vidéo dans l'appli, touche les trois points, va dans Paramètres de publicité, active l'autorisation et génère le code. Dans Ads Manager, le chemin est Outils, Bibliothèque de créations, Spark Ads, Autoriser un post TikTok, coller le code. L'autorisation a une échéance (jusqu'à 365 jours) et on peut valider jusqu'à 20 codes à la fois.",
       "social": "Si l'équipe média demande le code : vidéo, trois points, Paramètres de publicité, activer l'autorisation, générer le code.",
       "midia": "Outils › Bibliothèque de créations › Spark Ads › Autoriser un post. Jusqu'à 365 jours, jusqu'à 20 codes par lot.",
-      "src": "https://ads.tiktok.com/help/article/spark-ads-creation-guide",
+      "src": "https://ads.tiktok.com/help/article/spark-ads-creation-guide?lang=fr",
       "srcLabel": "TikTok : Guide de création des Spark Ads",
       "more": [
         {
-          "u": "https://ads.tiktok.com/help/article/spark-ads-faq",
+          "u": "https://ads.tiktok.com/help/article/spark-ads-faq?lang=fr",
           "l": "TikTok : FAQ Spark Ads"
         }
       ],
@@ -1140,7 +1140,7 @@ window.GUIA = {
       "a": "Non. Les comptes Business et les publicités ne peuvent utiliser que la Commercial Music Library. Les titres tendance de la bibliothèque générale sont à usage personnel, et TikTok analyse l'audio à l'import : sur du contenu commercial, le titre peut être coupé ou la vidéo retirée.",
       "social": "Compte Business et post qui recevra du média payant : Commercial Music Library.",
       "midia": "Un son hors CML est refusé ou coupé. Vérifiez avant d'autoriser.",
-      "src": "https://ads.tiktok.com/help/article/commercial-music-library",
+      "src": "https://ads.tiktok.com/help/article/commercial-music-library?lang=fr",
       "srcLabel": "TikTok : Commercial Music Library",
       "more": [
         {
@@ -1166,11 +1166,11 @@ window.GUIA = {
       "a": "Impossible. La doc TikTok prévient : une fois le post autorisé comme annonce, la légende ne peut plus être modifiée, et Ads Manager affiche le nom et le texte du post tels quels. La légende doit être en version finale avant de générer le code ou de sélectionner le post.",
       "social": "Relisez la légende avant d'autoriser. Ensuite, on n'y touche plus.",
       "midia": "Le texte du Spark Ad, c'est la légende du post. S'il faut la changer : nouveau post et nouvelle autorisation.",
-      "src": "https://ads.tiktok.com/help/article/spark-ads-creation-guide",
+      "src": "https://ads.tiktok.com/help/article/spark-ads-creation-guide?lang=fr",
       "srcLabel": "TikTok : Guide de création des Spark Ads",
       "more": [
         {
-          "u": "https://ads.tiktok.com/help/article/spark-ads",
+          "u": "https://ads.tiktok.com/help/article/spark-ads?lang=fr",
           "l": "TikTok : À propos des Spark Ads"
         }
       ],
@@ -1193,11 +1193,11 @@ window.GUIA = {
       "a": "Trois règles de la doc. Une vidéo privée devient publique quand elle entre dans une campagne, et la confidentialité ne peut pas changer pendant la diffusion. Une vidéo pour un Spark Ad fait 10 minutes au plus ; à part ça, aucune restriction de ratio, de résolution, de durée minimale ou de poids. Et pour supprimer la vidéo du compte, il faut d'abord retirer l'autorisation Spark Ad. Un post banni par TikTok est aussi refusé dans Ads Manager.",
       "social": "Ne supprimez pas et ne passez pas en privé une vidéo qui tourne en annonce. Prévenez l'équipe média d'abord.",
       "midia": "La vidéo devient publique en entrant dans la campagne. 10 minutes max. Pour que le social la supprime, désautorisez avant.",
-      "src": "https://ads.tiktok.com/help/article/spark-ads",
+      "src": "https://ads.tiktok.com/help/article/spark-ads?lang=fr",
       "srcLabel": "TikTok : À propos des Spark Ads",
       "more": [
         {
-          "u": "https://ads.tiktok.com/help/article/spark-ads-creation-guide",
+          "u": "https://ads.tiktok.com/help/article/spark-ads-creation-guide?lang=fr",
           "l": "TikTok : Guide de création des Spark Ads"
         }
       ],
@@ -1220,11 +1220,11 @@ window.GUIA = {
       "a": "Oui, par deux chemins dans Ads Manager. Sans boutique : l'objectif Interaction avec la communauté inclut « promouvoir votre diffusion en direct », avec le compte lié. Avec TikTok Shop : LIVE Shopping Ads, qui depuis juillet 2025 ne tournent qu'en campagne GMV Max ; elles exigent la boutique connectée au compte publicitaire, l'identité du compte qui diffusera, une audience 18+ et un live démarrant dans les 48 heures de l'horaire prévu. Pas besoin de vidéo publiée au préalable : l'option « Real-time LIVE » utilise la diffusion elle-même. Le bouton Promouvoir dans l'appli, on l'ignore.",
       "social": "Un live qui recevra du média payant : prévenez l'équipe média à l'avance, compte lié et horaire fixé (fenêtre de 48 h pour la boutique).",
       "midia": "Sans Shop : Community interaction › promouvoir le live. Avec Shop : LIVE GMV Max, identité du compte, 18+, démarrage sous 48 h.",
-      "src": "https://ads.tiktok.com/help/article/live-shopping-ads?lang=en",
+      "src": "https://ads.tiktok.com/help/article/live-shopping-ads?lang=fr",
       "srcLabel": "TikTok : LIVE Shopping Ads",
       "more": [
         {
-          "u": "https://ads.tiktok.com/help/article/choose-right-objective",
+          "u": "https://ads.tiktok.com/help/article/choose-right-objective?lang=fr",
           "l": "TikTok : Choisir le bon objectif"
         }
       ],
@@ -1267,7 +1267,7 @@ window.GUIA = {
       "a": "Se sponsorise, sous conditions. La politique de TikTok sur les services financiers, section Brésil, accepte l'annonce si l'annonceur est agréé par les autorités locales, respecte les obligations d'information (mentions) et limite l'audience aux 18 ans et plus. Promesses d'enrichissement rapide, pyramides et offres trop belles pour être vraies sont exclues.",
       "social": "Un post sur le crédit peut recevoir du média payant ; texte sans « gagnez facilement », avec les informations obligatoires.",
       "midia": "Financial Services, Brésil : agrément, mentions, 18+. Gardez le justificatif d'agrément pour l'examen.",
-      "src": "https://ads.tiktok.com/help/article/tiktok-ads-policy-financial-services?lang=en",
+      "src": "https://ads.tiktok.com/help/article/tiktok-ads-policy-financial-services?lang=fr",
       "srcLabel": "TikTok : Politique sur les services financiers",
       "more": [],
       "verified": "2026-12-03",
@@ -1288,7 +1288,7 @@ window.GUIA = {
       "a": "Ne passe pas. La politique de TikTok sur la gestion du poids et l'image corporelle interdit les annonces et pages de destination qui font honte au corps, suggèrent un type de corps idéal ou promettent une vie meilleure grâce à un changement de poids ou d'apparence. Les produits amaigrissants, là où ils sont autorisés, tournent avec restriction d'âge et agrément ; la chirurgie de l'obésité seulement avec l'accord du représentant commercial. Une vidéo avant/après est refusée.",
       "social": "Sur TikTok, pas d'avant/après, de balance ni de « corps idéal ». Produit amaigrissant : ne le publiez même pas en pensant au média payant.",
       "midia": "Weight Management and Body Image : refus pour image corporelle ; produits restreints, 18+, agrément.",
-      "src": "https://ads.tiktok.com/help/article/tiktok-ads-policy-weight-management?lang=en",
+      "src": "https://ads.tiktok.com/help/article/tiktok-ads-policy-weight-management?lang=fr",
       "srcLabel": "TikTok : Gestion du poids et image corporelle",
       "more": [],
       "verified": "2026-12-03",

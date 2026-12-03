@@ -11,9 +11,19 @@ def load_pt():
     return json.loads(j)
 
 def fix_url(u, lang):
+    """Aponta a fonte pra versão no idioma quando a plataforma tem; senão, inglês (universal); senão, a original."""
     if lang == "pt": return u
-    u = u.replace("transparency.meta.com/pt-br/", "transparency.meta.com/")
-    u = u.replace("hl=pt-BR", "hl=" + {"en": "en", "es": "es", "fr": "fr"}[lang])
+    meta_loc = {"en": "", "es": "es-la/", "fr": "fr-fr/"}[lang]
+    fb_loc = {"en": "en_US", "es": "es_LA", "fr": "fr_FR"}[lang]
+    u = u.replace("transparency.meta.com/pt-br/", "transparency.meta.com/" + meta_loc)
+    u = u.replace("hl=pt-BR", "hl=" + lang)
+    if "facebook.com/business/help/" in u or "help.instagram.com/" in u:
+        u = u.split("?")[0].rstrip("/") + "?locale=" + fb_loc
+    if "linkedin.com/help/" in u:
+        u = u.split("?")[0] + "?lang=" + lang
+    if "ads.tiktok.com/help/" in u or "ads.tiktok.com/resources/help/" in u:
+        u = u.split("?")[0] + "?lang=" + lang
+    # kwai.com/pt-BR, developers.facebook.com, business.linkedin.com, business.meta.com, tiktok.com/legal: sem versão no idioma; fica como está (ou inglês)
     return u
 
 def build_data(pt, lang, T):

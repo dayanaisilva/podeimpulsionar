@@ -116,7 +116,7 @@ window.GUIA = {
       "a": "Can't be boosted. Instagram lets you publish up to 20 cards organically, but Meta's carousel ad runs from 2 to 10 cards. From card 11 on, the post is over the limit and doesn't qualify as an existing post. To boost, the carousel stops at 10.",
       "social": "More than 10 cards? Split into two posts and boost the first.",
       "midia": "Above 10 cards the post isn't eligible. Format limit: 2 to 10.",
-      "src": "https://www.facebook.com/business/help/1114358518575630",
+      "src": "https://www.facebook.com/business/help/1114358518575630?locale=en_US",
       "srcLabel": "Meta Business: Carousel specs",
       "more": [
         {
@@ -198,7 +198,7 @@ window.GUIA = {
       "srcLabel": "Meta: Use posts as ads",
       "more": [
         {
-          "u": "https://www.facebook.com/business/help/240208966080581",
+          "u": "https://www.facebook.com/business/help/240208966080581?locale=en_US",
           "l": "Meta Business: About boosted posts"
         }
       ],
@@ -220,7 +220,7 @@ window.GUIA = {
       "a": "Can be boosted while it's live, and only if it's a single card. Multi-card Stories don't qualify. Instagram's own effects and stickers are fine; a third-party filter removes eligibility. Once it expires, it's over.",
       "social": "Story to boost: one card, native effects, and tell the media team before it expires.",
       "midia": "Under “use existing post” only active, single-card Stories appear.",
-      "src": "https://help.instagram.com/2281642782069520/",
+      "src": "https://help.instagram.com/2281642782069520?locale=en_US",
       "srcLabel": "Instagram: Boost a story",
       "more": [
         {
@@ -250,7 +250,7 @@ window.GUIA = {
       "srcLabel": "Meta: Use posts as ads",
       "more": [
         {
-          "u": "https://www.facebook.com/business/help/1049406878442523",
+          "u": "https://www.facebook.com/business/help/1049406878442523?locale=en_US",
           "l": "Meta Business: Troubleshooting boosting"
         }
       ],
@@ -276,7 +276,7 @@ window.GUIA = {
       "srcLabel": "Meta: Use posts as ads",
       "more": [
         {
-          "u": "https://help.instagram.com/2281642782069520/",
+          "u": "https://help.instagram.com/2281642782069520?locale=en_US",
           "l": "Instagram: Boost a story"
         }
       ],
@@ -487,7 +487,7 @@ window.GUIA = {
       "a": "Can be boosted, and right now live is the format on the rise. Meta announced in 2026 that live video ads reached Instagram and expanded on Facebook, and the Help Center documents boosting a live during or after the broadcast, from Ads Manager, Live Producer or the Page. In Ads Manager the media team chooses between a current live and an upcoming live, and sets the ad's start and end. The detail that decides the outcome, learned on the accounts: the ad has to be scheduled to start at the moment the live goes on screen, not when the content starts. If there's a countdown, a waiting screen or a schedule running beforehand, that's already the live, and the ad runs from there. While live, it only delivers while the broadcast is on; a scheduled live can't be boosted before it starts; on Facebook, boosting live and scheduled videos requires a verified Page. Once it ends it's a regular video and boosts as one.",
       "social": "A live that will get paid media: give the media team the time the broadcast goes up (waiting screen or countdown included), not the time of the content. If it changes, say so beforehand.",
       "midia": "Ads Manager › current live or upcoming live; ad start = the time the live goes on air, even with a countdown. Facebook: verified Page. Schedule ahead so delivery isn't delayed.",
-      "src": "https://www.facebook.com/business/help/326071075057677",
+      "src": "https://www.facebook.com/business/help/326071075057677?locale=en_US",
       "srcLabel": "Meta Business: About live video ads",
       "more": [
         {
@@ -495,7 +495,7 @@ window.GUIA = {
           "l": "Meta: Live Video Ads on Instagram (Cannes 2026)"
         },
         {
-          "u": "https://www.facebook.com/business/help/1575107409431290",
+          "u": "https://www.facebook.com/business/help/1575107409431290?locale=en_US",
           "l": "Meta Business: Why boost is unavailable"
         }
       ],
@@ -518,7 +518,7 @@ window.GUIA = {
       "a": "Editing, no. Once the boost has been reviewed and published, text, image and video are locked; what the media team can still change is audience, budget and duration. A mistake in the caption means a new post and a new boost. Deleting the post ends the ad with it, along with the comments and reach it gathered. That's how it works on the accounts we run and it's the warning Meta's own Help Center shows when boosting.",
       "social": "Review caption and artwork before asking for paid media. Once it's up, don't edit or delete without talking to the media team.",
       "midia": "A boosted post doesn't take creative edits. A fix is a new post. Agree with social that nobody deletes a post with budget running.",
-      "src": "https://www.facebook.com/business/help/240208966080581",
+      "src": "https://www.facebook.com/business/help/240208966080581?locale=en_US",
       "srcLabel": "Meta Business: About boosted posts",
       "more": [
         {
@@ -811,11 +811,11 @@ window.GUIA = {
       "a": "Single image, video, document (PDF), event, article and newsletter. LinkedIn's docs say most Page posts can be sponsored as a single image or video ad, and the ad format has to match the media in the post. What doesn't qualify: posts with multiple images and reposts. An image carousel only exists as an ad created directly in Campaign Manager, that is, a dark post. In practice, the “carousel” that can be boosted on LinkedIn is the document.",
       "social": "To boost on LinkedIn: single image, video, document (PDF), event or article/newsletter. Several images in one post and reposts, no.",
       "midia": "Sponsored Content with “browse existing content”, in the same format as the post. Image carousel is Direct Sponsored Content only.",
-      "src": "https://www.linkedin.com/help/lms/answer/a420316",
+      "src": "https://www.linkedin.com/help/lms/answer/a420316?lang=en",
       "srcLabel": "LinkedIn: Posts available to sponsor",
       "more": [
         {
-          "u": "https://www.linkedin.com/help/lms/answer/39575",
+          "u": "https://www.linkedin.com/help/lms/answer/39575?lang=en",
           "l": "LinkedIn: Sponsored Content"
         }
       ],
@@ -836,7 +836,7 @@ window.GUIA = {
       "a": "To sponsor a Page post through Campaign Manager, your user needs to be a super admin, content admin or Sponsored Content poster on the Page, and have access to the ad account.",
       "social": "",
       "midia": "Super admin, content admin or Sponsored Content poster on the Page, plus access to the ad account.",
-      "src": "https://www.linkedin.com/help/linkedin/answer/39575",
+      "src": "https://www.linkedin.com/help/linkedin/answer/39575?lang=en",
       "srcLabel": "LinkedIn: Sponsored Content",
       "more": [
         {
@@ -862,11 +862,11 @@ window.GUIA = {
       "a": "Can be boosted, with an objective rule. A Page document post qualifies as a Document ad through “browse existing content”, but the docs require the brand awareness or engagement objective. With lead generation you can't use an organic post; then the document only runs as an ad created in Campaign Manager, with a form, which is a dark post. To boost the profile's PDF, ask for engagement or awareness.",
       "social": "A PDF that will get paid media goes up as a document on the Page post. It's the only way a carousel gets boosted on LinkedIn.",
       "midia": "Document ad with “browse existing content”, brand awareness or engagement objective. Lead gen doesn't accept organic posts.",
-      "src": "https://www.linkedin.com/help/lms/answer/a420316",
+      "src": "https://www.linkedin.com/help/lms/answer/a420316?lang=en",
       "srcLabel": "LinkedIn: Posts available to sponsor",
       "more": [
         {
-          "u": "https://www.linkedin.com/help/lms/answer/a733950",
+          "u": "https://www.linkedin.com/help/lms/answer/a733950?lang=en",
           "l": "LinkedIn: Create Document ads"
         }
       ],
@@ -888,7 +888,7 @@ window.GUIA = {
       "a": "Can't be boosted. LinkedIn's docs are blunt: you can't sponsor a post that is a repost or that contains multiple images. If the idea needs more than one image, the route that gets boosted is the document (PDF) or a video. And image plus video in the same post doesn't exist organically on LinkedIn.",
       "social": "More than one image in a LinkedIn post, only if it stays organic. To boost: one image, one video or one PDF.",
       "midia": "Multi-image and reposts don't show up under “browse existing content”. Send back to social with the reason.",
-      "src": "https://www.linkedin.com/help/lms/answer/a420316",
+      "src": "https://www.linkedin.com/help/lms/answer/a420316?lang=en",
       "srcLabel": "LinkedIn: Posts available to sponsor",
       "more": [],
       "verified": "2026-12-02",
@@ -909,7 +909,7 @@ window.GUIA = {
       "a": "Depends on the objective. For website visits, website conversions or job applicants, the sponsored post needs a destination link. A post without a link only gets boosted with awareness or engagement. A post with a YouTube link qualifies as a single image ad.",
       "social": "If the media team will ask for clicks to the site, the post is born with the link in the copy.",
       "midia": "Website visits, website conversions and job applicants require a destination URL in the post. No link, stay on awareness or engagement.",
-      "src": "https://www.linkedin.com/help/lms/answer/a420316",
+      "src": "https://www.linkedin.com/help/lms/answer/a420316?lang=en",
       "srcLabel": "LinkedIn: Posts available to sponsor",
       "more": [],
       "verified": "2026-12-02",
@@ -931,7 +931,7 @@ window.GUIA = {
       "a": "Can be boosted as a Thought Leader Ad, with authorization. The media team requests permission through Campaign Manager, the person approves, and the post runs with the brand awareness or engagement objective. The ad is the post as it is: no headline, no extra copy, no CTA button; a link in the text stays clickable. Only the author can edit it. A person's post with an article, newsletter, multiple images, poll or document doesn't qualify.",
       "social": "Going to ask for paid media on a post from your own profile? Make the text final before approving; after that only you can edit it.",
       "midia": "Thought Leader Ads: request approval in Campaign Manager, brand awareness or engagement objective, image or video format. No CTA and no extra copy.",
-      "src": "https://www.linkedin.com/help/lms/answer/a420316",
+      "src": "https://www.linkedin.com/help/lms/answer/a420316?lang=en",
       "srcLabel": "LinkedIn: Posts available to sponsor",
       "more": [
         {
@@ -957,11 +957,11 @@ window.GUIA = {
       "a": "Can be boosted, before, during and after. LinkedIn's docs say the event can be boosted at all three moments, from the event page or Live Studio, and Campaign Manager uses the event ad with “browse existing content”. The creative changes on its own: image before, livestream during, replay after. Condition: whoever published the event post must be an organizer.",
       "social": "An event or live that will get paid media: create it as a LinkedIn Event (LinkedIn Live format) and post it from an organizer's profile.",
       "midia": "Event ad via “browse existing content”, post author = organizer. Run before for registrations and after for the replay.",
-      "src": "https://www.linkedin.com/help/linkedin/answer/a8338312",
+      "src": "https://www.linkedin.com/help/linkedin/answer/a8338312?lang=en",
       "srcLabel": "LinkedIn: Boost a LinkedIn Live event",
       "more": [
         {
-          "u": "https://www.linkedin.com/help/lms/answer/a420316",
+          "u": "https://www.linkedin.com/help/lms/answer/a420316?lang=en",
           "l": "LinkedIn: Posts available to sponsor"
         }
       ],
@@ -1047,11 +1047,11 @@ window.GUIA = {
       "a": "Can be boosted via Spark Ads: the media team uses the profile post as an ad through Ads Manager, with the account linked or with an authorization code. What blocks it most is the sound: it has to be original or from the Commercial Music Library. General or trending music doesn't work in ads.",
       "social": "A video that will get paid media: original sound or Commercial Music Library.",
       "midia": "Spark Ads via linked account (no code) or authorized post (code). Check the sound first.",
-      "src": "https://ads.tiktok.com/help/article/commercial-music-library",
+      "src": "https://ads.tiktok.com/help/article/commercial-music-library?lang=en",
       "srcLabel": "TikTok: Commercial Music Library",
       "more": [
         {
-          "u": "https://ads.tiktok.com/help/article/spark-ads-creation-guide",
+          "u": "https://ads.tiktok.com/help/article/spark-ads-creation-guide?lang=en",
           "l": "TikTok: Spark Ads creation guide"
         }
       ],
@@ -1073,7 +1073,7 @@ window.GUIA = {
       "a": "Can't be boosted. TikTok's docs say Spark Ads only promotes video; an image carousel only runs with a custom identity, that is, as an ad created in the campaign. And even as a dark post it's no use for engagement: the accepted objectives are Traffic, Website Conversions, App Promotion and Lead Generation. If the client wants engagement or views, photo is out either way. To get paid media on TikTok, video.",
       "social": "On TikTok, a post that will get paid media is video. Photo stays organic.",
       "midia": "Spark Ads doesn't pull photos. Image carousel only as a dark post and only for Traffic, Conversions, App or Leads.",
-      "src": "https://ads.tiktok.com/help/article/specifications-for-carousel-ads",
+      "src": "https://ads.tiktok.com/help/article/specifications-for-carousel-ads?lang=en",
       "srcLabel": "TikTok: Carousel Ads specifications",
       "more": [
         {
@@ -1081,7 +1081,7 @@ window.GUIA = {
           "l": "TikTok: How to create a Carousel Ad"
         },
         {
-          "u": "https://ads.tiktok.com/resources/help/article/how-to-set-up-an-automotive-ads-campaign",
+          "u": "https://ads.tiktok.com/resources/help/article/how-to-set-up-an-automotive-ads-campaign?lang=en",
           "l": "TikTok: \"Spark Ads only promotes video\" (doc)"
         }
       ],
@@ -1114,11 +1114,11 @@ window.GUIA = {
       "a": "Two routes. TikTok account linked to Ads Manager (yours or the client's): the posts already show up as Spark Ads, no code needed. Post from a creator or an unlinked account: the owner opens the video in the app, taps the three dots, goes to Ad settings, turns on authorization and generates the code. In Ads Manager, the path is Tools, Creative Library, Spark Ads, Authorize TikTok post, paste the code. Authorization has an expiry (up to 365 days) and you can validate up to 20 codes at once.",
       "social": "If the media team asks for the code: video, three dots, Ad settings, turn on authorization, generate the code.",
       "midia": "Tools › Creative Library › Spark Ads › Authorize post. Up to 365 days, up to 20 codes per batch.",
-      "src": "https://ads.tiktok.com/help/article/spark-ads-creation-guide",
+      "src": "https://ads.tiktok.com/help/article/spark-ads-creation-guide?lang=en",
       "srcLabel": "TikTok: Spark Ads creation guide",
       "more": [
         {
-          "u": "https://ads.tiktok.com/help/article/spark-ads-faq",
+          "u": "https://ads.tiktok.com/help/article/spark-ads-faq?lang=en",
           "l": "TikTok: Spark Ads FAQ"
         }
       ],
@@ -1140,7 +1140,7 @@ window.GUIA = {
       "a": "No. Business accounts and ads can only use the Commercial Music Library. Trending tracks in the general library are for personal use, and TikTok scans the audio on upload: on commercial content, the track may be muted or the video removed.",
       "social": "Business account and a post that will get paid media: Commercial Music Library.",
       "midia": "Sound outside the CML gets rejected or muted. Check before authorizing.",
-      "src": "https://ads.tiktok.com/help/article/commercial-music-library",
+      "src": "https://ads.tiktok.com/help/article/commercial-music-library?lang=en",
       "srcLabel": "TikTok: Commercial Music Library",
       "more": [
         {
@@ -1166,11 +1166,11 @@ window.GUIA = {
       "a": "Can't be done. TikTok's docs warn: once the post is authorized as an ad, the caption can't be edited, and Ads Manager shows the post's name and text as they are. The caption has to be final before generating the code or selecting the post.",
       "social": "Review the caption before authorizing. After that, hands off.",
       "midia": "The Spark Ad copy is the post caption. If it has to change, it's a new post and a new authorization.",
-      "src": "https://ads.tiktok.com/help/article/spark-ads-creation-guide",
+      "src": "https://ads.tiktok.com/help/article/spark-ads-creation-guide?lang=en",
       "srcLabel": "TikTok: Spark Ads creation guide",
       "more": [
         {
-          "u": "https://ads.tiktok.com/help/article/spark-ads",
+          "u": "https://ads.tiktok.com/help/article/spark-ads?lang=en",
           "l": "TikTok: About Spark Ads"
         }
       ],
@@ -1193,11 +1193,11 @@ window.GUIA = {
       "a": "Three rules from the docs. A private video becomes public when it enters a campaign, and the privacy setting can't change while the ad runs. A video for a Spark Ad is 10 minutes at most; beyond that, no restriction on ratio, resolution, minimum duration or size. And to delete the video from the account you first have to remove the Spark Ad authorization. A post banned by TikTok is rejected in Ads Manager too.",
       "social": "Don't delete or make private a video that's running as an ad. Tell the media team first.",
       "midia": "Video becomes public when it enters the campaign. Up to 10 minutes. For social to delete it, un-authorize first.",
-      "src": "https://ads.tiktok.com/help/article/spark-ads",
+      "src": "https://ads.tiktok.com/help/article/spark-ads?lang=en",
       "srcLabel": "TikTok: About Spark Ads",
       "more": [
         {
-          "u": "https://ads.tiktok.com/help/article/spark-ads-creation-guide",
+          "u": "https://ads.tiktok.com/help/article/spark-ads-creation-guide?lang=en",
           "l": "TikTok: Spark Ads creation guide"
         }
       ],
@@ -1224,7 +1224,7 @@ window.GUIA = {
       "srcLabel": "TikTok: LIVE Shopping Ads",
       "more": [
         {
-          "u": "https://ads.tiktok.com/help/article/choose-right-objective",
+          "u": "https://ads.tiktok.com/help/article/choose-right-objective?lang=en",
           "l": "TikTok: How to choose the right objective"
         }
       ],
