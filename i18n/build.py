@@ -66,7 +66,7 @@ def build_html(pt_html, lang, T):
     # caminhos e metadados
     h = h.replace('<html lang="pt-BR">', f'<html lang="{T["lang"]}">')
     h = h.replace('href="styles.css"', 'href="../styles.css"')
-    h = h.replace('href="favicon.png"', 'href="../favicon.png"').replace('href="apple-touch-icon.png"', 'href="../apple-touch-icon.png"').replace('href="manifest.webmanifest"', 'href="../manifest.webmanifest"')
+    h = h.replace('href="favicon.png?v=2"', 'href="../favicon.png?v=2"').replace('href="apple-touch-icon.png?v=2"', 'href="../apple-touch-icon.png?v=2"').replace('href="manifest.webmanifest"', 'href="../manifest.webmanifest"')
     h = h.replace('<script src="app.js">', '<script src="../app.js">')
     h = h.replace(f'<link rel="canonical" href="{SITE}/">', f'<link rel="canonical" href="{SITE}/{lang}/">')
     h = h.replace(f'<meta property="og:url" content="{SITE}/">', f'<meta property="og:url" content="{SITE}/{lang}/">')
