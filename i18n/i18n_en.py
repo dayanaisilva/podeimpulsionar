@@ -23,6 +23,7 @@ EN = {
     "items": [
       "Original sound or music cleared for commercial use. Trending tracks, no.",
       "Carousel of images only, up to 10 cards.",
+      "On LinkedIn, the carousel that can be boosted is a document (PDF). Several images in one post, no.",
       "No third-party filter, GIF or interactive sticker.",
       "No watermark from another network.",
       "On TikTok, only video gets paid media.",
@@ -49,7 +50,9 @@ EN = {
   "Meta: mixed photo-and-video carousel and carousel with more than 10 cards marked as \"can't be boosted\", based on Meta's documentation.",
   "LinkedIn: carousel and PDF removed from boosting; only single image, video, event and article/newsletter qualify as Page posts.",
   "TikTok: photo post marked as \"can't be boosted in practice\" (hands-on experience on the accounts we run), even though the docs describe the Carousel Ad.",
-  "TikTok: photo confirmed as \"can't be boosted\" by the docs (Spark Ads only promotes video). Card gained the official Carousel Ad specs in case it ever runs as a dark post."
+  "TikTok: photo confirmed as \"can't be boosted\" by the docs (Spark Ads only promotes video). Card gained the official Carousel Ad specs in case it ever runs as a dark post.",
+  "LinkedIn: document (PDF) changes to \"can be boosted, with an objective rule\", per the docs on posts available to sponsor; image carousel stays out.",
+  "New questions for LinkedIn (document, multiple images and reposts, link for traffic, a person's post), TikTok (caption after authorizing, private video and deletion), Google/YouTube (private video, Shorts, thumbnail and title) and Kwai (profile video, review)."
 ],
 "boas": [
   {"grupo": "Before publishing", "itens": [
@@ -222,10 +225,38 @@ EN = {
   },
   "linkedin-formatos": {
     "q": "Which Page posts can be boosted on LinkedIn",
-    "a": "Single image, video, event and article or newsletter. Carousel and document (PDF) don't qualify as existing posts; they only exist as content created directly in Campaign Manager, which is a dark post. A LinkedIn post that will get paid media is born in one of those four formats.",
-    "social": "To boost on LinkedIn: single image, video, event or article/newsletter. Carousel and PDF, no.",
-    "midia": "Sponsored Content with “browse existing content”. Carousel and document are Direct Sponsored Content.",
-    "srcLabel": "LinkedIn: Sponsored Content", "more": ["LinkedIn: Posts you can boost"]
+    "a": "Single image, video, document (PDF), event, article and newsletter. LinkedIn's docs say most Page posts can be sponsored as a single image or video ad, and the ad format has to match the media in the post. What doesn't qualify: posts with multiple images and reposts. An image carousel only exists as an ad created directly in Campaign Manager, that is, a dark post. In practice, the “carousel” that can be boosted on LinkedIn is the document.",
+    "social": "To boost on LinkedIn: single image, video, document (PDF), event or article/newsletter. Several images in one post and reposts, no.",
+    "midia": "Sponsored Content with “browse existing content”, in the same format as the post. Image carousel is Direct Sponsored Content only.",
+    "srcLabel": "LinkedIn: Posts available to sponsor", "more": ["LinkedIn: Sponsored Content"]
+  },
+  "linkedin-documento": {
+    "q": "Document (PDF, LinkedIn's “carousel”)",
+    "a": "Can be boosted, with an objective rule. A Page document post qualifies as a Document ad through “browse existing content”, but the docs require the brand awareness or engagement objective. With lead generation you can't use an organic post; then the document only runs as an ad created in Campaign Manager, with a form, which is a dark post. To boost the profile's PDF, ask for engagement or awareness.",
+    "social": "A PDF that will get paid media goes up as a document on the Page post. It's the only way a carousel gets boosted on LinkedIn.",
+    "midia": "Document ad with “browse existing content”, brand awareness or engagement objective. Lead gen doesn't accept organic posts.",
+    "srcLabel": "LinkedIn: Posts available to sponsor", "more": ["LinkedIn: Create Document ads"]
+  },
+  "linkedin-varias-imagens-repost": {
+    "q": "Post with multiple images or a repost",
+    "a": "Can't be boosted. LinkedIn's docs are blunt: you can't sponsor a post that is a repost or that contains multiple images. If the idea needs more than one image, the route that gets boosted is the document (PDF) or a video. And image plus video in the same post doesn't exist organically on LinkedIn.",
+    "social": "More than one image in a LinkedIn post, only if it stays organic. To boost: one image, one video or one PDF.",
+    "midia": "Multi-image and reposts don't show up under “browse existing content”. Send back to social with the reason.",
+    "srcLabel": "LinkedIn: Posts available to sponsor", "more": []
+  },
+  "linkedin-link-site": {
+    "q": "Post without a link when the objective is website traffic",
+    "a": "Depends on the objective. For website visits, website conversions or job applicants, the sponsored post needs a destination link. A post without a link only gets boosted with awareness or engagement. A post with a YouTube link qualifies as a single image ad.",
+    "social": "If the media team will ask for clicks to the site, the post is born with the link in the copy.",
+    "midia": "Website visits, website conversions and job applicants require a destination URL in the post. No link, stay on awareness or engagement.",
+    "srcLabel": "LinkedIn: Posts available to sponsor", "more": []
+  },
+  "linkedin-post-de-pessoa": {
+    "q": "A person's profile post (CEO, employee)",
+    "a": "Can be boosted as a Thought Leader Ad, with authorization. The media team requests permission through Campaign Manager, the person approves, and the post runs with the brand awareness or engagement objective. The ad is the post as it is: no headline, no extra copy, no CTA button; a link in the text stays clickable. Only the author can edit it. A person's post with an article, newsletter, multiple images, poll or document doesn't qualify.",
+    "social": "Going to ask for paid media on a post from your own profile? Make the text final before approving; after that only you can edit it.",
+    "midia": "Thought Leader Ads: request approval in Campaign Manager, brand awareness or engagement objective, image or video format. No CTA and no extra copy.",
+    "srcLabel": "LinkedIn: Posts available to sponsor", "more": ["LinkedIn: Thought Leader Ads specs"]
   },
   "linkedin-acesso": {
     "q": "Access to boost on LinkedIn",
@@ -272,19 +303,69 @@ EN = {
     "social": "Business account and a post that will get paid media: Commercial Music Library.",
     "midia": "Sound outside the CML gets rejected or muted. Check before authorizing.",
     "srcLabel": "TikTok: Commercial Music Library", "more": ["TikTok Business: Help Center"]
+  },
+  "tiktok-legenda-depois": {
+    "q": "Changing the caption after authorizing the Spark Ad",
+    "a": "Can't be done. TikTok's docs warn: once the post is authorized as an ad, the caption can't be edited, and Ads Manager shows the post's name and text as they are. The caption has to be final before generating the code or selecting the post.",
+    "social": "Review the caption before authorizing. After that, hands off.",
+    "midia": "The Spark Ad copy is the post caption. If it has to change, it's a new post and a new authorization.",
+    "srcLabel": "TikTok: Spark Ads creation guide", "more": ["TikTok: About Spark Ads"]
+  },
+  "tiktok-privado-apagar": {
+    "q": "Private video, long video or deleting the video mid-campaign",
+    "a": "Three rules from the docs. A private video becomes public when it enters a campaign, and the privacy setting can't change while the ad runs. A video for a Spark Ad is 10 minutes at most; beyond that, no restriction on ratio, resolution, minimum duration or size. And to delete the video from the account you first have to remove the Spark Ad authorization. A post banned by TikTok is rejected in Ads Manager too.",
+    "social": "Don't delete or make private a video that's running as an ad. Tell the media team first.",
+    "midia": "Video becomes public when it enters the campaign. Up to 10 minutes. For social to delete it, un-authorize first.",
+    "srcLabel": "TikTok: About Spark Ads", "more": ["TikTok: Spark Ads creation guide"]
+  },
+  "google-video-privado": {
+    "q": "Does the video need to be public on YouTube to become an ad?",
+    "a": "It has to be on YouTube, public or unlisted. A private video doesn't run. The difference: an unlisted video used as an ad doesn't show the channel's logo, name or information. A video that will get paid media on YouTube goes up on the channel first, and the media team uses the link.",
+    "social": "Upload the video to the channel (public or unlisted) and send the link to the media team. Private won't do.",
+    "midia": "YouTube video URL, public or unlisted. Unlisted runs without the channel identity.",
+    "srcLabel": "Google Ads: Skippable in-stream ads", "more": ["Google Ads: In-feed video ads"]
+  },
+  "google-shorts": {
+    "q": "Channel Shorts as an ad",
+    "a": "Can be boosted. Shorts qualify as ads as long as the video is on YouTube, public or unlisted. The docs recommend vertical video up to 60 seconds for the Shorts feed, and the ad runs with the channel's name and description. If only a horizontal version exists, Google can generate the vertical one.",
+    "social": "A Short that will get paid media: vertical, short, on the channel as public or unlisted.",
+    "midia": "Shorts go into video views, reach and Demand Gen campaigns. Vertical and up to 60 s.",
+    "srcLabel": "Google Ads: YouTube Shorts ads", "more": ["Google Ads: In-feed video ads"]
+  },
+  "google-capa-titulo": {
+    "q": "Thumbnail and title of the video in the in-feed ad",
+    "a": "Can be boosted, and the thumbnail matters. In the in-feed ad the media team picks from four thumbnails from the video itself; a custom thumbnail only if it's already in YouTube Studio. The ad headline is written by the media team and has to reflect the video's content.",
+    "social": "Upload the custom thumbnail in YouTube Studio before asking for paid media. Otherwise the media team is stuck with the automatic ones.",
+    "midia": "Thumbnail: four options from the video or the custom one from Studio. Headline and description are ad fields.",
+    "srcLabel": "Google Ads: In-feed video ads", "more": []
+  },
+  "kwai-video-perfil": {
+    "q": "Can a profile video on Kwai get paid media?",
+    "a": "Public video only, one per order. Kwai's only public documentation on putting paid media behind a profile post is the in-app Boost (Booster): creator or business account, sign-up and review, a public video chosen in the Boost center, one video per order, with views, followers or website visits as objectives. Kwai for Business (the ads manager) has no public docs on using an existing post; access is through the sales team. Photos appear nowhere.",
+    "social": "On Kwai, a post that will get paid media is a public video. Photos stay organic.",
+    "midia": "Only the in-app Boost is documented. Through Kwai for Business, confirm with support before promising.",
+    "srcLabel": "Kwai: What is boosting", "more": ["Kwai: Why don't I have this feature"]
+  },
+  "kwai-revisao": {
+    "q": "Why Kwai rejects the video in review",
+    "a": "Kwai's docs list what the video needs to pass: be public and already approved, follow community standards, be original with no watermark from another platform, contain no illegal content or regulated products. And one detail that catches brands: it can't have a marketing or advertising character. A video that looks like a commercial fails review.",
+    "social": "A video that looks like an ad, has a TikTok watermark or shows a regulated product won't pass. Native, original, public content.",
+    "midia": "Rejected in review: check watermark, originality and commercial tone before trying again.",
+    "srcLabel": "Kwai: Why the review failed", "more": []
   }
 },
 "html": [
   ("<title>Pode impulsionar? | Guia de Mídia Paga</title>", "<title>Can we boost it? | Paid Media Guide</title>"),
-  ('content="Esse post, do jeito que está no perfil, pode receber mídia? Guia de impulsionamento em Meta, Google/YouTube, LinkedIn e TikTok, com fonte oficial em cada resposta."', 'content="Can this post, as it sits on the profile, get paid media? A boosting guide for Meta, Google/YouTube, LinkedIn and TikTok, with an official source on every answer."'),
+  ('content="Esse post, do jeito que está no perfil, pode receber mídia? Guia de impulsionamento em', 'content="Can this post, as it sits on the profile, get paid media? A boosting guide for'),
   ('content="Pode impulsionar? Descubra em segundos."', 'content="Can we boost it? Find out in seconds."'),
-  ('content="O que pode e o que não pode receber mídia em Meta, Google/YouTube, LinkedIn e TikTok. Resposta direta, o porquê e o link oficial."', 'content="What can and can\'t get paid media on Meta, Google/YouTube, LinkedIn and TikTok. A straight answer, the why and the official link."'),
-  ('content="O que pode e o que não pode receber mídia em Meta, Google/YouTube, LinkedIn e TikTok, com fonte oficial."', 'content="What can and can\'t get paid media on Meta, Google/YouTube, LinkedIn and TikTok, with the official source."'),
+  ('content="O que pode e o que não pode receber mídia em Meta, Google/YouTube, LinkedIn, TikTok e Kwai. Resposta direta, o porquê e o link oficial."', 'content="What can and can\'t get paid media on Meta, Google/YouTube, LinkedIn and TikTok. A straight answer, the why and the official link."'),
+  ('content="O que pode e o que não pode receber mídia em Meta, Google/YouTube, LinkedIn, TikTok e Kwai, com fonte oficial."', 'content="What can and can\'t get paid media on Meta, Google/YouTube, LinkedIn, TikTok and Kwai, with the official source."'),
+  ("Meta, Google/YouTube, LinkedIn, TikTok e Kwai, com fonte oficial em cada resposta.", "Meta, Google/YouTube, LinkedIn, TikTok and Kwai, with an official source on every answer."),
   ("<span>Guia de mídia paga</span><span id=\"edicao\">Edição dez/2026</span>", "<span>Paid media guide</span><span id=\"edicao\">Dec 2026 edition</span>"),
   ('aria-label="Compartilhar o guia" title="Compartilhar"', 'aria-label="Share the guide" title="Share"'),
   ('aria-label="Mudar tema" title="Claro / escuro"', 'aria-label="Switch theme" title="Light / dark"'),
   ("<h1>Pode impulsionar? <em>Descubra em segundos.</em></h1>", "<h1>Can we boost it? <em>Find out in seconds.</em></h1>"),
-  ("Esse post, do jeito que está no perfil, pode receber mídia? Vinte e sete perguntas que o time de social faz pro time de mídia, respondidas uma vez, com a fonte oficial ao lado.", "Can this post, as it sits on the profile, get paid media? Twenty-seven questions the social team asks the media team, answered once, with the official source next to each."),
+  ("Esse post, do jeito que está no perfil, pode receber mídia? As perguntas que o time de social faz pro time de mídia, respondidas uma vez, com a fonte oficial ao lado.", "Can this post, as it sits on the profile, get paid media? The questions the social team asks the media team, answered once, with the official source next to each."),
   ("Escolha sua visão no índice (conteúdo ou mídia), filtre por plataforma ou busque pela dúvida. Cada pergunta tem um link próprio pra mandar no grupo.", "Pick your view in the index (content or media), filter by platform or search your question. Every question has its own link to drop in the group chat."),
   ('placeholder="Buscar dúvida" aria-label="Buscar dúvida"', 'placeholder="Search a question" aria-label="Search a question"'),
   ('aria-expanded="false">Índice e filtros</button>', 'aria-expanded="false">Index and filters</button>'),
@@ -326,6 +407,7 @@ EN = {
   ("Não achou o seu caso aqui? Manda a pergunta. A gente confere na documentação oficial da plataforma e, se fizer sentido, ela entra no guia com a fonte ao lado. Se deixar seu e-mail, avisamos quando a resposta estiver no ar.", "Didn't find your case here? Send the question. We check the platform's official documentation and, if it makes sense, it joins the guide with the source next to it. If you leave your email, we'll let you know when the answer is live."),
   ('<label for="aPlat">Plataforma</label>', '<label for="aPlat">Platform</label>'),
   ("<option>Não sei / outra</option>", "<option>Not sure / other</option>"),
+  ("Toda pergunta linka a documentação da Meta, do Google, do LinkedIn, do TikTok ou do Kwai.", "Every question links to Meta, Google, LinkedIn, TikTok or Kwai documentation."),
   ('<label for="aEmail">Seu e-mail (opcional)</label>', '<label for="aEmail">Your email (optional)</label>'),
   ('placeholder="pra avisar quando responder"', 'placeholder="so we can tell you when it\'s answered"'),
   ('<label for="aMsg">Sua pergunta</label>', '<label for="aMsg">Your question</label>'),
@@ -334,7 +416,7 @@ EN = {
   ('<button class="send" type="submit">Enviar pergunta</button>', '<button class="send" type="submit">Send question</button>'),
   ("Recebemos. Vamos checar na fonte oficial e, se entrar no guia, aparece na seção de perguntas (e no e-mail, se você deixou).", "Got it. We'll check the official source and, if it joins the guide, it shows up in the questions section (and in your inbox, if you left an email)."),
   ("<h2>Por que dá pra confiar</h2>", "<h2>Why you can trust it</h2>"),
-  ("<dt>Fonte em cada resposta</dt><dd>Nenhuma resposta é opinião. Toda pergunta linka a documentação da Meta, do Google, do LinkedIn ou do TikTok.</dd>", "<dt>A source on every answer</dt><dd>No answer is opinion. Every question links to Meta, Google, LinkedIn or TikTok documentation.</dd>"),
+  ("<dt>Fonte em cada resposta</dt><dd>Nenhuma resposta é opinião.", "<dt>A source on every answer</dt><dd>No answer is opinion."),
   ("<dt>Doc e prática, separados</dt><dd>Quando a resposta vem da experiência nas contas que a gente opera, e não da documentação, está escrito “experiência nas contas”.</dd>", "<dt>Docs and practice, kept apart</dt><dd>When an answer comes from experience on the accounts we run rather than from documentation, it says “hands-on experience”.</dd>"),
   ("<dt>Histórico aberto</dt><dd>Toda correção entra na lista abaixo, com data. O que mudou e por quê fica registrado.</dd>", "<dt>Open history</dt><dd>Every correction goes on the list below, dated. What changed and why stays on record.</dd>"),
   ("<dt>Achou erro? Avisa</dt><dd>Cada pergunta tem um link pra reportar. A correção entra no histórico.</dd>", "<dt>Found an error? Tell us</dt><dd>Every question has a link to report it. The correction goes into the history.</dd>"),

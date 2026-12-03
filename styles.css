@@ -33,7 +33,7 @@ hr.rule{border:none;border-top:1px solid var(--line);margin:0}
 .mast .wrap{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
 .mast .ed{font-family:var(--mono);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);display:flex;gap:14px;flex-wrap:wrap}
 .mast .ed b{color:var(--gold);font-weight:600}
-.tools{display:flex;gap:4px}
+.tools{display:flex;gap:4px;align-items:center}
 .tbtn{width:34px;height:34px;display:inline-flex;align-items:center;justify-content:center;color:var(--ink-2);border:1px solid transparent;border-radius:4px}
 .tbtn:hover{border-color:var(--line-2);color:var(--ink)}
 
@@ -227,3 +227,10 @@ footer .links a:hover,footer .links button:hover{text-decoration-color:var(--gol
 .ask.sent .ok{display:block}
 .ask.sent .f2,.ask.sent label,.ask.sent textarea,.ask.sent .row{display:none}
 @media (max-width:600px){.ask .f2{grid-template-columns:1fr}.ask .f2 div+div label{margin-top:12px}}
+
+/* idiomas */
+.lang{display:flex;gap:2px;margin-right:10px;font-family:var(--mono);font-size:11px;letter-spacing:.08em}
+.lang a{padding:5px 7px;color:var(--ink-3);border:1px solid transparent;border-radius:3px;text-decoration:none}
+.lang a:hover{color:var(--ink);border-color:var(--line-2)}
+.lang a[aria-current="page"]{color:var(--paper);background:var(--ink);border-color:var(--ink)}
+@media (max-width:600px){.lang{margin-right:4px}.lang a{padding:5px 5px}}

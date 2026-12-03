@@ -59,7 +59,7 @@ def hreflangs():
     ])
 
 def build_html(pt_html, lang, T):
-    h = pt_html
+    h = pt_html.replace(switcher("pt"), switcher(lang))
     for o, n in T["html"]:
         assert o in h, (lang, o[:60])
         h = h.replace(o, n)
@@ -73,7 +73,6 @@ def build_html(pt_html, lang, T):
     h = h.replace('<meta property="og:locale" content="pt_BR">', f'<meta property="og:locale" content="{T["ogLocale"]}">')
     h = h.replace('<input type="hidden" name="form-name" value="pergunta">', f'<input type="hidden" name="form-name" value="pergunta">\n        <input type="hidden" name="idioma" value="{lang}">')
     h = h.replace('<input type="hidden" name="form-name" value="correcao">', f'<input type="hidden" name="form-name" value="correcao">\n      <input type="hidden" name="idioma" value="{lang}">')
-    h = h.replace(switcher("pt"), switcher(lang))
     return h
 
 def main():
