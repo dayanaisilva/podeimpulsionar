@@ -4,7 +4,7 @@ window.GUIA = {
     "version": "1.3.0",
     "updated": "2026-12-02",
     "site": "https://podeimpulsionar.pingadomidia.com.br",
-    "formsKey": ""
+    "formsKey": "9b616795-63bf-4e01-a66f-ca74bf3062c0"
   },
   "CHECK": {
     "social": {
