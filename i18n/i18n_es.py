@@ -551,3 +551,5 @@ ES["cards"]["meta-live"] = {
     ]
 }
 ES["changelog"].append("Meta: la live de Instagram pasa a \"se promociona\" (los anuncios de video en vivo llegaron a Instagram en 2026); regla de programar el anuncio para la hora en que la live sube a pantalla, no para la hora del contenido.")
+
+ES["html"].append(("Criado por <b>Dayana Silva</b> (Pingado Mídia), publicado em 2 de dezembro de 2026. Conteúdo sob <a href=\"https://creativecommons.org/licenses/by-nc-nd/4.0/deed.pt-br\" target=\"_blank\" rel=\"license noopener\">CC BY-NC-ND 4.0</a>: compartilhe à vontade com crédito e link; não republique nem crie versões derivadas, com ou sem IA, sem autorização.", "Creado por <b>Dayana Silva</b> (Pingado Mídia), publicado el 2 de diciembre de 2026. Contenido bajo <a href=\"https://creativecommons.org/licenses/by-nc-nd/4.0/deed.es\" target=\"_blank\" rel=\"license noopener\">CC BY-NC-ND 4.0</a>: comparte con crédito y enlace; no republiques ni crees versiones derivadas, con o sin IA, sin autorización."))

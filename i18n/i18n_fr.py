@@ -551,3 +551,5 @@ FR["cards"]["meta-live"] = {
     ]
 }
 FR["changelog"].append("Meta : le live Instagram passe à « se sponsorise » (les publicités vidéo en direct sont arrivées sur Instagram en 2026) ; règle de programmer l'annonce à l'heure où le live apparaît à l'écran, pas à l'heure du contenu.")
+
+FR["html"].append(("Criado por <b>Dayana Silva</b> (Pingado Mídia), publicado em 2 de dezembro de 2026. Conteúdo sob <a href=\"https://creativecommons.org/licenses/by-nc-nd/4.0/deed.pt-br\" target=\"_blank\" rel=\"license noopener\">CC BY-NC-ND 4.0</a>: compartilhe à vontade com crédito e link; não republique nem crie versões derivadas, com ou sem IA, sem autorização.", "Créé par <b>Dayana Silva</b> (Pingado Mídia), publié le 2 décembre 2026. Contenu sous <a href=\"https://creativecommons.org/licenses/by-nc-nd/4.0/deed.fr\" target=\"_blank\" rel=\"license noopener\">CC BY-NC-ND 4.0</a> : partagez librement avec crédit et lien ; pas de republication ni de version dérivée, avec ou sans IA, sans autorisation."))

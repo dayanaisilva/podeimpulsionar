@@ -552,3 +552,5 @@ EN["cards"]["meta-live"] = {
     ]
 }
 EN["changelog"].append("Meta: Instagram Live changes to \"can be boosted\" (live video ads reached Instagram in 2026); rule to schedule the ad for the moment the live goes on screen, not the moment the content starts.")
+
+EN["html"].append(("Criado por <b>Dayana Silva</b> (Pingado Mídia), publicado em 2 de dezembro de 2026. Conteúdo sob <a href=\"https://creativecommons.org/licenses/by-nc-nd/4.0/deed.pt-br\" target=\"_blank\" rel=\"license noopener\">CC BY-NC-ND 4.0</a>: compartilhe à vontade com crédito e link; não republique nem crie versões derivadas, com ou sem IA, sem autorização.", "Created by <b>Dayana Silva</b> (Pingado Mídia), published December 2, 2026. Content under <a href=\"https://creativecommons.org/licenses/by-nc-nd/4.0/\" target=\"_blank\" rel=\"license noopener\">CC BY-NC-ND 4.0</a>: share freely with credit and a link; don't republish or create derivative versions, with or without AI, without permission."))
