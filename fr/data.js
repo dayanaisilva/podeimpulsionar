@@ -6,7 +6,8 @@ window.GUIA = {
     "site": "https://podeimpulsionar.pingadomidia.com.br/fr",
     "formsKey": "9b616795-63bf-4e01-a66f-ca74bf3062c0",
     "lang": "fr",
-    "sw": "/sw.js"
+    "sw": "/sw.js",
+    "root": "../"
   },
   "CHECK": {
     "social": {

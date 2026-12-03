@@ -75,7 +75,7 @@ def qpage(G, d, lang, hreflang_ids):
 <main class="wrap" style="max-width:820px;padding-top:28px;padding-bottom:48px">
 <article class="entry" style="grid-template-columns:1fr;border-bottom:none">
 <div>
-<div class="plat"><span class="dot" style="background:var(--{d["p"].lower()})"></span>{PLAT.get(d["p"], d["p"])}</div>
+<div class="plat"><img class="plogo" src="{rel}logos/{d["p"].lower()}.png" alt="">{PLAT.get(d["p"], d["p"])}</div>
 <div class="head"><h1 class="q" style="font-size:32px">{H.escape(d["q"])}</h1><span class="stamp {d["v"]}">{stamp[d["v"]]}</span></div>
 <p class="a">{d["a"]}</p>
 <dl class="prat">{prat}</dl>

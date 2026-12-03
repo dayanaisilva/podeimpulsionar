@@ -4,6 +4,7 @@
   const $ = s => document.querySelector(s);
   const $$ = s => [...document.querySelectorAll(s)];
   const SITE = G.META.site;
+  const ROOT = G.META.root || '';
   const PLAT = {Meta:{c:"var(--meta)",l:"Meta"}, Google:{c:"var(--google)",l:"Google / YouTube"}, LinkedIn:{c:"var(--linkedin)",l:"LinkedIn"}, TikTok:{c:"var(--tiktok)",l:"TikTok"}, Kwai:{c:"var(--kwai)",l:"Kwai"}};
   const ORDER = ["Meta","Google","LinkedIn","TikTok","Kwai"];
   const UI = Object.assign({stamp:{ok:"Pode", no:"Não pode", dep:"Depende"}, viewSocial:'Visão: conteúdo / social', viewMidia:'Visão: mídia', best:'★ Melhor resposta pra sua busca', social:'Social', midia:'Mídia', verified:'verificado', fonteDoc:'doc oficial', fontePratica:'experiência nas contas', fonte:'fonte:', copyLink:'copiar link', wa:'mandar no WhatsApp', copyAns:'copiar resposta', report:'achou erro?', one:'pergunta', many:'perguntas', of:'de', search:'busca:', officialSrc:'Fonte oficial:', linkCopied:'link copiado', ansCopied:'resposta copiada', general:'Geral', generalLabel:'Sugestão geral (correção ou boa prática)', sending:'Enviando…', sendFail:'não deu pra enviar agora, tenta de novo', send:'Enviar', sendQ:'Enviar pergunta', qSent:'pergunta enviada', version:'versão', updated:'atualizado em', shareTitle:'Pode impulsionar?', shareText:'Pode impulsionar? O que pode e não pode receber mídia em Meta, Google/YouTube, LinkedIn, TikTok e Kwai, com fonte oficial:', siteCopied:'link do guia copiado', idxOpen:'Índice e filtros', idxClose:'Fechar índice', dateFmt:'dmy'}, G.UI||{});
@@ -65,7 +66,7 @@
       <div class="num">${numOf[d.id]}</div>
       <div>
         ${best?`<div class="best">${UI.best}</div>`:''}
-        <div class="plat"><span class="dot" style="background:${PLAT[d.p].c}"></span>${PLAT[d.p].l}</div>
+        <div class="plat"><img class="plogo" src="${ROOT}logos/${d.p.toLowerCase()}.png" alt="">${PLAT[d.p].l}</div>
         <div class="head"><h3 class="q">${esc(d.q)}</h3><span class="stamp ${d.v}">${STAMP[d.v]}</span></div>
         <p class="a">${d.a}</p>
         ${prat}${specs}
@@ -92,7 +93,7 @@
       let i=0;
       for(const p of ORDER){
         const grp=items.filter(x=>x.d.p===p); if(!grp.length) continue;
-        html+=`<div class="plat-h"><span class="dot" style="background:${PLAT[p].c}"></span><h3>${PLAT[p].l}</h3><span class="mono">${grp.length} ${grp.length===1?UI.one:UI.many}</span></div>`;
+        html+=`<div class="plat-h"><img class="plogo big" src="${ROOT}logos/${p.toLowerCase()}.png" alt=""><h3>${PLAT[p].l}</h3><span class="mono">${grp.length} ${grp.length===1?UI.one:UI.many}</span></div>`;
         html+=grp.map(x=>entryHtml(x.d,i++,false)).join('');
       }
     } else {
